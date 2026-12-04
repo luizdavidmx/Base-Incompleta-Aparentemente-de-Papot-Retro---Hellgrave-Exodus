@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<npc name="Rudolph" script="Rudolph.lua" walkinterval="2000" floorchange="0">
+	<health now="100" max="100" />
+	<look type="128" head="41" body="29" legs="78" feet="76" addons="0" />
+	<parameters>
+		<parameter key="module_shop" value="1" />
+		<parameter key="shop_buyable" value="
+			cape,2654,9;
+			green tunic,2652,10;
+			jacket,2650,12;
+			leather legs,2649,10;
+			leather boots,2643,2;
+			scarf,2661,15;
+			sandals,2642,2;" />
+	</parameters>
+</npc>

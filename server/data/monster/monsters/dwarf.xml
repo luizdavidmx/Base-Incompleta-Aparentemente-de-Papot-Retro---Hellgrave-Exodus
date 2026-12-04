@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<monster name="Dwarf" nameDescription="a dwarf" race="blood" experience="45" speed="190" manacost="320">
+	<health now="90" max="90"/>
+	<look type="69" corpse="6007"/>
+	<targetchange interval="4000" chance="0"/>
+	<flags>
+		<flag summonable="1"/>
+		<flag attackable="1"/>
+		<flag hostile="1"/>
+		<flag illusionable="1"/>
+		<flag convinceable="1"/>
+		<flag pushable="1"/>
+		<flag canpushitems="0"/>
+		<flag canpushcreatures="0"/>
+		<flag targetdistance="1"/>
+		<flag staticattack="90"/>
+		<flag runonhealth="0"/>
+		<flag canwalkonenergy="0"/>
+		<flag canwalkonfire="0"/>
+		<flag canwalkonpoison="0"/>
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" skill="27" attack="17"/>
+	</attacks>
+	<defenses armor="11" defense="17"/>
+	<immunities>
+		<immunity physical="0"/>
+		<immunity energy="0"/>
+		<immunity fire="0"/>
+		<immunity poison="1"/>
+		<immunity lifedrain="0"/>
+		<immunity paralyze="0"/>
+		<immunity outfit="0"/>
+		<immunity drunk="0"/>
+		<immunity invisible="0"/>
+	</immunities>
+	<voices interval="5000" chance="10">
+		<voice sentence="Hail Durin!"/>
+	</voices>
+	<loot>
+		<item id="1987" chance="100000">
+			<!-- bag -->
+			<inside>
+				<item id="2597" chance="8000"/>
+				<!-- letter -->
+				<item id="2553" chance="10000"/>
+				<!-- pick -->
+				<item id="2530" chance="10000"/>
+				<!-- copper shield :: Def 19 -->
+				<item id="2213" chance="100"/>
+				<!-- dwarven ring -->
+				<item id="2388" chance="25000"/>
+				<!-- hatchet :: Def 8 :: Atk 15 -->
+				<item id="2484" chance="8000"/>
+				<!-- studded armor :: Arm 5 -->
+				<item id="2386" chance="15000"/>
+				<!-- axe :: Def 6 :: Atk 12 -->
+			</inside>
+		</item>
+		<item id="2649" chance="10000"/>
+		<!-- leather legs :: Arm 1 -->
+		<item id="2787" chance="50000"/>
+		<!-- white mushroom -->
+		<item id="2148" countmax="8" chance="45000"/>
+		<!-- gold coin -->
+	</loot>
+</monster>

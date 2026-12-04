@@ -1,0 +1,267 @@
+PrizeMapTrigger < UIWidget
+  visible: false
+  size: 1 1
+  phantom: true
+
+PrizeItem < Item
+  virtual: true
+  size: 40 40
+  anchors.horizontalcenter: parent.horizontalcenter
+  anchors.verticalcenter: parent.verticalcenter
+  image-source:
+  border-width: 0
+  padding: 0
+
+PrizeOutfit < UICreature
+  virtual: true
+  size: 56 56
+  anchors.horizontalcenter: parent.horizontalcenter
+  anchors.verticalcenter: parent.verticalcenter
+  animate: true
+
+PrizeCardFace < UIWidget
+  size: 108 118
+  image-source: /images/ui/item-blessed
+  image-border: 6
+
+  Panel
+    id: rewards
+    anchors.horizontalcenter: parent.horizontalcenter
+    anchors.verticalcenter: parent.verticalcenter
+    size: 56 56
+
+  UIWidget
+    id: background
+    anchors.fill: parent
+    background-color: #000000AA
+    visible: false
+    phantom: true
+
+  UIWidget
+    id: disabled
+    image-source: images/ditherpattern
+    anchors.fill: parent
+    margin: 4
+    visible: false
+    phantom: true
+
+  UIWidget
+    id: lockOverlay
+    size: 48 48
+    anchors.horizontalCenter: parent.horizontalCenter
+    anchors.verticalCenter: parent.verticalCenter
+    image-source: images/lock
+    image-color: #FFFFFFDD
+    visible: false
+    phantom: true
+
+PrizeRewardContainer < UIWidget
+  size: 120 228
+  margin: 4
+  image-source: /images/ui/panel_side
+  image-border: 12
+
+  Label
+    id: id
+    anchors.top: parent.top
+    anchors.horizontalcenter: parent.horizontalcenter
+    margin-top: 6
+    font: verdana-11px-rounded
+    color: #ffd37a
+    height: 18
+
+  PrizeCardFace
+    id: freeReward
+    anchors.top: prev.bottom
+    anchors.horizontalcenter: parent.horizontalcenter
+    margin-top: 4
+
+  UIWidget
+    id: progressBar
+    anchors.top: prev.bottom
+    anchors.horizontalcenter: parent.horizontalcenter
+    margin-top: 6
+    size: 90 14
+    background-color: #303030
+    border: 1 #000000
+
+    UIWidget
+      id: bar
+      anchors.left: parent.left
+      anchors.top: parent.top
+      anchors.bottom: parent.bottom
+      image-source: images/battlepassquestprogress
+      image-border: 2
+      width: 1
+
+  Label
+    id: infoLabel
+    anchors.top: prev.bottom
+    anchors.horizontalcenter: parent.horizontalcenter
+    margin-top: 4
+    font: verdana-11px-rounded
+    color: white
+    text-align: center
+    height: 18
+
+  Button
+    id: claimButton
+    text: CLAIM
+    width: 90
+    height: 20
+    anchors.top: prev.bottom
+    anchors.horizontalcenter: parent.horizontalcenter
+    margin-top: 4
+    color: #00ff00
+    enabled: false
+
+UIWindow
+  id: prizesWindow
+  size: 980 620
+  text: Prizes
+  draggable: true
+  moveable: true
+  image-source: /images/ui/window
+  image-border: 6
+  image-border-top: 27
+  text-offset: 0 3
+  font: verdana-11px-rounded
+  color: #ffffff
+  @onEscape: modules.game_prizes.toggle()
+
+  UIButton
+    id: closeButton
+    anchors.top: parent.top
+    anchors.right: parent.right
+    size: 14 14
+    margin: 3
+    image-source: /images/ui/miniwindow_buttons
+    image-clip: 28 0 14 14
+    @onClick: modules.game_prizes.toggle()
+
+  Panel
+    id: headerBar
+    anchors.top: parent.top
+    anchors.left: parent.left
+    anchors.right: parent.right
+    margin-top: 28
+    margin-left: 8
+    margin-right: 8
+    height: 34
+    image-source: /images/ui/panel_flat
+    image-border: 2
+
+    Label
+      id: donatedHeader
+      anchors.left: parent.left
+      anchors.verticalCenter: parent.verticalCenter
+      margin-left: 12
+      font: verdana-11px-rounded
+      color: #ffd37a
+      text: Donated: R$ 0
+
+    Label
+      id: referralHeader
+      anchors.right: parent.right
+      anchors.verticalCenter: parent.verticalCenter
+      margin-right: 12
+      font: verdana-11px-rounded
+      color: #ffd37a
+      text: Referral: R$ 0  |  Guests: 0
+
+  Panel
+    id: donationSection
+    anchors.top: headerBar.bottom
+    anchors.left: parent.left
+    anchors.right: parent.right
+    margin-top: 6
+    margin-left: 8
+    margin-right: 8
+    height: 268
+    image-source: /images/ui/panel_flat
+    image-border: 2
+
+    Label
+      id: donationTitle
+      anchors.top: parent.top
+      anchors.left: parent.left
+      anchors.right: parent.right
+      height: 20
+      margin-top: 4
+      font: verdana-11px-rounded
+      color: #ffd37a
+      text-align: center
+      text: Donation Prizes
+
+    ScrollablePanel
+      id: donationScroll
+      anchors.top: donationTitle.bottom
+      anchors.bottom: parent.bottom
+      anchors.left: parent.left
+      anchors.right: parent.right
+      margin-top: 2
+      padding-left: 8
+      padding-right: 20
+      padding-bottom: 16
+      layout:
+        type: horizontalBox
+        spacing: 6
+      horizontal-scrollbar: donationHScroll
+
+    HorizontalScrollBar
+      id: donationHScroll
+      anchors.bottom: parent.bottom
+      anchors.left: parent.left
+      anchors.right: parent.right
+      margin: 4
+      step: 120
+      pixels-scroll: true
+
+  Panel
+    id: referralSection
+    anchors.top: donationSection.bottom
+    anchors.left: parent.left
+    anchors.right: parent.right
+    anchors.bottom: parent.bottom
+    margin-top: 6
+    margin-left: 8
+    margin-right: 8
+    margin-bottom: 8
+    image-source: /images/ui/panel_flat
+    image-border: 2
+
+    Label
+      id: referralTitle
+      anchors.top: parent.top
+      anchors.left: parent.left
+      anchors.right: parent.right
+      height: 20
+      margin-top: 4
+      font: verdana-11px-rounded
+      color: #ffd37a
+      text-align: center
+      text: Referral Prizes
+
+    ScrollablePanel
+      id: referralScroll
+      anchors.top: referralTitle.bottom
+      anchors.bottom: parent.bottom
+      anchors.left: parent.left
+      anchors.right: parent.right
+      margin-top: 2
+      padding-left: 8
+      padding-right: 20
+      padding-bottom: 16
+      layout:
+        type: horizontalBox
+        spacing: 6
+      horizontal-scrollbar: referralHScroll
+
+    HorizontalScrollBar
+      id: referralHScroll
+      anchors.bottom: parent.bottom
+      anchors.left: parent.left
+      anchors.right: parent.right
+      margin: 4
+      step: 120
+      pixels-scroll: true

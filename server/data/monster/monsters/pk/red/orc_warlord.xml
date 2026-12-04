@@ -1,0 +1,73 @@
+<monster name="Infernal Orc Warlord" nameDescription="an infernal orc warlord" race="blood" experience="1340" speed="290" skull="red">
+	<health now="1900" max="1900" />
+	<look type="2" corpse="6008" />
+	<targetchange interval="2000" chance="5" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="1" />
+		<flag targetdistance="1" />
+		<flag staticattack="90" />
+		<flag runonhealth="0" />
+		<flag canwalkonenergy="0" />
+		<flag canwalkonpoison="0" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" skill="42" attack="80" />
+		<attack name="physical" interval="2000" chance="25" range="7" min="-1" max="-240">
+			<attribute key="shootEffect" value="throwingstar" />
+		</attack>
+	</attacks>
+	<defenses armor="28" defense="55" />
+	<immunities>
+		<immunity physical="0" />
+		<immunity energy="0" />
+		<immunity fire="1" />
+		<immunity poison="0" />
+		<immunity lifedrain="0" />
+		<immunity paralyze="0" />
+		<immunity outfit="1" />
+		<immunity drunk="1" />
+		<immunity invisible="1" />
+	</immunities>
+	<voices interval="5000" chance="10">
+		<voice sentence="Ranat Ulderek!" />
+		<voice sentence="Orc buta bana!" />
+		<voice sentence="Ikem rambo zambo!" />
+		<voice sentence="Futchi maruk buta!" />
+	</voices>
+	<loot>
+		<item id="1987" chance="100000">
+			<inside>
+				<item id="2419" chance="16800" />
+				<item id="2399" countmax="80" chance="78000" />
+				<item id="2428" chance="21000" />
+				<item id="2377" chance="2800" />
+				<item id="2490" chance="2100" />
+				<item id="2497" chance="280" />
+				<item id="2200" chance="2800" />
+				<item id="2434" chance="2800" />
+				<item id="2165" chance="140" />
+			</inside>
+		</item>
+		<item id="2463" chance="8400" />
+		<item id="2465" chance="1400" />
+		<item id="2478" chance="14000" />
+		<item id="2647" chance="5600" />
+		<item id="2667" countmax="4" chance="14000" />
+		<item id="2666" countmax="4" chance="14000" />
+		<item id="2148" countmax="81" chance="28500" />
+			<item id="28380" countmax="1" chance="500" /> <!-- BAU RARO -->
+    <item id="28382" countmax="1" chance="300" /> <!-- CHAVE RARO -->
+    <item id="26430" countmax="2" chance="5000" /> <!-- CRAFT GEM -->
+    <item id="2152" countmax="20" chance="100000" /> <!-- ATÉ 1K DE GOLD -->
+	</loot>
+	<script>
+        <event name="BossAutoRemove"/>
+    </script>
+</monster>

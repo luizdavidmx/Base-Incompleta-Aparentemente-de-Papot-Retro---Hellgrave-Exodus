@@ -1,0 +1,147 @@
+PriceEdit < TextEdit
+  id: edit
+  width: 85
+  anchors.verticalCenter: parent.verticalCenter
+  anchors.horizontalCenter: parent.horizontalCenter
+  @onSetup: |
+    self:setValidCharacters('0123456789')
+  SessionTrackerChildLootGold
+MainHeaderPanel < FlatPanel
+  height: 20
+  anchors.left: parent.left
+  anchors.right: parent.right
+  anchors.top: parent.top
+  Panel
+    id: itemPanel
+    anchors.top: parent.top
+    anchors.bottom: parent.bottom
+    anchors.left: parent.left
+    width: 160
+    Label
+      anchors.verticalCenter: parent.verticalCenter
+      anchors.horizontalCenter: parent.horizontalCenter
+      margin-left: 3
+      font: verdana-11px-rounded
+      !text: tr('Item')
+  Panel
+    anchors.top: parent.top
+    anchors.bottom: parent.bottom
+    anchors.left: prev.right
+    width: 130
+    Label
+      anchors.verticalCenter: parent.verticalCenter
+      anchors.horizontalCenter: parent.horizontalCenter
+      margin-left: 3
+      font: verdana-11px-rounded
+      !text: tr('Loot Value')
+  Panel
+    anchors.top: parent.top
+    anchors.bottom: parent.bottom
+    anchors.left: prev.right
+    width: 100
+    Label
+      anchors.verticalCenter: parent.verticalCenter
+      anchors.horizontalCenter: parent.horizontalCenter
+      margin-left: 3
+      font: verdana-11px-rounded
+      !text: tr('Use Value')
+ItemPricePanel < Panel
+  height: 40
+  visible: false
+  HorizontalSeparator
+    anchors.bottom: parent.bottom
+    anchors.left: parent.left
+    anchors.right: parent.right
+  Panel
+    id: itemPanel
+    anchors.top: parent.top
+    anchors.bottom: parent.bottom
+    anchors.left: parent.left
+    width: 160
+    Item
+      virtual: true
+      id: item
+      anchors.verticalCenter: parent.verticalCenter
+      anchors.left: parent.left
+      margin-left: 5
+    Label
+      id: name
+      anchors.verticalCenter: parent.verticalCenter
+      anchors.left: prev.right
+      margin-left: 3
+      text-auto-resize: true
+      font: verdana-11px-rounded
+  Panel
+    id: lootValue
+    anchors.top: parent.top
+    anchors.bottom: parent.bottom
+    anchors.left: prev.right
+    width: 130
+    PriceEdit
+      id: lootEdit
+  Panel
+    id: useValue
+    anchors.top: parent.top
+    anchors.bottom: parent.bottom
+    anchors.left: prev.right
+    width: 100
+    PriceEdit
+      id: useEdit
+MainWindow
+  id: pricesWindow
+  !text: tr('Set item prices')
+  size: 440 300
+  background-color: #AAAAAA
+
+  MainHeaderPanel
+  ScrollableFlatPanel
+    id: pricesItems
+    anchors.fill: parent
+    anchors.top: prev.bottom
+    anchors.bottom: bottomPanel.top
+    margin-bottom: 8
+    layout:
+      type: verticalBox
+    vertical-scrollbar: scrollBar
+  VerticalScrollBar
+    id: scrollBar
+    anchors.top: prev.top
+    anchors.bottom: prev.bottom
+    anchors.right: prev.right
+    step: 16
+    pixels-scroll: true
+    $!on:
+      width: 0
+  HorizontalSeparator
+    anchors.bottom: pricesItems.bottom
+    anchors.left: pricesItems.left
+    anchors.right: pricesItems.right
+
+  Panel
+    id: bottomPanel
+    height: 20
+    anchors.bottom: parent.bottom
+    anchors.left: parent.left
+    anchors.right: parent.right
+    TextEdit
+      id: searchText
+      width: 200
+      anchors.verticalCenter: parent.verticalCenter
+      placeholder: Enter item name
+      anchors.left: parent.left
+  
+    Button
+      text: Close
+      anchors.right: parent.right
+      anchors.verticalCenter: parent.verticalCenter
+      width: 50
+      @onClick: |
+        self:getParent():getParent():hide()
+    Button
+      text: Reset to Default
+      anchors.right: prev.left
+      margin-right: 5
+      anchors.verticalCenter: parent.verticalCenter
+      width: 105
+      @onClick: |
+        modules.game_sessiontracker.clearItemPrices()

@@ -1,0 +1,115 @@
+<monster name="Demon Crazy" nameDescription="a demon crazy" race="fire" experience="6000" speed="280">
+	<health now="8200" max="8200" />
+	<look type="544" corpse="5995" />
+	<targetchange interval="2000" chance="10" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="1" />
+		<flag targetdistance="1" />
+		<flag staticattack="70" />
+		<flag runonhealth="0" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" skill="120" attack="80" />
+		<attack name="manadrain" interval="2000" chance="13" range="7" min="-40" max="-100" />
+		<attack name="fire" interval="2000" chance="34" range="7" radius="7" target="1" min="-110" max="-200">
+			<attribute key="shootEffect" value="fire" />
+			<attribute key="areaEffect" value="firearea" />
+		</attack>
+		<attack name="firefield" interval="2000" chance="15" range="7" radius="1" target="1">
+			<attribute key="shootEffect" value="fire" />
+		</attack>
+		<attack name="energy" interval="2000" chance="14" length="8" spread="0" min="-300" max="-420">
+			<attribute key="areaEffect" value="energy" />
+		</attack>
+	</attacks>
+	<defenses armor="40" defense="65">
+		<defense name="healing" interval="2000" chance="15" min="90" max="150">
+			<attribute key="areaEffect" value="blueshimmer" />
+		</defense>
+	</defenses>
+	<immunities>
+		<immunity physical="0" />
+		<immunity energy="1" />
+		<immunity fire="1" />
+		<immunity poison="1" />
+		<immunity lifedrain="1" />
+		<immunity paralyze="1" />
+		<immunity outfit="1" />
+		<immunity drunk="1" />
+		<immunity invisible="1" />
+	</immunities>
+	<summons maxSummons="1">
+		<summon name="fire elemental" interval="2000" chance="9" max="1" />
+	</summons>
+	<voices interval="5000" chance="10">
+		<voice sentence="Your soul will be mine!" yell="1" />
+		<voice sentence="MUHAHAHAHA!" yell="1" />
+		<voice sentence="CHAMEK ATH UTHUL ARAK!" yell="1" />
+		<voice sentence="I SMELL FEEEEAAAAAR!" yell="1" />
+		<voice sentence="Your resistance is futile!" />
+	</voices>
+	<loot>
+		<item id="1987" chance="100000">
+			
+			<inside>
+				<item id="2396" chance="420" />
+				
+				<item id="2393" chance="700" />
+				
+				<item id="2520" chance="350" />
+				
+				<item id="2462" chance="840" />
+				
+				<item id="2514" chance="350" />
+				
+				<item id="1982" chance="910" />
+				
+				<item id="2171" chance="490" />
+				
+				<item id="2432" chance="1050" />
+				
+				<item id="2387" chance="7000" />
+				
+				<item id="2418" chance="1050" />
+				
+				<item id="2472" chance="70" />
+				
+			</inside>
+		</item>
+		<item id="2179" chance="770" />
+		
+		<item id="2678" countmax="3" chance="58500" />
+		
+		<item id="2470" chance="210" />
+		
+		<item id="2164" chance="1400" />
+		
+		<item id="2214" chance="350" />
+		
+		<item id="2795" countmax="6" chance="14000" />
+		
+		<item id="2149" chance="7700" />
+		
+		<item id="2176" chance="2100" />
+		
+		<item id="2151" chance="2450" />
+		
+		<item id="2165" chance="980" />
+		
+		<item id="2148" countmax="99" chance="52500" />
+		
+		<item id="2148" countmax="99" chance="45000" />
+		
+		<item id="2148" countmax="99" chance="37500" />
+		
+		<item id="2148" countmax="99" chance="30000" />
+		
+	</loot>
+</monster>

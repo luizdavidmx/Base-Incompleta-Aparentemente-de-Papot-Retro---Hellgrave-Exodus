@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<npc name="Brengus" script="Brengus.lua" walkinterval="2000" floorchange="0">
+	<health now="100" max="100" />
+	<look type="132" head="79" body="76" legs="76" feet="114" addons="0" />
+<voices>
+<voice text="Best weapons and armors in town!" interval2="100" margin="1" yell="no" />
+</voices>
+	<parameters>
+		<parameter key="module_shop" value="1" />
+		<parameter key="shop_buyable" value="
+			axe,2386,20;
+			brass helmet,2460,120;
+			brass shield,2511,65;
+			carlin sword,2395,473;
+			chain armor,2464,600;
+			chain helmet,2458,52;
+			chain legs,2648,240;
+			dagger,2379,5;
+			hand axe,2380,8;
+			leather armor,2467,35;
+			leather boots,2643,10;
+			leather helmet,2461,12;
+			rapier,2384,15;
+			sabre,2385,35;
+			sickle,2405,7;
+			spear,2389,10;
+			sword,2376,85;
+			wooden shield,2512,15;" />
+		<parameter key="shop_sellable" value="
+			axe,2386,7;
+			battle axe,2378,80;
+			battle hammer,2417,120;
+			battle shield,2513,95;
+			brass armor,2465,150;
+			brass helmet,2460,30;
+			chain armor,2464,70;
+			chain helmet,2458,17;
+			chain legs,2648,25;
+			dagger,2379,2;
+			halberd,2381,400;
+			hand axe,2380,4;
+			leather armor,2467,12;
+			leather helmet,2461,4;
+			mace,2398,30;
+			morning star,2394,100;
+			plate armor,2463,400;
+			rapier,2384,5;
+			sabre,2385,12;
+			short sword,2406,10;
+			spear,2389,3;
+			sword,2376,25;
+			steel helmet,2457,190;
+			steel shield,2509,80;
+			two handed sword,2377,450;
+			wooden shield,2512,5;" />
+	</parameters>
+</npc>

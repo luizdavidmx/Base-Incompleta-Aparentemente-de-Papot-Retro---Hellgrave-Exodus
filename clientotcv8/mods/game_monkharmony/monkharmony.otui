@@ -1,0 +1,40 @@
+MonkHarmonyBar < Panel
+  id: monkHarmonyBar
+  width: 29
+  height: 4
+  phantom: true
+  focusable: false
+  background-color: alpha
+  layout:
+    type: horizontalBox
+    spacing: 1
+
+  Panel
+    id: harmony1
+    width: 5
+    height: 4
+    background-color: #3a3a3acc
+
+  Panel
+    id: harmony2
+    width: 5
+    height: 4
+    background-color: #3a3a3acc
+
+  Panel
+    id: harmony3
+    width: 5
+    height: 4
+    background-color: #3a3a3acc
+
+  Panel
+    id: harmony4
+    width: 5
+    height: 4
+    background-color: #3a3a3acc
+
+  Panel
+    id: harmony5
+    width: 5
+    height: 4
+    background-color: #3a3a3acc

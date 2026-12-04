@@ -1,0 +1,12 @@
+Module
+  name: game_battlepass
+  description: Game pass
+  author: Oskar
+  website: https://myproject.com.br/
+  scripts: [ game_battlepass ]
+  
+  sandboxed: true
+  autoload: true
+  
+  @onLoad: onLoad()
+  @onUnload: onUnload()

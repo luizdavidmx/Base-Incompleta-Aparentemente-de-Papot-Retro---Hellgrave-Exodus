@@ -1,0 +1,361 @@
+DailyRewardItem < Item
+  virtual: true
+  size: 36 36
+  anchors.horizontalcenter: parent.horizontalcenter
+  anchors.verticalcenter: parent.verticalcenter
+  image-source:
+  border-width: 0
+  padding: 0
+
+DailyRewardProgressBox < UIWidget
+  virtual: true
+  size: 66 20
+  image-source: images/1pixel-down-frame
+  image-border: 5
+
+  UIWidget
+    id: backdrop
+    image-source: images/backdrop-dark-grey
+    image-border: 5
+    anchors.fill: parent
+    margin: 1
+    phantom: true
+
+  UIWidget
+    id: check
+    anchors.fill: parent
+    icon-source: images/icon-checkmark
+    icon-align: center
+    visible: false
+    phantom: true
+
+  UIWidget
+    id: locked
+    anchors.fill: parent
+    icon-source: images/icon-lock-red
+    icon-align: center
+    visible: false
+    phantom: true
+
+  ProgressBar
+    id: timerBar
+    anchors.fill: parent
+    margin: 1
+    percent: 100
+    minimum: 0
+    maximum: 100
+    image-source: images/tprogress
+    visible: false
+
+  Label
+    id: timerText
+    anchors.fill: parent
+    font: verdana-11px-rounded
+    color: #ffffff
+    text-align: center
+    visible: false
+    phantom: true
+
+DailyRewardBoxCip < UIWidget
+  virtual: true
+  size: 80 92
+  margin: 2
+
+  UIButton
+    id: rewardButton
+    size: 66 66
+    anchors.top: parent.top
+    anchors.left: parent.left
+    image-source: images/button-9grid-idle
+    image-border: 5
+    phantom: false
+
+    $pressed !$disabled:
+      image-source: images/button-9grid-pressed
+
+    $disabled:
+      image-source: images/1pixel-down-frame
+      image-border: 5
+
+    UIWidget
+      id: background
+      image-source: images/backdrop-dark-grey
+      image-border: 5
+      anchors.fill: parent
+      margin: 1
+      phantom: true
+
+    Panel
+      id: rewards
+      anchors.centerIn: parent
+      size: 40 40
+      phantom: true
+
+    UIWidget
+      id: disabled
+      image-source: images/ditherpattern
+      anchors.fill: parent
+      margin: 1
+      visible: false
+      phantom: true
+
+    UIWidget
+      id: lockIcon
+      image-source: images/lock.png
+      image-color: #FFFFFFDD
+      size: 32 32
+      anchors.centerIn: parent
+      visible: false
+      phantom: true
+
+  UIWidget
+    id: arrow
+    size: 14 20
+    icon-source: images/icon-rewardarrow-active
+    icon-align: center
+    anchors.verticalcenter: rewardButton.verticalcenter
+    anchors.left: rewardButton.right
+    margin-left: 2
+    phantom: true
+
+    $disabled:
+      icon-source: images/icon-rewardarrow-inactive
+
+  DailyRewardProgressBox
+    id: progress
+    anchors.top: rewardButton.bottom
+    anchors.horizontalcenter: rewardButton.horizontalcenter
+    margin-top: 6
+
+DailyRewardChoiceOption < UIWidget
+  virtual: true
+  size: 78 94
+  margin: 2
+  image-source: /images/ui/panel_side
+  image-border: 8
+
+  Item
+    id: choiceItem
+    size: 40 40
+    anchors.top: parent.top
+    anchors.horizontalcenter: parent.horizontalcenter
+    margin-top: 8
+
+  Label
+    id: choiceName
+    anchors.top: choiceItem.bottom
+    anchors.left: parent.left
+    anchors.right: parent.right
+    margin-top: 6
+    margin-left: 3
+    margin-right: 3
+    height: 32
+    font: verdana-11px-rounded
+    color: #ffffff
+    text-align: center
+    text-wrap: true
+
+DailyRewardChoiceWindow < UIWindow
+  virtual: true
+  id: dailyRewardChoiceWindow
+  size: 580 180
+  text: Choose Reward
+  draggable: true
+  moveable: true
+  image-source: /images/ui/window
+  image-border: 6
+  image-border-top: 27
+  text-offset: 0 3
+  font: verdana-11px-rounded
+  color: #ffffff
+  @onEscape: modules.game_daily_rewards.closeChoiceWindow()
+
+  UIButton
+    id: closeChoiceButton
+    anchors.top: parent.top
+    anchors.right: parent.right
+    size: 14 14
+    margin: 3
+    image-source: /images/ui/miniwindow_buttons
+    image-clip: 28 0 14 14
+
+  Label
+    id: choiceTitle
+    anchors.top: parent.top
+    anchors.left: parent.left
+    anchors.right: parent.right
+    margin-top: 34
+    height: 18
+    font: verdana-11px-rounded
+    color: #ffd700
+    text-align: center
+
+  Panel
+    id: optionsPanel
+    anchors.top: choiceTitle.bottom
+    anchors.left: parent.left
+    anchors.right: parent.right
+    anchors.bottom: parent.bottom
+    margin-top: 8
+    margin-left: 8
+    margin-right: 8
+    margin-bottom: 8
+    layout:
+      type: horizontalBox
+      spacing: 6
+
+DailyRewardConfirmWindow < UIWindow
+  virtual: true
+  id: dailyRewardConfirmWindow
+  size: 300 190
+  text: Confirm Reward
+  draggable: true
+  moveable: true
+  image-source: /images/ui/window
+  image-border: 6
+  image-border-top: 27
+  text-offset: 0 3
+  font: verdana-11px-rounded
+  color: #ffffff
+  @onEscape: modules.game_daily_rewards.closeConfirmWindow()
+
+  UIButton
+    id: closeConfirmButton
+    anchors.top: parent.top
+    anchors.right: parent.right
+    size: 14 14
+    margin: 3
+    image-source: /images/ui/miniwindow_buttons
+    image-clip: 28 0 14 14
+
+  Label
+    id: confirmTitle
+    anchors.top: parent.top
+    anchors.left: parent.left
+    anchors.right: parent.right
+    margin-top: 34
+    height: 18
+    font: verdana-11px-rounded
+    color: #ffd700
+    text-align: center
+
+  Item
+    id: confirmItem
+    size: 44 44
+    anchors.top: confirmTitle.bottom
+    anchors.horizontalcenter: parent.horizontalcenter
+    margin-top: 8
+
+  Label
+    id: confirmText
+    anchors.top: confirmItem.bottom
+    anchors.left: parent.left
+    anchors.right: parent.right
+    margin-top: 8
+    margin-left: 12
+    margin-right: 12
+    height: 42
+    font: verdana-11px-rounded
+    color: #ffffff
+    text-align: center
+    text-wrap: true
+
+  Button
+    id: yesButton
+    text: YES
+    width: 80
+    height: 22
+    anchors.bottom: parent.bottom
+    anchors.right: parent.horizontalcenter
+    margin-right: 6
+    margin-bottom: 10
+    color: #00ff00
+
+  Button
+    id: noButton
+    text: NO
+    width: 80
+    height: 22
+    anchors.bottom: parent.bottom
+    anchors.left: parent.horizontalcenter
+    margin-left: 6
+    margin-bottom: 10
+    color: #ff5555
+
+UIWindow
+  id: dailyRewardsWindow
+  size: 630 236
+  text: Daily Rewards
+  draggable: true
+  moveable: true
+  image-source: /images/ui/window
+  image-border: 6
+  image-border-top: 27
+  text-offset: 0 3
+  font: verdana-11px-rounded
+  color: #ffffff
+  @onEscape: modules.game_daily_rewards.toggle()
+
+  UIButton
+    id: closeButton
+    anchors.top: parent.top
+    anchors.right: parent.right
+    size: 14 14
+    margin: 3
+    image-source: /images/ui/miniwindow_buttons
+    image-clip: 28 0 14 14
+    @onClick: modules.game_daily_rewards.toggle()
+
+  UIScrollArea
+    id: rewardsPanel
+    anchors.top: parent.top
+    anchors.left: parent.left
+    anchors.right: parent.right
+    margin-top: 32
+    height: 104
+    padding-left: 6
+    padding-right: 6
+    padding-top: 4
+    layout:
+      type: grid
+      cell-size: 84 92
+      cell-spacing: 2
+      flow: true
+
+  UIWidget
+    id: bottomBar
+    anchors.top: rewardsPanel.bottom
+    anchors.left: parent.left
+    anchors.right: parent.right
+    anchors.bottom: parent.bottom
+    margin-top: 8
+    margin-left: 6
+    margin-right: 6
+    margin-bottom: 8
+    image-source: images/2pixel-up-frame-borderimage
+    image-border: 5
+
+    Label
+      id: statusText
+      anchors.top: parent.top
+      anchors.left: parent.left
+      anchors.right: parent.right
+      margin-top: 8
+      margin-left: 8
+      margin-right: 8
+      height: 32
+      font: verdana-11px-rounded
+      color: #C0C0C0
+      text-align: center
+      text-wrap: true
+
+    Button
+      id: statusClaimButton
+      text: CLAIM
+      width: 90
+      height: 20
+      anchors.top: statusText.bottom
+      anchors.horizontalcenter: parent.horizontalcenter
+      margin-top: 4
+      color: #00ff00
+      visible: false

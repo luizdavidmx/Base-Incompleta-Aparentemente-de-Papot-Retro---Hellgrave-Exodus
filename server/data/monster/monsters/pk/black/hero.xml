@@ -1,0 +1,91 @@
+<monster name="Diabolic Hero" nameDescription="a diabolic hero" race="blood" experience="3600" speed="360" skull="black">
+  <health now="4200" max="4200" />
+  <look type="73" corpse="20415" />
+  <targetchange interval="2000" chance="5" />
+
+  <flags>
+    <flag summonable="0" />
+    <flag attackable="1" />
+    <flag hostile="1" />
+    <flag illusionable="0" />
+    <flag convinceable="0" />
+    <flag pushable="0" />
+    <flag canpushitems="1" />
+    <flag canpushcreatures="1" />
+    <flag targetdistance="1" />
+    <flag staticattack="90" />
+    <flag runonhealth="0" />
+    <flag canwalkonfire="0" />
+  </flags>
+
+  <attacks>
+    <attack name="melee" interval="2000" skill="45" attack="60" />
+    <attack name="physical" interval="2000" chance="25" range="7" min="-1" max="-375">
+      <attribute key="shootEffect" value="arrow" />
+    </attack>
+  </attacks>
+
+  <defenses armor="35" defense="50">
+    <defense name="healing" interval="2000" chance="10" min="0" max="3">
+      <attribute key="areaEffect" value="blueshimmer" />
+    </defense>
+  </defenses>
+
+  <immunities>
+    <immunity physical="0" />
+    <immunity energy="1" />
+    <immunity fire="1" />
+    <immunity poison="1" />
+    <immunity lifedrain="0" />
+    <immunity paralyze="1" />
+    <immunity outfit="1" />
+    <immunity drunk="1" />
+    <immunity invisible="1" />
+  </immunities>
+
+  <voices interval="5000" chance="10">
+    <voice sentence="Let's have a fight!" />
+    <voice sentence="Welcome to my battleground." />
+    <voice sentence="Have you seen princess Lumelia?" />
+    <voice sentence="I will sing a tune at your grave." />
+  </voices>
+
+  <loot>
+    <item id="1987" chance="100000">
+      <inside>
+        <item id="2377" chance="3150" />
+        <item id="2661" chance="5250" />
+        <item id="2391" chance="1890" />
+        <item id="2164" chance="1050" />
+        <item id="2114" chance="168" />
+        <item id="2491" chance="1260" />
+        <item id="2519" chance="840" />
+        <item id="2392" chance="1890" />
+        <item id="2407" chance="840" />
+        <item id="2456" chance="21000" />
+        <item id="2121" chance="8400" />
+      </inside>
+    </item>
+
+    <item id="2487" chance="735" />
+    <item id="2488" chance="525" />
+    <item id="2652" chance="16800" />
+    <item id="2666" countmax="3" chance="31500" />
+    <item id="1949" chance="100000" />
+    <item id="2544" countmax="60" chance="100000" />
+    <item id="2744" chance="31500" />
+    <item id="2681" chance="31500" />
+    <item id="2071" chance="25200" />
+    <item id="2120" chance="37800" />
+    <item id="2148" countmax="90" chance="100000" />
+  		<item id="28383" countmax="1" chance="400" /> <!-- BAU EPIC -->
+    <item id="28385" countmax="1" chance="300" /> <!-- CHAVE EPIC -->
+    <item id="28386" countmax="1" chance="200" /> <!-- BAU LENDARIO -->
+    <item id="28388" countmax="1" chance="100" /> <!-- CHAVE LENDARIO -->
+    <item id="26430" countmax="4" chance="20000" /> <!-- CRAFT GEM -->
+    <item id="2152" countmax="60" chance="100000" /> <!-- ATÉ 6K DE GOLD -->
+	</loot>
+  <script>
+        <event name="BossAutoRemove"/>
+    </script>
+</monster>

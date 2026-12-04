@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<npc name="Siflind" script="Silfind.lua" walkinterval="2000">
+	<health now="100" max="100" />
+	<look type="158" head="76" body="81" legs="95" feet="114" addons="1" />
+	<parameters>
+		<parameter key="module_shop" value="1" />
+		<parameter key="shop_buyable" value="
+			blank rune,2260,10;
+			vial of lifefluid,28328,60;
+			vial of manafluid,28327,100;
+			spellbook,2175,150;" />
+		<parameter key="shop_sellable" value="
+			vial,2006,5;" />
+	</parameters>
+</npc>

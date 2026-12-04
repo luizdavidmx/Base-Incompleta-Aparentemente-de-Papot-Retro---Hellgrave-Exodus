@@ -1,0 +1,12 @@
+Module
+  name: game_huntingareas
+  description: Displays hunting areas with recommended level and description on minimap.
+  author: 
+  website: https://myproject.com.br/
+  autoload: true
+  sandboxed: true
+  scripts:
+    - game_huntingareas
+    - huntingminimap
+  @onLoad: init()
+  @onUnload: terminate()

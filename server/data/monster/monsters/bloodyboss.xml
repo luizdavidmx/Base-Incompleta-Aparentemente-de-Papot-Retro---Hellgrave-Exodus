@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<monster name="Bloody Boss" nameDescription="a bloody boss" race="blood" experience="80000" speed="240">
+	<health now="10" max="10"/>
+	<look type="513" corpse="28288"/>
+	<targetchange interval="1000" chance="3"/>
+	<flags>
+		<flag summonable="0"/>
+		<flag attackable="1"/>
+		<flag hostile="1"/>
+		<flag illusionable="1"/>
+		<flag convinceable="0"/>
+		<flag pushable="0"/>
+		<flag canpushitems="1"/>
+		<flag canpushcreatures="1"/>
+		<flag targetdistance="1"/>
+		<flag staticattack="90"/>
+		<flag runonhealth="0"/>
+		<flag canwalkonenergy="1"/>
+		<flag canwalkonpoison="1"/>
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" skill="80" attack="80"/>
+		<attack name="energy" interval="2000" chance="14" length="8" spread="0" min="-200" max="-320">
+			<attribute key="areaEffect" value="energy"/>
+		</attack>
+		<attack name="fire" interval="1000" chance="30" range="5" length="8" spread="3" min="-200" max="-515">
+			<attribute key="areaEffect" value="fire"/>
+		</attack>
+		<attack name="poison" interval="2000" chance="12" length="8" spread="3" min="-60" max="-300">
+			<attribute key="areaEffect" value="poison"/>
+		</attack>
+		<attack name="melee" interval="1000" chance="20" range="7" radius="3" target="0" min="-150" max="-250">
+			<attribute key="areaEffect" value="explosionarea"/>
+		</attack>
+	</attacks>
+	<defenses armor="25" defense="25"/>
+	<elements>
+		<element firePercent="10"/>
+		<element energyPercent="10"/>
+		<element physicalPercent="10"/>
+		<element deathPercent="10"/>
+		<element icePercent="-20"/>
+	</elements>
+	<immunities>
+		<immunity paralyze="1"/>
+		<immunity invisible="1"/>
+	</immunities>
+	<summons maxSummons="4">
+		<summon name="dark demon" interval="1000" chance="5" max="4"/>
+	</summons>
+	<voices interval="5000" chance="10">
+		<voice sentence="Your blood will be in my stomach soon!" yell="1"/>
+		<voice sentence="MUHAHAHAHA you are too weak!" yell="1"/>
+		<voice sentence="What a delicious blood you humans have!" yell="1"/>
+	</voices>
+	<loot>
+		<item id="2455" chance="100000"/>
+		<!-- crossbow -->
+	</loot>
+</monster>

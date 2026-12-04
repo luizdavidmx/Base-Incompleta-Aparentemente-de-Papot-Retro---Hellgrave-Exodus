@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<monster name="Demon Skeleton" nameDescription="a demon skeleton" race="undead" experience="240" speed="200" manacost="620">
+	<health now="400" max="400"/>
+	<look type="37" corpse="5963"/>
+	<targetchange interval="2000" chance="5"/>
+	<flags>
+		<flag summonable="1"/>
+		<flag attackable="1"/>
+		<flag hostile="1"/>
+		<flag illusionable="1"/>
+		<flag convinceable="1"/>
+		<flag pushable="0"/>
+		<flag canpushitems="1"/>
+		<flag canpushcreatures="1"/>
+		<flag targetdistance="1"/>
+		<flag staticattack="90"/>
+		<flag runonhealth="0"/>
+		<flag canwalkonenergy="0"/>
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" skill="80" attack="53"/>
+		<attack name="lifedrain" interval="2000" chance="10" range="1" min="-30" max="-50"/>
+	</attacks>
+	<defenses armor="45" defense="45"/>
+	<immunities>
+		<immunity energy="0"/>
+		<immunity fire="1"/>
+		<immunity poison="1"/>
+		<immunity lifedrain="1"/>
+		<immunity paralyze="1"/>
+		<immunity outfit="0"/>
+		<immunity drunk="0"/>
+		<immunity invisible="0"/>
+	</immunities>
+	<loot>
+		<item id="1987" chance="100000">
+			<!-- bag -->
+			<inside>
+				<item id="2194" chance="300"/>
+				<!-- mysterious fetish -->
+				<item id="2178" chance="200"/>
+				<!-- mind stone -->
+				<item id="2515" chance="100"/>
+				<!-- guardian shield :: Def 30 -->
+				<item id="2459" chance="2000"/>
+				<!-- iron helmet :: Arm 5 -->
+				<item id="2513" chance="1000"/>
+				<!-- battle shield :: Def 23 -->
+				<item id="2417" chance="3000"/>
+				<!-- battle hammer :: Def 14 :: Atk 24 -->
+			</inside>
+		</item>
+		<item id="2050" chance="50000"/>
+		<!-- torch -->
+		<item id="2399" countmax="3" chance="10000"/>
+		<!-- throwing star :: Atk 30 -->
+		<item id="2148" countmax="25" chance="30000"/>
+		<item id="2148" countmax="20" chance="40000"/>
+		<!-- gold coin -->
+	</loot>
+</monster>

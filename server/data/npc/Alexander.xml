@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<npc name="Alexander" script="Alexander.lua" walkinterval="2000" floorchange="0">
+	<health now="100" max="100" />
+	<look type="130" head="96" body="71" legs="63" feet="97" addons="0" />
+	<parameters>
+		<parameter key="module_shop" value="1" />
+		<parameter key="shop_buyable" value="
+			blank rune,2260,10;
+			life ring,2168,900;
+			crystal ball,2192,530;
+			spellbook,2175,150;" />
+		<parameter key="shop_sellable" value="
+			crystal ball,2192,190;
+			life crystal,2177,85;
+			mind stone,2178,170;" />
+	</parameters>
+</npc>

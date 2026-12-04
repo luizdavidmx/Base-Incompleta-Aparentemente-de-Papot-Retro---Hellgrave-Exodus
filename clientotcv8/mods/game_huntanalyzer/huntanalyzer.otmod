@@ -1,0 +1,12 @@
+Module
+  name: game_huntanalyzer
+  description: Hunt Analyzer
+  author: Klank
+  website: https://myproject.com.br/
+  sandboxed: true
+  scripts: [ InputAnalyser, ImpactAnalyser, MiscTracker, huntanalyzer ]
+  autoload: true
+  @onLoad: init()
+  @onUnload: terminate()
+  dependencies:
+    - game_interface

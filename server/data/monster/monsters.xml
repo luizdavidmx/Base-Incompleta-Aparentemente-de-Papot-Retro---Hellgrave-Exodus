@@ -1,0 +1,1273 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<monsters>
+
+
+	<!-- BLOOD BROTHERS -->
+	<monster name="Boreth" file="monsters/boreth.xml" />
+     <monster name="Lersatio" file="monsters/lersatio.xml" />
+     <monster name="Marziel" file="monsters/marziel.xml" />
+     <monster name="Arthei" file="monsters/arthei.xml" />
+
+	<monster name="Zarcorix of Yalahar" file="zarcorix of yalahar.xml" />
+
+	<!-- DUNGEONS -->
+
+	<monster name="Dungeon Minotaur" file="monsters/dungeons/1/minotaur.xml"/>
+	<monster name="Dungeon Minotaur Guard" file="monsters/dungeons/1/minotaur_guard.xml"/>
+	<monster name="Dungeon Minotaur Mage" file="monsters/dungeons/1/minotaur_mage.xml"/>
+	<monster name="Dungeon Minotaur Archer" file="monsters/dungeons/1/minotaur_archer.xml"/>
+	<monster name="Minotaur King" file="monsters/dungeons/1/abyssal_minotaur.xml"/>
+
+	<monster name="Forgotten Hero" file="monsters/dungeons/2/hero.xml"/>
+	<monster name="Forgotten Monk" file="monsters/dungeons/2/monk.xml"/>
+	<monster name="Forgotten Priestess" file="monsters/dungeons/2/priestess.xml"/>
+	<monster name="Soulless Priestess" file="monsters/dungeons/2/soulless_priestess.xml"/>
+	<monster name="Soulless Hero" file="monsters/dungeons/2/abyssal_hero.xml"/>
+
+	<monster name="Savage Hydra" file="monsters/dungeons/3/hydra.xml"/>
+	<monster name="Savage Spawn" file="monsters/dungeons/3/serpent_spawn.xml"/>
+	<monster name="Unconquerable Hydra" file="monsters/dungeons/3/abyssal_hydra.xml"/>
+
+
+	<monster name="Dungeon Crystal" file="monsters/dungeons/crystal.xml"/>
+
+	<monster name="Madness Warlock" file="monsters/dungeons/4/warlock.xml"/>
+	<monster name="Lunatic Infernalist" file="monsters/dungeons/4/infernalist.xml"/>
+	<monster name="Corrupted Yalahari" file="monsters/dungeons/4/yalahari.xml"/>
+	<monster name="Insane Zarabustor" file="monsters/dungeons/4/abyssal.xml"/>
+
+	<monster name="Hungry Abyssal Torturer" file="monsters/dungeons/5/boss_summon.xml"/>
+	<monster name="Hungry Dark Torturer" file="monsters/dungeons/5/darktorturer.xml"/>
+	<monster name="Voracious Destroyer" file="monsters/dungeons/5/destroyer.xml"/>
+	<monster name="Insatiable Fury" file="monsters/dungeons/5/fury.xml"/>
+	<monster name="The Hungry Abyss" file="monsters/dungeons/5/abyssal.xml"/>
+
+	<monster name="Dark Knowledge Book" file="monsters/dungeons/4/book.xml"/>
+
+
+
+	<!-- BOSSES DE TASKS -->
+	<monster name="Alfa Ancient Scarab" file="monsters/boss_task/ancient_scarab.xml" />
+	<monster name="Alfa Barbarian Bloodwalker" file="monsters/boss_task/barbarian_bloodwalker.xml" />
+	<monster name="Alfa Blue Djinn" file="monsters/boss_task/blue_djinn.xml" />
+	<monster name="Alfa Cyclops" file="monsters/boss_task/cyclops.xml" />
+	<monster name="Alfa Dark Torturer" file="monsters/boss_task/dark_torturer.xml" />
+	<monster name="Alfa Demon" file="monsters/boss_task/demon.xml" />
+	<monster name="Alfa Dragon Lord" file="monsters/boss_task/dragon_lord.xml" />
+	<monster name="Alfa Dwarf" file="monsters/boss_task/dwarf.xml" />
+	<monster name="Alfa Elf" file="monsters/boss_task/elf.xml" />
+	<monster name="Alfa Elf Arcanist" file="monsters/boss_task/elf_arcanist.xml" />
+	<monster name="Alfa Goblin" file="monsters/boss_task/goblin.xml" />
+	<monster name="Alfa Green Djinn" file="monsters/boss_task/green_djinn.xml" />
+	<monster name="Alfa Hydra" file="monsters/boss_task/hydra.xml" />
+	<monster name="Alfa Ice Witch" file="monsters/boss_task/ice_witch.xml" />
+	<monster name="Alfa Larva" file="monsters/boss_task/larva.xml" />
+	<monster name="Alfa Mammoth" file="monsters/boss_task/mammoth.xml" />
+	<monster name="Alfa Minotaur Guard" file="monsters/boss_task/minotaur_guard.xml" />
+	<monster name="Alfa Necromancer" file="monsters/boss_task/necromancer.xml" />
+	<monster name="Alfa Orc Warlord" file="monsters/boss_task/orc_warlord.xml" />
+	<monster name="Alfa Rat" file="monsters/boss_task/rat.xml" />
+	<monster name="Alfa Rotworm" file="monsters/boss_task/rotworm.xml" />
+	<monster name="Alfa Serpent Spawn" file="monsters/boss_task/serpent_spawn.xml" />
+	<monster name="Alfa Tarantula" file="monsters/boss_task/tarantula.xml" />
+	<monster name="Alfa Tortoise" file="monsters/boss_task/tortoise.xml" />
+	<monster name="Alfa Troll" file="monsters/boss_task/troll.xml" />
+	<monster name="Alfa Valkyrie" file="monsters/boss_task/valkyrie.xml" />
+	<monster name="Alfa Vampire" file="monsters/boss_task/vampire.xml" />
+	<monster name="Alfa Warlock" file="monsters/boss_task/warlock.xml" />
+	<monster name="Alfa Wasp" file="monsters/boss_task/wasp.xml" />
+	<monster name="Alfa Wolf" file="monsters/boss_task/wolf.xml" />
+
+
+	<!-- ARENA SVARGROND -->
+	<monster name="Frostfur" file="monsters/frostfur.xml" />
+	
+
+	<monster name="top" file="monsters/podium_dummy.xml" />
+
+	<monster name="War Castle Crystal A" file="monsters/crystal.xml" />
+	<monster name="War Castle Crystal B" file="monsters/crystalb.xml" />
+
+	<monster name="War Castle Main Crystal A" file="monsters/maincrystal.xml" />
+	<monster name="War Castle Main Crystal B" file="monsters/maincrystalb.xml" />
+
+
+
+
+	<!-- MONSTROS PK-->
+
+	<!-- Behemoth-->
+	<monster name="Blightburn Behemoth" file="monsters/pk/white/behemoth.xml" />
+	<monster name="Infernal Behemoth" file="monsters/pk/red/behemoth.xml" />
+	<monster name="Diabolic Behemoth" file="monsters/pk/black/behemoth.xml" />
+
+	<!-- Black Knight-->
+	<monster name="Blightburn Black Knight" file="monsters/pk/white/black_knight.xml" />
+	<monster name="Infernal Black Knight" file="monsters/pk/red/black_knight.xml" />
+	<monster name="Diabolic Black Knight" file="monsters/pk/black/black_knight.xml" />
+
+
+	<!-- bonebeast-->
+	<monster name="Blightburn Bonebeast" file="monsters/pk/white/bonebeast.xml" />
+	<monster name="Infernal Bonebeast" file="monsters/pk/red/bonebeast.xml" />
+	<monster name="Diabolic Bonebeast" file="monsters/pk/black/bonebeast.xml" />
+
+	<!-- bug-->
+	<monster name="Blightburn Bug" file="monsters/pk/white/bug.xml" />
+	<monster name="Infernal Bug" file="monsters/pk/red/bug.xml" />
+	<monster name="Diabolic Bug" file="monsters/pk/black/bug.xml" />
+
+	<!-- cave_rat-->
+	<monster name="Blightburn Cave Rat" file="monsters/pk/white/cave_rat.xml" />
+	<monster name="Infernal Cave Rat" file="monsters/pk/red/cave_rat.xml" />
+	<monster name="Diabolic Cave Rat" file="monsters/pk/black/cave_rat.xml" />
+
+	<!-- crocodile-->
+	<monster name="Blightburn Crocodile" file="monsters/pk/white/crocodile.xml" />
+	<monster name="Infernal Crocodile" file="monsters/pk/red/crocodile.xml" />
+	<monster name="Diabolic Crocodile" file="monsters/pk/black/crocodile.xml" />
+
+	<!-- crypt_shambler-->
+	<monster name="Blightburn Crypt Shambler" file="monsters/pk/white/crypt_shambler.xml" />
+	<monster name="Infernal Crypt Shambler" file="monsters/pk/red/crypt_shambler.xml" />
+	<monster name="Diabolic Crypt Shambler" file="monsters/pk/black/crypt_shambler.xml" />
+
+
+	<!-- cyclops-->
+	<monster name="Blightburn Cyclops" file="monsters/pk/white/cyclops.xml" />
+	<monster name="Infernal Cyclops" file="monsters/pk/red/cyclops.xml" />
+	<monster name="Diabolic Cyclops" file="monsters/pk/black/cyclops.xml" />
+
+	<!-- demon-->
+	<monster name="Blightburn Demon" file="monsters/pk/white/demon.xml" />
+	<monster name="Infernal Demon" file="monsters/pk/red/demon.xml" />
+	<monster name="Diabolic Demon" file="monsters/pk/black/demon.xml" />
+
+	<!-- demon_skeleton-->
+	<monster name="Blightburn Demon Skeleton" file="monsters/pk/white/demon_skeleton.xml" />
+	<monster name="Infernal Demon Skeleton" file="monsters/pk/red/demon_skeleton.xml" />
+	<monster name="Diabolic Demon Skeleton" file="monsters/pk/black/demon_skeleton.xml" />
+
+	<!-- dragon-->
+	<monster name="Blightburn Dragon" file="monsters/pk/white/dragon.xml" />
+	<monster name="Infernal Dragon" file="monsters/pk/red/dragon.xml" />
+	<monster name="Diabolic Dragon" file="monsters/pk/black/dragon.xml" />
+
+	<!-- dragon_lord-->
+	<monster name="Blightburn Dragon Lord" file="monsters/pk/white/dragon_lord.xml" />
+	<monster name="Infernal Dragon Lord" file="monsters/pk/red/dragon_lord.xml" />
+	<monster name="Diabolic Dragon Lord" file="monsters/pk/black/dragon_lord.xml" />
+
+	<!-- dwarf-->
+	<monster name="Blightburn Dwarf" file="monsters/pk/white/dwarf.xml" />
+	<monster name="Infernal Dwarf" file="monsters/pk/red/dwarf.xml" />
+	<monster name="Diabolic Dwarf" file="monsters/pk/black/dwarf.xml" />
+
+	<!-- dwarf_geomancer-->
+	<monster name="Blightburn Dwarf Geomancer" file="monsters/pk/white/dwarf_geomancer.xml" />
+	<monster name="Infernal Dwarf Geomancer" file="monsters/pk/red/dwarf_geomancer.xml" />
+	<monster name="Diabolic Dwarf Geomancer" file="monsters/pk/black/dwarf_geomancer.xml" />
+
+
+	<!-- dwarf_guard-->
+	<monster name="Blightburn Dwarf Guard" file="monsters/pk/white/dwarf_guard.xml" />
+	<monster name="Infernal Dwarf Guard" file="monsters/pk/red/dwarf_guard.xml" />
+	<monster name="Diabolic Dwarf Guard" file="monsters/pk/black/dwarf_guard.xml" />
+
+
+	<!-- dwarf_soldier-->
+	<monster name="Blightburn Dwarf Soldier" file="monsters/pk/white/dwarf_soldier.xml" />
+	<monster name="Infernal Dwarf Soldier" file="monsters/pk/red/dwarf_soldier.xml" />
+	<monster name="Diabolic Dwarf Soldier" file="monsters/pk/black/dwarf_soldier.xml" />
+
+
+	<!-- elf-->
+	<monster name="Blightburn Elf" file="monsters/pk/white/elf.xml" />
+	<monster name="Infernal Elf" file="monsters/pk/red/elf.xml" />
+	<monster name="Diabolic Elf" file="monsters/pk/black/elf.xml" />
+
+	<!-- elf_arcanist-->
+	<monster name="Blightburn Elf Arcanist" file="monsters/pk/white/elf_arcanist.xml" />
+	<monster name="Infernal Elf Arcanist" file="monsters/pk/red/elf_arcanist.xml" />
+	<monster name="Diabolic Elf Arcanist" file="monsters/pk/black/elf_arcanist.xml" />
+
+
+	<!-- elf_scout-->
+	<monster name="Blightburn Elf Scout" file="monsters/pk/white/elf_scout.xml" />
+	<monster name="Infernal Elf Scout" file="monsters/pk/red/elf_scout.xml" />
+	<monster name="Diabolic Elf Scout" file="monsters/pk/black/elf_scout.xml" />
+
+
+	<!-- frost_dragon-->
+	<monster name="Blightburn Frost Dragon" file="monsters/pk/white/frost_dragon.xml" />
+	<monster name="Infernal Frost Dragon" file="monsters/pk/red/frost_dragon.xml" />
+	<monster name="Diabolic Frost Dragon" file="monsters/pk/black/frost_dragon.xml" />
+
+
+	<!-- frost_troll-->
+	<monster name="Blightburn Frost Troll" file="monsters/pk/white/frost_troll.xml" />
+	<monster name="Infernal Frost Troll" file="monsters/pk/red/frost_troll.xml" />
+	<monster name="Diabolic Frost Troll" file="monsters/pk/black/frost_troll.xml" />
+
+	<!-- ghost-->
+	<monster name="Blightburn Ghost" file="monsters/pk/white/ghost.xml" />
+	<monster name="Infernal Ghost" file="monsters/pk/red/ghost.xml" />
+	<monster name="Diabolic Ghost" file="monsters/pk/black/ghost.xml" />
+
+
+	<!-- ghoul-->
+	<monster name="Blightburn Ghoul" file="monsters/pk/white/ghoul.xml" />
+	<monster name="Infernal Ghoul" file="monsters/pk/red/ghoul.xml" />
+	<monster name="Diabolic Ghoul" file="monsters/pk/black/ghoul.xml" />
+
+
+	<!-- giant_spider-->
+	<monster name="Blightburn Giant Spider" file="monsters/pk/white/giant_spider.xml" />
+	<monster name="Infernal Giant Spider" file="monsters/pk/red/giant_spider.xml" />
+	<monster name="Diabolic Giant Spider" file="monsters/pk/black/giant_spider.xml" />
+
+
+	<!-- hero-->
+	<monster name="Blightburn Hero" file="monsters/pk/white/hero.xml" />
+	<monster name="Infernal Hero" file="monsters/pk/red/hero.xml" />
+	<monster name="Diabolic Hero" file="monsters/pk/black/hero.xml" />
+
+
+	<!-- hunter-->
+	<monster name="Blightburn Hunter" file="monsters/pk/white/hunter.xml" />
+	<monster name="Infernal Hunter" file="monsters/pk/red/hunter.xml" />
+	<monster name="Diabolic Hunter" file="monsters/pk/black/hunter.xml" />
+
+
+	<!-- hydra-->
+	<monster name="Blightburn Hydra" file="monsters/pk/white/hydra.xml" />
+	<monster name="Infernal Hydra" file="monsters/pk/red/hydra.xml" />
+	<monster name="Diabolic Hydra" file="monsters/pk/black/hydra.xml" />
+
+
+	<!-- kongra-->
+	<monster name="Blightburn Kongra" file="monsters/pk/white/kongra.xml" />
+	<monster name="Infernal Kongra" file="monsters/pk/red/kongra.xml" />
+	<monster name="Diabolic Kongra" file="monsters/pk/black/kongra.xml" />
+
+
+	<!-- larva-->
+	<monster name="Blightburn Larva" file="monsters/pk/white/larva.xml" />
+	<monster name="Infernal Larva" file="monsters/pk/red/larva.xml" />
+	<monster name="Diabolic Larva" file="monsters/pk/black/larva.xml" />
+
+
+	<!-- lich-->
+	<monster name="Blightburn Lich" file="monsters/pk/white/lich.xml" />
+	<monster name="Infernal Lich" file="monsters/pk/red/lich.xml" />
+	<monster name="Diabolic Lich" file="monsters/pk/black/lich.xml" />
+
+
+	<!-- lizard_sentinel-->
+	<monster name="Blightburn Lizard Sentinel" file="monsters/pk/white/lizard_sentinel.xml" />
+	<monster name="Infernal Lizard Sentinel" file="monsters/pk/red/lizard_sentinel.xml" />
+	<monster name="Diabolic Lizard Sentinel" file="monsters/pk/black/lizard_sentinel.xml" />
+
+	<!-- lizard_snakecharmer-->
+	<monster name="Blightburn Lizard Snakecharmer" file="monsters/pk/white/lizard_snakecharmer.xml" />
+	<monster name="Infernal Lizard Snakecharmer" file="monsters/pk/red/lizard_snakecharmer.xml" />
+	<monster name="Diabolic Lizard Snakecharmer" file="monsters/pk/black/lizard_snakecharmer.xml" />
+
+	<!-- lizard_templar-->
+	<monster name="Blightburn Lizard Templar" file="monsters/pk/white/lizard_templar.xml" />
+	<monster name="Infernal Lizard Templar" file="monsters/pk/red/lizard_templar.xml" />
+	<monster name="Diabolic Lizard Templar" file="monsters/pk/black/lizard_templar.xml" />
+
+
+	<!-- merlkin-->
+	<monster name="Blightburn Merlkin" file="monsters/pk/white/merlkin.xml" />
+	<monster name="Infernal Merlkin" file="monsters/pk/red/merlkin.xml" />
+	<monster name="Diabolic Merlkin" file="monsters/pk/black/merlkin.xml" />
+
+
+	<!-- MINOTAUR-->
+	<monster name="Blightburn Minotaur" file="monsters/pk/white/minotaur.xml" />
+	<monster name="Infernal Minotaur" file="monsters/pk/red/minotaur.xml" />
+	<monster name="Diabolic Minotaur" file="monsters/pk/black/minotaur.xml" />
+
+
+	<!-- minotaur_archer-->
+	<monster name="Blightburn Minotaur Archer" file="monsters/pk/white/minotaur_archer.xml" />
+	<monster name="Infernal Minotaur Archer" file="monsters/pk/red/minotaur_archer.xml" />
+	<monster name="Diabolic Minotaur Archer" file="monsters/pk/black/minotaur_archer.xml" />
+
+
+	<!-- minotaur_guard-->
+	<monster name="Blightburn Minotaur Guard" file="monsters/pk/white/minotaur_guard.xml" />
+	<monster name="Infernal Minotaur Guard" file="monsters/pk/red/minotaur_guard.xml" />
+	<monster name="Diabolic Minotaur Guard" file="monsters/pk/black/minotaur_guard.xml" />
+
+
+	<!-- minotaur_mage-->
+	<monster name="Blightburn Minotaur Mage" file="monsters/pk/white/minotaur_mage.xml" />
+	<monster name="Infernal Minotaur Mage" file="monsters/pk/red/minotaur_mage.xml" />
+	<monster name="Diabolic Minotaur Mage" file="monsters/pk/black/minotaur_mage.xml" />
+
+
+	<!-- mummy-->
+	<monster name="Blightburn Mummy" file="monsters/pk/white/mummy.xml" />
+	<monster name="Infernal Mummy" file="monsters/pk/red/mummy.xml" />
+	<monster name="Diabolic Mummy" file="monsters/pk/black/mummy.xml" />
+
+	<!-- necromancer-->
+	<monster name="Blightburn Necromancer" file="monsters/pk/white/necromancer.xml" />
+	<monster name="Infernal Necromancer" file="monsters/pk/red/necromancer.xml" />
+	<monster name="Diabolic Necromancer" file="monsters/pk/black/necromancer.xml" />
+
+
+	<!-- ORC-->
+	<monster name="Blightburn Orc" file="monsters/pk/white/orc.xml" />
+	<monster name="Infernal Orc" file="monsters/pk/red/orc.xml" />
+	<monster name="Diabolic Orc" file="monsters/pk/black/orc.xml" />
+
+	<!-- orc_leader-->
+	<monster name="Blightburn Orc Leader" file="monsters/pk/white/orc_leader.xml" />
+	<monster name="Infernal Orc Leader" file="monsters/pk/red/orc_leader.xml" />
+	<monster name="Diabolic Orc Leader" file="monsters/pk/black/orc_leader.xml" />
+
+	<!-- orc_warlord-->
+	<monster name="Blightburn Orc Warlord" file="monsters/pk/white/orc_warlord.xml" />
+	<monster name="Infernal Orc Warlord" file="monsters/pk/red/orc_warlord.xml" />
+	<monster name="Diabolic Orc Warlord" file="monsters/pk/black/orc_warlord.xml" />
+
+	<!-- rotworm-->
+	<monster name="Blightburn Rotworm" file="monsters/pk/white/rotworm.xml" />
+	<monster name="Infernal Rotworm" file="monsters/pk/red/rotworm.xml" />
+	<monster name="Diabolic Rotworm" file="monsters/pk/black/rotworm.xml" />
+
+	<!-- scarab-->
+	<monster name="Blightburn Scarab" file="monsters/pk/white/scarab.xml" />
+	<monster name="Infernal Scarab" file="monsters/pk/red/scarab.xml" />
+	<monster name="Diabolic Scarab" file="monsters/pk/black/scarab.xml" />
+
+	<!-- sibang-->
+	<monster name="Blightburn Sibang" file="monsters/pk/white/sibang.xml" />
+	<monster name="Infernal Sibang" file="monsters/pk/red/sibang.xml" />
+	<monster name="Diabolic Sibang" file="monsters/pk/black/sibang.xml" />
+
+	<!-- swamp_troll-->
+	<monster name="Blightburn Swamp Troll" file="monsters/pk/white/swamp_troll.xml" />
+	<monster name="Infernal Swamp Troll" file="monsters/pk/red/swamp_troll.xml" />
+	<monster name="Diabolic Swamp Troll" file="monsters/pk/black/swamp_troll.xml" />
+
+	<!-- tarantula-->
+	<monster name="Blightburn Tarantula" file="monsters/pk/white/tarantula.xml" />
+	<monster name="Infernal Tarantula" file="monsters/pk/red/tarantula.xml" />
+	<monster name="Diabolic Tarantula" file="monsters/pk/black/tarantula.xml" />
+
+	<!-- tortoise-->
+	<monster name="Blightburn Tortoise" file="monsters/pk/white/tortoise.xml" />
+	<monster name="Infernal Tortoise" file="monsters/pk/red/tortoise.xml" />
+	<monster name="Diabolic Tortoise" file="monsters/pk/black/tortoise.xml" />
+
+	<!-- troll-->
+	<monster name="Blightburn Troll" file="monsters/pk/white/troll.xml" />
+	<monster name="Infernal Troll" file="monsters/pk/red/troll.xml" />
+	<monster name="Diabolic Troll" file="monsters/pk/black/troll.xml" />
+
+	<!-- valkyrie-->
+	<monster name="Blightburn Valkyrie" file="monsters/pk/white/valkyrie.xml" />
+	<monster name="Infernal Valkyrie" file="monsters/pk/red/valkyrie.xml" />
+	<monster name="Diabolic Valkyrie" file="monsters/pk/black/valkyrie.xml" />
+
+	<!-- vampire-->
+	<monster name="Blightburn Vampire" file="monsters/pk/white/vampire.xml" />
+	<monster name="Infernal Vampire" file="monsters/pk/red/vampire.xml" />
+	<monster name="Diabolic Vampire" file="monsters/pk/black/vampire.xml" />
+
+	<!-- warlock-->
+	<monster name="Blightburn Warlock" file="monsters/pk/white/warlock.xml" />
+	<monster name="Infernal Warlock" file="monsters/pk/red/warlock.xml" />
+	<monster name="Diabolic Warlock" file="monsters/pk/black/warlock.xml" />
+
+	<!-- wolf-->
+	<monster name="Blightburn Wolf" file="monsters/pk/white/wolf.xml" />
+	<monster name="Infernal Wolf" file="monsters/pk/red/wolf.xml" />
+	<monster name="Diabolic Wolf" file="monsters/pk/black/wolf.xml" />
+
+	<!-- FIM MONSTROS PK TOTAL 54-->
+
+
+
+	<monster name="Sea Serpent" file="monsters/sea_serpent.xml" />
+	<monster name="a carved stone tile" file="monsters/a_carved_stone_tile.xml" />
+	<monster name="Abyssador" file="monsters/abyssador.xml" />
+	<monster name="Bloody Boss" file="monsters/bloodyboss.xml" />
+	<monster name="Infernal Beast" file="monsters/infernalbeast.xml" />
+	<monster name="Demon Crazy" file="monsters/demoncrazy.xml" />
+	<monster name="Dark Demon" file="monsters/darkdemon.xml" />
+	<monster name="Achad" file="monsters/achad.xml" />
+	<monster name="Acid Blob" file="monsters/acid_blob.xml" />
+	<monster name="Acolyte of the Cult" file="monsters/acolyte_of_the_cult.xml" />
+	<monster name="Adept of the Cult" file="monsters/adept_of_the_cult.xml" />
+	<monster name="Adventurer" file="monsters/adventurer.xml" />
+	<monster name="Amarie" file="monsters/amarie.xml" />
+	<monster name="Amazon" file="monsters/amazon.xml" />
+	<monster name="Ancient Scarab" file="monsters/ancient_scarab.xml" />
+	<monster name="Angry Adventurer" file="monsters/angry_adventurer.xml" />
+	<monster name="Annihilon" file="monsters/annihilon.xml" />
+	<monster name="Apocalypse" file="monsters/apocalypse.xml" />
+	<monster name="Apprentice Sheng" file="monsters/apprentice_sheng.xml" />
+	<monster name="Deep Terror" file="monsters/deep_terror.xml" />
+	<monster name="Undead Elite Gladiator" file="monsters/undead_elite_gladiator.xml" />
+	<monster name="Lost Exile" file="monsters/lost_exile.xml" />
+	<monster name="Professor Maxxen" file="monsters/professor_maxxen.xml" />
+	<monster name="Arachir the Ancient One" file="monsters/arachir_the_ancient_one.xml" />
+	<monster name="Armadile" file="monsters/armadile.xml" />
+	<monster name="Armenius" file="monsters/armenius.xml" />
+	<monster name="Ashmunrah" file="monsters/ashmunrah.xml" />
+	<monster name="Askarak Demon" file="monsters/askarak_demon.xml" />
+	<monster name="The Keeper" file="monsters/keeper.xml" />
+	<monster name="Omnivora" file="monsters/omnivora.xml" />
+	<monster name="Clomp" file="monsters/clomp.xml" />
+	<monster name="Askarak Lord" file="monsters/askarak_lord.xml" />
+	<monster name="Askarak Prince" file="monsters/askarak_prince.xml" />
+	<monster name="Assassin" file="monsters/assassin.xml" />
+	<monster name="Avalanche" file="monsters/avalanche.xml" />
+	<monster name="Axeitus Headbanger" file="monsters/axeitus_headbanger.xml" />
+	<monster name="Azerus" file="monsters/azerus.xml" />
+	<monster name="Azure Frog" file="monsters/azure_frog.xml" />
+	<monster name="Bad Dream" file="monsters/bad_dream.xml" />
+	<monster name="Badger" file="monsters/badger.xml" />
+	<monster name="Bandit" file="monsters/bandit.xml" />
+	<monster name="Glooth Fairy" file="monsters/glooth_fairy.xml" />
+	<monster name="Bane Bringer" file="monsters/bane_bringer.xml" />
+	<monster name="Banshee" file="monsters/banshee.xml" />
+	<monster name="Butterfly" file="monsters/butterfly.xml" />
+	<monster name="Barbaria" file="monsters/barbaria.xml" />
+	<monster name="Barbarian Bloodwalker" file="monsters/barbarian_bloodwalker.xml" />
+	<monster name="Barbarian Brutetamer" file="monsters/barbarian_brutetamer.xml" />
+	<monster name="Barbarian Headsplitter" file="monsters/barbarian_headsplitter.xml" />
+	<monster name="Barbarian Skullhunter" file="monsters/barbarian_skullhunter.xml" />
+	<monster name="Baron Brute" file="monsters/baron_brute.xml" />
+	<monster name="Bat" file="monsters/bat.xml" />
+	<monster name="Battlemaster Zunzu" file="monsters/battlemaster_zunzu.xml" />
+	<monster name="Bazir" file="monsters/bazir.xml" />
+	<monster name="Bear" file="monsters/bear.xml" />
+	<monster name="Behemoth" file="monsters/behemoth.xml" />
+	<monster name="Beholder" file="monsters/beholder.xml"/>
+	<monster name="Elder Beholder" file="monsters/elder beholder.xml"/>
+	<monster name="Berserker Chicken" file="monsters/berserker_chicken.xml" />
+	<monster name="Betrayed Wraith" file="monsters/betrayed_wraith.xml" />
+	<monster name="Big Boss Trolliver" file="monsters/big_boss_trolliver.xml" />
+	<monster name="Black Knight" file="monsters/black_knight.xml" />
+	<monster name="Black Sheep" file="monsters/black_sheep.xml" />
+	<monster name="Blazing Fire Elemental" file="monsters/blazing_fire_elemental.xml" />
+	<monster name="Blightwalker" file="monsters/blightwalker.xml" />
+	<monster name="Blistering Fire Elemental" file="monsters/blistering_fire_elemental.xml" />
+	<monster name="Blood Beast" file="monsters/blood_beast.xml"/>
+	<monster name="Blood Crab" file="monsters/blood_crab.xml" />
+	<monster name="Blood Hand" file="monsters/blood_hand.xml" />
+	<monster name="YalahariMonster" file="monsters/yalahari.xml" />
+	<monster name="Blood Priest" file="monsters/blood_priest.xml" />
+	<monster name="Bloodpaw" file="monsters/bloodpaw.xml" />
+	<monster name="Blue Butterfly" file="monsters/blue_butterfly.xml" />
+	<monster name="Blue Djinn" file="monsters/blue_djinn.xml" />
+	<monster name="Boar" file="monsters/boar.xml" />
+	<monster name="Bog Frog" file="monsters/bog_frog.xml" />
+	<monster name="Overcharged Energy Elemental" file="monsters/overcharged_energy_element.xml" />
+	<monster name="Bog Raider" file="monsters/bog_raider.xml" />
+	<monster name="Bone Beast" file="monsters/bonebeast.xml" />
+	<monster name="Bonebeast" file="monsters/bonebeast.xml" />
+	<monster name="Bonelord" file="monsters/bonelord.xml" />
+	<monster name="Instable Breach Brood" file="monsters/Instable Breach BroodSummon.xml" />
+	<monster name="Instable Breach Brood" file="monsters/Instable Breach Brood.xml" />
+	<monster name="Breach Brood" file="monsters/Breach Brood.xml" />
+	<monster name="Instable Sparkion" file="monsters/Instable Sparkion.xml" />
+	<monster name="Dread Intruder" file="monsters/Dread Intruder.xml" />
+	<monster name="Dread IntruderSummon" file="monsters/Dread IntruderSummon.xml" />
+	<monster name="Training Dummy" file="monsters/dummy.xml" />	   
+	<monster name="Reality Reaver" file="monsters/Reality Reaver.xml" />
+	<monster name="Spark of Destruction" file="monsters/Spark of Destruction.xml" />
+	<monster name="Charger" file="monsters/charger.xml" />
+	<monster name="Sparkion" file="monsters/sparkion.xml" />
+	<monster name="World Devourer" file="monsters/World Devourer.xml" />
+	<monster name="Eradicator" file="monsters/Eradicator.xml" />
+	<monster name="Eradicatorr" file="monsters/Eradicator1.xml" />
+	<monster name="Rupture" file="monsters/Rupture.xml" />
+	<monster name="The Rage" file="monsters/The Rage.xml" />
+	<monster name="The Hunger" file="monsters/The Hunger.xml" />
+	<monster name="Frenzy" file="monsters/Frenzy.xml" />
+	<monster name="Outburst" file="monsters/Outburst.xml" />
+	<monster name="Greed" file="monsters/Greed.xml" /> 
+	<monster name="Ogre Brute" file="monsters/Ogre Brute.xml" />
+	<monster name="Ogre Savage" file="monsters/Ogre Savage.xml" />
+	<monster name="Ogre Shaman" file="monsters/Ogre Shaman.xml" />
+	<monster name="Clomp" file="monsters/Clomp.xml" />
+	<monster name="Hellflayer" file="monsters/hellflayer.xml" />
+	<monster name="Grimeleech" file="monsters/grimeleech.xml" />
+	<monster name="Vexclaw" file="monsters/vexclaw.xml" />
+	<monster name="Omnivora" file="monsters/Omnivora.xml" />
+	<monster name="Werebadger" file="monsters/werebadger.xml" />
+	<monster name="Wereboar" file="monsters/wereboar.xml" />
+	<monster name="Werebear" file="monsters/werebear.xml" />
+	<monster name="Despair" file="monsters/Despair.xml" />
+	<monster name="Sacred Snake" file="monsters/Sacred Snake.xml" />
+	<monster name="Disgusting Ooze" file="monsters/Disgusting Ooze.xml" />
+	<monster name="Professor Maxxen" file="monsters/Professor Maxxen.xml" />
+	<monster name="Glooth Slasher" file="monsters/Glooth Slasher.xml" />
+	<monster name="Shard Of Corruption" file="monsters/shard of corruption.xml" />
+	<monster name="Death Priest Shargon" file="monsters/death priest shargon.xml" />
+	<monster name="Glooth Trasher" file="monsters/Glooth Trasher.xml" />
+	<monster name="Rage Of Mazoran" file="monsters/Rage Of Mazoran.xml" />
+	<monster name="Plagirath" file="monsters/Plagirath.xml" />
+	<monster name="Mazoran" file="monsters/Mazoran.xml" />
+	<monster name="Ragiaz" file="monsters/Ragiaz.xml" />
+	<monster name="Zamulosh" file="monsters/Zamulosh.xml" />
+	<monster name="Zamulosh Summom" file="monsters/ZamuloshSummom.xml" />
+	<monster name="Guilt" file="monsters/Guilt.xml" />
+	<monster name="Shulgrax" file="monsters/Shulgrax.xml" />
+	<monster name="Tarbaz" file="monsters/Tarbaz.xml" />
+	<monster name="Razzagorn" file="monsters/Razzagorn.xml" />
+	<monster name="The Shatterer" file="monsters/The Shatterer.xml" />	   
+	<monster name="Death Dragon" file="monsters/DeathDragon.xml" />	   		
+	<monster name="Bones" file="monsters/bones.xml" />
+	<monster name="Minion Of Versperoth" file="monsters/minion of versperoth.xml" />
+	<monster name="Guilt" file="monsters/Guilt.xml" />
+	<monster name="Boogey" file="monsters/boogey.xml" />
+	<monster name="Demon Summoner" file="monsters/demon summoner.xml" />
+	<monster name="Despair" file="monsters/Despair.xml" />
+	<monster name="Deaththrower" file="monsters/deaththrower.xml" />
+	<monster name="Bovinus" file="monsters/bovinus.xml" />
+	<monster name="Braindeath" file="monsters/braindeath.xml" />
+	<monster name="Brimstone Bug" file="monsters/brimstone_bug.xml" />
+	<monster name="Brown Horse" file="monsters/brown_horse.xml" />
+	<monster name="Brutus Bloodbeard" file="monsters/brutus_bloodbeard.xml" />
+	<monster name="Bug" file="monsters/bug.xml" />
+	<monster name="Calamary" file="monsters/calamary.xml" />
+	<monster name="Captain Jones" file="monsters/captain_jones.xml" />
+	<monster name="Carniphila" file="monsters/carniphila.xml" />
+	<monster name="Carrion Worm" file="monsters/carrion_worm.xml" />
+	<monster name="Cat" file="monsters/cat.xml" />
+	<monster name="Cave Rat" file="monsters/cave_rat.xml" />
+	<monster name="Centipede" file="monsters/centipede.xml" />
+	<monster name="Chakoya Toolshaper" file="monsters/chakoya_toolshaper.xml" />
+	<monster name="Chakoya Tribewarden" file="monsters/chakoya_tribewarden.xml" />
+	<monster name="Chakoya Windcaller" file="monsters/chakoya_windcaller.xml" />
+	<monster name="Charged Energy Elemental" file="monsters/charged_energy_elemental.xml" />
+	<monster name="Chicken" file="monsters/chicken.xml" />
+	<monster name="Chizzoron the Distorter" file="monsters/chizzoron_the_distorter.xml" />
+	<monster name="Choking Fear" file="monsters/choking_fear.xml" />
+	<monster name="Clay Guardian" file="monsters/clay_guardian.xml" />
+	<monster name="Cliff Strider" file="monsters/cliff_strider.xml" />
+	<monster name="Cobra" file="monsters/cobra.xml" />
+	<monster name="Cockroach" file="monsters/cockroach.xml" />
+	<monster name="Coldheart" file="monsters/coldheart.xml" />
+	<monster name="Colerian The Barbarian" file="monsters/colerian_the_barbarian.xml" />
+	<monster name="Coral Frog" file="monsters/coral_frog.xml" />
+	<monster name="Corym Charlatan" file="monsters/corym_charlatan.xml" />
+	<monster name="Corym Skirmisher" file="monsters/corym_skirmisher.xml" />
+	<monster name="Corym Vanguard" file="monsters/corym_vanguard.xml" />
+	<monster name="Countess Sorrow" file="monsters/countess_sorrow.xml" />
+	<monster name="Crab" file="monsters/crab.xml" />
+	<monster name="Crawler" file="monsters/crawler.xml" />
+	<monster name="Crazed Beggar" file="monsters/crazed_beggar.xml" />
+	<monster name="Crimson Frog" file="monsters/crimson_frog.xml" />
+	<monster name="Crocodile" file="monsters/crocodile.xml" />
+	<monster name="Crustacea Gigantica" file="monsters/crustacea_gigantica.xml" />
+	<monster name="Crypt Defiler" file="monsters/crypt_defiler.xml" />
+	<monster name="Crypt Shambler" file="monsters/crypt_shambler.xml" />
+	<monster name="Crystal Spider" file="monsters/crystal_spider.xml" />
+	<monster name="Crystal Wolf" file="monsters/crystal_wolf.xml" />
+	<monster name="Crystalcrusher" file="monsters/crystalcrusher.xml" />
+	<monster name="Cursed Gladiator" file="monsters/cursed_gladiator.xml" />
+	<monster name="Cyclops Drone" file="monsters/cyclops_drone.xml" />
+	<monster name="Cyclops Smith" file="monsters/cyclops_smith.xml" />
+	<monster name="Cyclops" file="monsters/cyclops.xml" />
+	<monster name="Damaged Crystal Golem" file="monsters/damaged_crystal_golem.xml" />
+	<monster name="Damaged Worker Golem" file="monsters/damaged_worker_golem.xml" />
+	<monster name="Darakan the Executioner" file="monsters/darakan_the_executioner.xml" />
+	<monster name="Dark Apprentice" file="monsters/dark_apprentice.xml" />
+	<monster name="Dark Magician" file="monsters/dark_magician.xml" />
+	<monster name="Dark Monk" file="monsters/dark_monk.xml" />
+	<monster name="Dark Torturer" file="monsters/dark_torturer.xml" />
+	<monster name="Dawnfire Asura" file="monsters/dawnfire_asura.xml"/>
+	<monster name="Deadeye Devious" file="monsters/deadeye_devious.xml" />
+	<monster name="Death Blob" file="monsters/death_blob.xml" />
+	<monster name="Death Priest" file="monsters/death_priest.xml" />
+	<monster name="Deathbine" file="monsters/deathbine.xml" />
+	<monster name="Deathbringer" file="monsters/deathbringer.xml" />
+	<monster name="Deathslicer" file="monsters/deathslicer.xml" />
+	<monster name="Deathspawn" file="monsters/deathspawn.xml" />
+	<monster name="Deathstrike" file="monsters/deathstrike.xml" />
+	<monster name="Deepling Brawler" file="monsters/deepling_brawler.xml" />
+	<monster name="Deepling Elite" file="monsters/deepling_elite.xml" />
+	<monster name="Deepling Guard" file="monsters/deepling_guard.xml" />
+	<monster name="Deepling Master Librarian" file="monsters/deepling_master_librarian.xml" />
+	<monster name="Deepling Scout" file="monsters/deepling_scout.xml" />
+	<monster name="Deepling Spellsinger" file="monsters/deepling_spellsinger.xml" />
+	<monster name="Deepling Tyrant" file="monsters/deepling_tyrant.xml" />
+	<monster name="Deepling Warrior" file="monsters/deepling_warrior.xml" />
+	<monster name="Deepling worker" file="monsters/deepling_worker.xml" />
+	<monster name="Deepsea Blood Crab" file="monsters/deepsea_blood_crab.xml" />
+	<monster name="Deer" file="monsters/deer.xml" />
+	<monster name="Defiler" file="monsters/defiler.xml" />
+	<monster name="Demodras" file="monsters/demodras.xml" />
+	<monster name="Demon (Goblin)" file="monsters/demon_(goblin).xml" />
+	<monster name="Demon Outcast" file="monsters/demon_outcast.xml" />
+	<monster name="Demon Parrot" file="monsters/demon_parrot.xml" />
+	<monster name="Demon Skeleton" file="monsters/demon_skeleton.xml" />
+	<monster name="Demon" file="monsters/demon.xml" />
+	<monster name="Desperate White Deer" file="monsters/desperate_white_deer.xml" />
+	<monster name="Destroyer" file="monsters/destroyer.xml" />
+	<monster name="Dharalion" file="monsters/dharalion.xml" />
+	<monster name="Diabolic Imp" file="monsters/diabolic_imp.xml" />
+	<monster name="Diamond Servant" file="monsters/diamond_servant.xml" />
+	<monster name="Diblis the Fair" file="monsters/diblis_the_fair.xml" />
+	<monster name="Dipthrah" file="monsters/dipthrah.xml" />
+	<monster name="Dire Penguin" file="monsters/dire_penguin.xml" />
+	<monster name="Dirtbeard" file="monsters/dirtbeard.xml" />
+	<monster name="Diseased Bill" file="monsters/diseased_bill.xml" />
+	<monster name="Diseased Dan" file="monsters/diseased_dan.xml" />
+	<monster name="Diseased Fred" file="monsters/diseased_fred.xml" />
+	<monster name="Dog" file="monsters/dog.xml" />
+	<monster name="Doctor Perhaps" file="monsters/doctor perhaps.xml" />
+	<monster name="Donkey" file="monsters/donkey.xml" />
+	<monster name="Mountain Troll" file="monsters/mountain troll.xml" />
+	<monster name="Diremaw" file="monsters/diremaw.xml" />
+	<monster name="Doom Deer" file="monsters/doom_deer.xml" />
+	<monster name="Doomhowl" file="monsters/doomhowl.xml" />
+	<monster name="Dracola" file="monsters/dracola.xml" />
+	<monster name="Dragon Hatchling" file="monsters/dragon_hatchling.xml" />
+	<monster name="Dragon Lord Hatchling" file="monsters/dragon_lord_hatchling.xml" />
+	<monster name="Dragon Lord" file="monsters/dragon_lord.xml" />
+	<monster name="Dragon" file="monsters/dragon.xml" />
+	<monster name="Dragonling" file="monsters/dragonling.xml" />
+	<monster name="Draken Abomination" file="monsters/draken_abomination.xml" />
+	<monster name="Draken Elite" file="monsters/draken_elite.xml" />
+	<monster name="Draken Spellweaver" file="monsters/draken_spellweaver.xml" />
+	<monster name="Draken Warmaster" file="monsters/draken_warmaster.xml" />
+	<monster name="Draptor" file="monsters/draptor.xml" />
+	<monster name="Drasilla" file="monsters/drasilla.xml" />
+	<monster name="Dreadbeast" file="monsters/dreadbeast.xml" />
+	<monster name="Dreadwing" file="monsters/dreadwing.xml" />
+	<monster name="Drillworm" file="monsters/drillworm.xml" />
+	<monster name="Dryad" file="monsters/dryad.xml" />
+	<monster name="Dwarf Dispenser" file="monsters/dwarf_dispenser.xml" />
+	<monster name="Dwarf Geomancer" file="monsters/dwarf_geomancer.xml" />
+	<monster name="Dwarf Guard" file="monsters/dwarf_guard.xml" />
+	<monster name="Dwarf Henchman" file="monsters/dwarf_henchman.xml" />
+	<monster name="Dwarf Miner" file="monsters/dwarf_miner.xml" />
+	<monster name="Dwarf Soldier" file="monsters/dwarf_soldier.xml" />
+	<monster name="Dwarf" file="monsters/dwarf.xml" />
+	<monster name="Dworc Fleshhunter" file="monsters/dworc_fleshhunter.xml" />
+	<monster name="Dworc Venomsniper" file="monsters/dworc_venomsniper.xml" />
+	<monster name="Dworc Voodoomaster" file="monsters/dworc_voodoomaster.xml" />
+	<monster name="Earth Elemental" file="monsters/earth_elemental.xml" />
+	<monster name="Earth Overlord" file="monsters/earth_overlord.xml" />
+	<monster name="Efreet" file="monsters/efreet.xml" />
+	<monster name="Elder Bonelord" file="monsters/elder_bonelord.xml" />
+	<monster name="Elder Forest Fury" file="monsters/elder_forest_fury.xml" />
+	<monster name="Elder Mummy" file="monsters/elder_mummy.xml" />
+	<monster name="Elder Wyrm" file="monsters/elder_wyrm.xml" />
+	<monster name="Elephant" file="monsters/elephant.xml" />
+	<monster name="Elf Arcanist" file="monsters/elf_arcanist.xml" />
+	<monster name="Elf Overseer" file="monsters/elf_overseer.xml" />
+	<monster name="Elf Scout" file="monsters/elf_scout.xml" />
+	<monster name="Elf" file="monsters/elf.xml" />
+	<monster name="Elvira Hammerthrust" file="monsters/elvira_hammerthrust.xml" />
+	<monster name="Emerald Damselfly" file="monsters/emerald_damselfly.xml" />
+	<monster name="Energized Raging Mage" file="monsters/energized_raging_mage.xml" />
+	<monster name="Energy Elemental" file="monsters/energy_elemental.xml" />
+	<monster name="Energy Overlord" file="monsters/energy_overlord.xml" />
+	<monster name="Enlightened of the Cult" file="monsters/enlightened_of_the_cult.xml" />
+	<monster name="Enraged Crystal Golem" file="monsters/enraged_crystal_golem.xml" />
+	<monster name="Enraged White Deer" file="monsters/enraged_white_deer.xml" />
+	<monster name="Enslaved Dwarf" file="monsters/enslaved_dwarf.xml" />
+	<monster name="Esmeralda" file="monsters/esmeralda.xml" />
+	<monster name="Essence of Darkness" file="monsters/essence_of_darkness.xml" />
+	<monster name="Eternal Guardian" file="monsters/eternal_guardian.xml" />
+	<monster name="Evil Mastermind" file="monsters/evil_mastermind.xml" />
+	<monster name="Evil Sheep Lord" file="monsters/evil_sheep_lord.xml" />
+	<monster name="Evil Sheep" file="monsters/evil_sheep.xml" />
+	<monster name="Execowtioner" file="monsters/execowtioner.xml"/>
+	<monster name="Eye of the Seven" file="monsters/eye_of_the_seven.xml" />
+	<monster name="Fallen Mooh'tah Master Ghar" file="monsters/fallen_mooh'tah_master_ghar.xml" />
+	<monster name="Fatality" file="monsters/fatality.xml" />
+	<monster name="Fernfang" file="monsters/fernfang.xml" />
+	<monster name="Ferumbras Mortal Shell" file="monsters/ferumbras_mortal_shell.xml" />
+	<monster name="Ferumbras" file="monsters/ferumbras.xml" />
+	<monster name="Feverish Citizen" file="monsters/feverish_citizen.xml" />
+	<monster name="Feversleep" file="monsters/feversleep.xml" />
+	<monster name="Filth Toad" file="monsters/filth_toad.xml" />
+	<monster name="Fire Devil" file="monsters/fire_devil.xml" />
+	<monster name="Fire Elemental" file="monsters/fire_elemental.xml" />
+	<monster name="Fire Overlord" file="monsters/fire_overlord.xml" />
+	<monster name="Firestarter" file="monsters/firestarter.xml" />
+	<monster name="Fish" file="monsters/fish.xml" />
+	<monster name="Flamethrower" file="monsters/flamethrower.xml" />
+	<monster name="Flamingo" file="monsters/flamingo.xml" />
+	<monster name="Fleshslicer" file="monsters/fleshslicer.xml" />
+	<monster name="Floor Blob" file="monsters/floor_blob.xml" />
+	<monster name="Fluffy" file="monsters/fluffy.xml" />
+	<monster name="Foreman Kneebiter" file="monsters/foreman_kneebiter.xml" />
+	<monster name="Forest Fury" file="monsters/forest_fury.xml" />
+	<monster name="Frazzlemaw" file="monsters/frazzlemaw.xml" />
+	<monster name="Freegoiz" file="monsters/freegoiz.xml" />
+	<monster name="Frost Dragon Hatchling" file="monsters/frost_dragon_hatchling.xml" />
+	<monster name="Frost Dragon" file="monsters/frost_dragon.xml" />
+	<monster name="Frozen Dragon" file="monsters/frozendragon.xml" />
+	<monster name="Frost Giant" file="monsters/frost_giant.xml" />
+	<monster name="Frost Giantess" file="monsters/frost_giantess.xml" />
+	<monster name="Frost Troll" file="monsters/frost_troll.xml" />
+	<monster name="Furious Orc Berserker" file="monsters/furious_orc_berserker.xml" />
+	<monster name="Furious Troll" file="monsters/furious_troll.xml" />
+	<monster name="Fury of the Emperor" file="monsters/fury_of_the_emperor.xml" />
+	<monster name="Fury" file="monsters/fury.xml" />
+	<monster name="Gang Member" file="monsters/gang_member.xml" />
+	<monster name="Gargoyle" file="monsters/gargoyle.xml" />
+	<monster name="Gaz'haragoth" file="monsters/gaz'haragoth.xml" />
+	<monster name="Gazer" file="monsters/gazer.xml" />
+	<monster name="General Murius" file="monsters/general_murius.xml" />
+	<monster name="Ghastly Dragon" file="monsters/ghastly_dragon.xml" />
+	<monster name="Ghazbaran" file="monsters/ghazbaran.xml" />
+	<monster name="Ghost Wolf" file="monsters/ghost_wolf.xml"/>
+	<monster name="Ghost" file="monsters/ghost.xml" />
+	<monster name="Ghoul" file="monsters/ghoul.xml" />
+	<monster name="Ghoulish Hyaena" file="monsters/ghoulish_hyaena.xml" />
+	<monster name="Giant Spider Wyda" file="monsters/giant_spider_wyda.xml" />
+	<monster name="Giant Spider" file="monsters/giant_spider.xml" />
+	<monster name="Gladiator" file="monsters/gladiator.xml" />
+	<monster name="Glitterscale" file="monsters/glitterscale.xml" />
+	<monster name="Gloom Wolf" file="monsters/gloom_wolf.xml"/>
+	<monster name="Glooth Anemone" file="monsters/glooth_anemone.xml"/>
+	<monster name="Glooth Bandit" file="monsters/glooth_bandit.xml"/>
+	<monster name="Glooth Blob" file="monsters/glooth_blob.xml"/>
+	<monster name="Glooth Brigand" file="monsters/glooth_brigand.xml"/>
+	<monster name="Glooth Golem" file="monsters/glooth_golem.xml"/>
+	<monster name="Gnarlhound" file="monsters/gnarlhound.xml" />
+	<monster name="Gnomevil" file="monsters/gnomevil.xml" />
+	<monster name="Gnorre Chyllson" file="monsters/gnorre_chyllson.xml" />
+	<monster name="Goblin Assassin" file="monsters/goblin_assassin.xml" />
+	<monster name="Goblin Leader" file="monsters/goblin_leader.xml" />
+	<monster name="Goblin Scavenger" file="monsters/goblin_scavenger.xml" />
+	<monster name="Goblin" file="monsters/goblin.xml" />
+	<monster name="Golden Servant" file="monsters/golden_servant.xml" />
+	<monster name="Golgordan" file="monsters/golgordan.xml" />
+	<monster name="Gozzler" file="monsters/gozzler.xml" />
+	<monster name="Grand Mother Foulscale" file="monsters/grand_mother_foulscale.xml" />
+	<monster name="Grandfather Tridian" file="monsters/grandfather_tridian.xml" />
+	<monster name="Grave Guard" file="monsters/grave_guard.xml" />
+	<monster name="Grave Robber" file="monsters/grave_robber.xml" />
+	<monster name="Gravedigger" file="monsters/gravedigger.xml" />
+	<monster name="Gravelord Oshuran" file="monsters/gravelord_oshuran.xml" />
+	<monster name="Gray Horse" file="monsters/gray_horse.xml" />
+	<monster name="Green Djinn" file="monsters/green_djinn.xml" />
+	<monster name="Green Frog" file="monsters/green_frog.xml" />
+	<monster name="Grim Reaper" file="monsters/grim_reaper.xml" />
+	<monster name="Grimgor Guteater" file="monsters/grimgor_guteater.xml" />
+	<monster name="Groam" file="monsters/groam.xml" />
+	<monster name="Grodrik" file="monsters/grodrik.xml" />
+	<monster name="Grorlam" file="monsters/grorlam.xml" />
+	<monster name="Grynch Clan Goblin" file="monsters/grynch_clan_goblin.xml" />
+	<monster name="Guzzlemaw" file="monsters/guzzlemaw.xml" />
+	<monster name="Hacker" file="monsters/hacker.xml" />
+	<monster name="Hairman The Huge" file="monsters/hairman_the_huge.xml" />
+	<monster name="Hand of Cursed Fate" file="monsters/hand_of_cursed_fate.xml" />
+	<monster name="Haunted Treeling" file="monsters/haunted_treeling.xml" />
+	<monster name="Haunter" file="monsters/haunter.xml" />
+	<monster name="Hell Hole" file="monsters/hell_hole.xml" />
+	<monster name="Hellfire Fighter" file="monsters/hellfire_fighter.xml" />
+	<monster name="Hellgorak" file="monsters/hellgorak.xml" />
+	<monster name="Hellhound" file="monsters/hellhound.xml" />
+	<monster name="Hellspawn" file="monsters/hellspawn.xml" />
+	<monster name="Heoni" file="monsters/heoni.xml" />
+	<monster name="Herald of Gloom" file="monsters/herald_of_gloom.xml" />
+	<monster name="Hero" file="monsters/hero.xml" />
+	<monster name="Hide" file="monsters/hide.xml" />
+	<monster name="Hideous Fungus" file="monsters/hideous_fungus.xml" />
+	<monster name="High Templar Cobrass" file="monsters/high_templar_cobrass.xml" />
+	<monster name="Hive Overseer" file="monsters/hive_overseer.xml" />
+	<monster name="Hive Pore" file="monsters/hive_pore.xml" />
+	<monster name="Honour Guard" file="monsters/honour_guard.xml" />
+	<monster name="Horadron" file="monsters/horadron.xml" />
+	<monster name="Horestis" file="monsters/horestis.xml" />
+	<monster name="Horse" file="monsters/taupe_horse.xml" />
+	<monster name="Hot Dog" file="monsters/hot_dog.xml" />
+	<monster name="Humongous Fungus" file="monsters/humongous_fungus.xml" />
+	<monster name="Humorless Fungus" file="monsters/humorless_fungus.xml" />
+	<monster name="Hunter" file="monsters/hunter.xml" />
+	<monster name="Husky" file="monsters/husky.xml" />
+	<monster name="Hyaena" file="monsters/hyaena.xml" />
+	<monster name="Hydra" file="monsters/hydra.xml" />
+	<monster name="Ice Golem" file="monsters/ice_golem.xml" />
+	<monster name="Ice Overlord" file="monsters/ice_overlord.xml" />
+	<monster name="Ice Witch" file="monsters/ice_witch.xml" />
+	<monster name="Incineron" file="monsters/incineron.xml" />
+	<monster name="Incredibly Old Witch" file="monsters/incredibly_old_witch.xml" />
+	<monster name="Infected Weeper" file="monsters/infected_weeper.xml" />
+	<monster name="Infernal Frog" file="monsters/infernal_frog.xml" />
+	<monster name="Infernalist" file="monsters/infernalist.xml" />
+	<monster name="Infernatil" file="monsters/infernatil.xml" />
+	<monster name="Inky" file="monsters/inky.xml" />
+	<monster name="Insect Swarm" file="monsters/insect_swarm.xml" />
+	<monster name="Insectoid Scout" file="monsters/insectoid_scout.xml" />
+	<monster name="Insectoid Worker" file="monsters/insectoid_worker.xml" />
+	<monster name="Iron Servant" file="monsters/iron_servant.xml" />
+	<monster name="Ironblight" file="monsters/ironblight.xml" />
+	<monster name="Island Troll" file="monsters/island_troll.xml" />
+	<monster name="Jagged Earth Elemental" file="monsters/jagged_earth_elemental.xml" />
+	<monster name="Jaul" file="monsters/jaul.xml" />
+	<monster name="Jellyfish" file="monsters/jellyfish.xml" />
+	<monster name="Jesse the Wicked" file="monsters/jesse_the_wicked.xml" />
+	<monster name="Juggernaut" file="monsters/juggernaut.xml" />
+	<monster name="Killer Caiman" file="monsters/killer_caiman.xml" />
+	<monster name="Killer Rabbit" file="monsters/killer_rabbit.xml" />
+	<monster name="Kitty" file="monsters/kitty.xml" />
+	<monster name="Kollos" file="monsters/kollos.xml" />
+	<monster name="Kongra" file="monsters/kongra.xml" />
+	<monster name="Koshei The Deathless" file="monsters/koshei_the_deathless.xml" />
+	<monster name="Kraknaknork's Demon" file="monsters/kraknaknork's_demon.xml" />
+	<monster name="Kraknaknork" file="monsters/kraknaknork.xml" />
+	<monster name="Kreebosh the Exile" file="monsters/kreebosh_the_exile.xml" />
+	<monster name="Ladybug" file="monsters/ladybug.xml" />
+	<monster name="Lancer Beetle" file="monsters/lancer_beetle.xml" />
+	<monster name="Larva" file="monsters/larva.xml" />
+	<monster name="Latrivan" file="monsters/latrivan.xml" />
+	<monster name="Lava Golem" file="monsters/lava_golem.xml" />
+	<monster name="Lavahole" file="monsters/lavahole.xml" />
+	<monster name="Leaf Golem" file="monsters/leaf_golem.xml" />
+	<monster name="Lesser Swarmer" file="monsters/lesser_swarmer.xml" />
+	<monster name="Lethal Lissy" file="monsters/lethal_lissy.xml" />
+	<monster name="Leviathan" file="monsters/leviathan.xml" />
+	<monster name="Lich" file="monsters/lich.xml" />
+	<monster name="Lion" file="monsters/lion.xml" />
+	<monster name="Little Corym Charlatan" file="monsters/little_corym_charlatan.xml" />
+	<monster name="Lizard Abomination" file="monsters/lizard_abomination.xml" />
+	<monster name="Lizard Chosen" file="monsters/lizard_chosen.xml" />
+	<monster name="Lizard Dragon Priest" file="monsters/lizard_dragon_priest.xml" />
+	<monster name="Lizard High Guard" file="monsters/lizard_high_guard.xml" />
+	<monster name="Lizard Legionnaire" file="monsters/lizard_legionnaire.xml" />
+	<monster name="Lizard Magistratus" file="monsters/lizard_magistratus.xml" />
+	<monster name="Lizard Noble" file="monsters/lizard_noble.xml" />
+	<monster name="Lizard Sentinel" file="monsters/lizard_sentinel.xml" />
+	<monster name="Lizard Snakecharmer" file="monsters/lizard_snakecharmer.xml" />
+	<monster name="Lizard Templar" file="monsters/lizard_templar.xml" />
+	<monster name="Lizard Zaogun" file="monsters/lizard_zaogun.xml" />
+	<monster name="Lord of the Elements" file="monsters/lord_of_the_elements.xml" />
+	<monster name="Lost Basher" file="monsters/lost_basher.xml" />
+	<monster name="Lost Berserker" file="monsters/lost_berserker.xml" />
+	<monster name="Lost Husher" file="monsters/lost_husher.xml" />
+	<monster name="Lost Soul" file="monsters/lost_soul.xml" />
+	<monster name="Lost Thrower" file="monsters/lost_thrower.xml" />
+	<monster name="Mad Mage" file="monsters/mad_mage.xml" />
+	<monster name="Mad Scientist" file="monsters/mad_scientist.xml" />
+	<monster name="Mad Sheep" file="monsters/mad_sheep.xml" />
+	<monster name="Mad Technomancer" file="monsters/mad_technomancer.xml" />
+	<monster name="Madareth" file="monsters/madareth.xml" />
+	<monster name="Magic Pillar" file="monsters/magic_pillar.xml" />
+	<monster name="Magicthrower" file="monsters/magicthrower.xml" />
+	<monster name="Magma Crawler" file="monsters/magma_crawler.xml" />
+	<monster name="Mahrdis" file="monsters/mahrdis.xml" />
+	<monster name="Mammoth" file="monsters/mammoth.xml" />
+	<monster name="Man In The Cave" file="monsters/man_in_the_cave.xml" />
+	<monster name="Manta Ray" file="monsters/manta_ray.xml" />
+	<monster name="Marid" file="monsters/marid.xml" />
+	<monster name="Marsh Stalker" file="monsters/marsh_stalker.xml" />
+	<monster name="Massacre" file="monsters/massacre.xml" />
+	<monster name="Massive Earth Elemental" file="monsters/massive_earth_elemental.xml" />
+	<monster name="Massive Energy Elemental" file="monsters/massive_energy_elemental.xml" />
+	<monster name="Massive Fire Elemental" file="monsters/massive_fire_elemental.xml" />
+	<monster name="Massive Water Elemental" file="monsters/massive_water_elemental.xml" />
+	<monster name="Mawhawk" file="monsters/mawhawk.xml" />
+	<monster name="Mazoran" file="monsters/mazoran.xml" />
+	<monster name="Mechanical Fighter" file="monsters/mechanical_fighter.xml" />
+	<monster name="Medusa" file="monsters/medusa.xml" />
+	<monster name="Menace" file="monsters/menace.xml" />
+	<monster name="Mephiles" file="monsters/mephiles.xml" />
+	<monster name="Mercury Blob" file="monsters/mercury_blob.xml" />
+	<monster name="Merlkin" file="monsters/merlkin.xml" />
+	<monster name="Metal Gargoyle" file="monsters/metal_gargoyle.xml"/>
+	<monster name="Midnight Asura" file="monsters/midnight_asura.xml"/>
+	<monster name="Midnight Panther" file="monsters/midnight_panther.xml" />
+	<monster name="Midnight Spawn" file="monsters/midnight_spawn.xml" />
+	<monster name="Mimic" file="monsters/mimic.xml" />
+	<monster name="Minion of Gaz'haragoth" file="monsters/minion_of_gaz'haragoth.xml" />
+	<monster name="Minishabaal" file="monsters/minishabaal.xml" />
+	<monster name="Minotaur Amazon" file="monsters/minotaur_amazon.xml"/>
+	<monster name="Minotaur Archer" file="monsters/minotaur_archer.xml" />
+	<monster name="Minotaur Guard" file="monsters/minotaur_guard.xml" />
+	<monster name="Minotaur Hunter" file="monsters/minotaur_hunter.xml"/>
+	<monster name="Minotaur Mage" file="monsters/minotaur_mage.xml" />
+	<monster name="Minotaur" file="monsters/minotaur.xml" />
+	<monster name="Modified Gnarlhound" file="monsters/modified_gnarlhound.xml" />
+	<monster name="Monk" file="monsters/monk.xml" />
+	<monster name="Monstor" file="monsters/monstor.xml" />
+	<monster name="Mooh'tah Warrior" file="monsters/mooh'tah_warrior.xml"/>
+	<monster name="Moohtant" file="monsters/moohtant.xml"/>
+	<monster name="Morgaroth" file="monsters/morgaroth.xml" />
+	<monster name="Morguthis" file="monsters/morguthis.xml" />
+	<monster name="Morik The Gladiator" file="monsters/morik_the_gladiator.xml" />
+	<monster name="Mornenion" file="monsters/mornenion.xml" />
+	<monster name="Mr. Punish" file="monsters/mr._punish.xml" />
+	<monster name="Muddy Earth Elemental" file="monsters/muddy_earth_elemental.xml" />
+	<monster name="Mummy" file="monsters/mummy.xml" />
+	<monster name="Munster" file="monsters/munster.xml" />
+	<monster name="Mushroom Sniffer" file="monsters/mushroom_sniffer.xml" />
+	<monster name="Mutated Bat" file="monsters/mutated_bat.xml" />
+	<monster name="Mutated Human" file="monsters/mutated_human.xml" />
+	<monster name="Mutated Rat" file="monsters/mutated_rat.xml" />
+	<monster name="Mutated Tiger" file="monsters/mutated_tiger.xml" />
+	<monster name="Necromancer Servant" file="monsters/necromancer_servant.xml" />
+	<monster name="Necromancer" file="monsters/necromancer.xml" />
+	<monster name="Necropharus" file="monsters/necropharus.xml" />
+	<monster name="Nightfiend" file="monsters/nightfiend.xml" />
+	<monster name="Nightmare of Gaz'haragoth" file="monsters/nightmare_of_gaz'haragoth.xml" />
+	<monster name="Nightmare Scion" file="monsters/nightmare_scion.xml" />
+	<monster name="Nightmare" file="monsters/nightmare.xml" />
+	<monster name="Nightstalker" file="monsters/nightstalker.xml" />
+	<monster name="Noble Lion" file="monsters/noble_lion.xml" />
+	<monster name="Nomad (Blue)" file="monsters/nomad_blue.xml"/>
+	<monster name="Nomad (Female)" file="monsters/nomad_female.xml"/>
+	<monster name="Nomad" file="monsters/nomad.xml" />
+	<monster name="Norgle Glacierbeard" file="monsters/norgle_glacierbeard.xml" />
+	<monster name="Northern Pike" file="monsters/northern_pike.xml" />
+	<monster name="Novice of the Cult" file="monsters/novice_of_the_cult.xml" />
+	<monster name="Obujos" file="monsters/obujos.xml" />
+	<monster name="Ogre Brute" file="monsters/ogre_brute.xml"/>
+	<monster name="Ogre Savage" file="monsters/ogre_savage.xml"/>
+	<monster name="Ogre Shaman" file="monsters/ogre_shaman.xml"/>
+	<monster name="Omruc" file="monsters/omruc.xml" />
+	<monster name="Orc Berserker" file="monsters/orc_berserker.xml" />
+	<monster name="Orc Leader" file="monsters/orc_leader.xml" />
+	<monster name="Orc Marauder" file="monsters/orc_marauder.xml" />
+	<monster name="Orc Rider" file="monsters/orc_rider.xml" />
+	<monster name="Orc Shaman" file="monsters/orc_shaman.xml" />
+	<monster name="Orc Spearman" file="monsters/orc_spearman.xml" />
+	<monster name="Orc Warlord" file="monsters/orc_warlord.xml" />
+	<monster name="Orc Warrior" file="monsters/orc_warrior.xml" />
+	<monster name="Orc" file="monsters/orc.xml" />
+	<monster name="Orchid Frog" file="monsters/orchid_frog.xml" />
+	<monster name="Orcus the Cruel" file="monsters/orcus_the_cruel.xml" />
+	<monster name="Orewalker" file="monsters/orewalker.xml" />
+	<monster name="Orshabaal" file="monsters/orshabaal.xml" />
+	<monster name="Overcharged Energy Element" file="monsters/overcharged_energy_element.xml" />
+	<monster name="Panda" file="monsters/panda.xml" />
+	<monster name="Parasite" file="monsters/parasite.xml" />
+	<monster name="Parrot" file="monsters/parrot.xml" />
+	<monster name="Party Skeleton" file="monsters/party_skeleton.xml" />
+	<monster name="Penguin" file="monsters/penguin.xml" />
+	<monster name="Phantasm Summon" file="monsters/phantasm_summon.xml" />
+	<monster name="Phantasm" file="monsters/phantasm.xml" />
+	<monster name="Pig" file="monsters/pig.xml" />
+	<monster name="Pigeon" file="monsters/pigeon.xml" />
+	<monster name="Pillar" file="monsters/pillar.xml" />
+	<monster name="Pirate Buccaneer" file="monsters/pirate_buccaneer.xml" />
+	<monster name="Pirate Corsair" file="monsters/pirate_corsair.xml" />
+	<monster name="Pirate Cutthroat" file="monsters/pirate_cutthroat.xml" />
+	<monster name="Pirate Ghost" file="monsters/pirate_ghost.xml" />
+	<monster name="Pirate Marauder" file="monsters/pirate_marauder.xml" />
+	<monster name="Pirate Skeleton" file="monsters/pirate_skeleton.xml" />
+	<monster name="Plagirath" file="monsters/plagirath.xml" />
+	<monster name="Plaguesmith" file="monsters/plaguesmith.xml" />
+	<monster name="Plaguethrower" file="monsters/plaguethrower.xml" />
+	<monster name="Poacher" file="monsters/poacher.xml" />
+	<monster name="Poison Spider" file="monsters/poison_spider.xml" />
+	<monster name="Polar Bear" file="monsters/polar_bear.xml" />
+	<monster name="Poodle" file="monsters/poodle.xml" />
+	<monster name="Priestess" file="monsters/priestess.xml" />
+	<monster name="Primitive" file="monsters/primitive.xml" />
+	<monster name="Prince Drazzak" file="monsters/prince_drazzak.xml" />
+	<monster name="Purple Butterfly" file="monsters/purple_butterfly.xml" />
+	<monster name="Pythius The Rotten" file="monsters/pythius_the_rotten.xml" />
+	<monster name="Quara Constrictor Scout" file="monsters/quara_constrictor_scout.xml" />
+	<monster name="Quara Constrictor" file="monsters/quara_constrictor.xml" />
+	<monster name="Quara Hydromancer Scout" file="monsters/quara_hydromancer_scout.xml" />
+	<monster name="Quara Hydromancer" file="monsters/quara_hydromancer.xml" />
+	<monster name="Quara Mantassin Scout" file="monsters/quara_mantassin_scout.xml" />
+	<monster name="Quara Mantassin" file="monsters/quara_mantassin.xml" />
+	<monster name="Quara Pincher Scout" file="monsters/quara_pincher_scout.xml" />
+	<monster name="Quara Pincher" file="monsters/quara_pincher.xml" />
+	<monster name="Quara Predator Scout" file="monsters/quara_predator_scout.xml" />
+	<monster name="Quara Predator" file="monsters/quara_predator.xml" />
+	<monster name="Rabbit" file="monsters/rabbit.xml" />
+	<monster name="Raging Mage" file="monsters/raging_mage.xml" />
+	<monster name="Rahemos" file="monsters/rahemos.xml" />
+	<monster name="Rat" file="monsters/rat.xml" />
+	<monster name="Red Butterfly" file="monsters/red_butterfly.xml" />
+	<monster name="Renegade Knight" file="monsters/renegade_knight.xml"/>
+	<monster name="Renegade Orc" file="monsters/renegade_orc.xml" />
+	<monster name="Retching Horror" file="monsters/retching_horror.xml" />
+	<monster name="Rift Brood" file="monsters/rift_brood.xml" />
+	<monster name="Rift Lord" file="monsters/rift_lord.xml"/>
+	<monster name="Rift Phantom" file="monsters/rift_phantom.xml"/>
+	<monster name="Rift Scythe" file="monsters/rift_scythe.xml" />
+	<monster name="Rift Worm" file="monsters/rift_worm.xml" />
+	<monster name="Roaring Lion" file="monsters/roaring_lion.xml" />
+	<monster name="Roaring Water Elemental" file="monsters/roaring_water_elemental.xml" />
+	<monster name="Robby the Reckless" file="monsters/robby_the_reckless.xml" />
+	<monster name="Rocko" file="monsters/rocko.xml" />
+	<monster name="Rocky" file="monsters/rocky.xml" />
+	<monster name="Ron the Ripper" file="monsters/ron_the_ripper.xml" />
+	<monster name="Rorc" file="monsters/rorc.xml" />
+	<monster name="Rot Elemental" file="monsters/rot_elemental.xml"/>
+	<monster name="Rottie The Rotworm" file="monsters/rottie_the_rotworm.xml" />
+	<monster name="Rotworm Queen" file="monsters/rotworm_queen.xml" />
+	<monster name="Rukor Zad" file="monsters/rukor_zad.xml" />
+	<monster name="Rotworm" file="monsters/rotworm.xml" />
+	<monster name="Rustheap Golem" file="monsters/rustheap_golem.xml"/>
+	<monster name="Sacred Spider" file="monsters/sacred_spider.xml" />
+	<monster name="Salamander" file="monsters/salamander.xml" />
+	<monster name="Sandcrawler" file="monsters/sandcrawler.xml" />
+	<monster name="Sandstone Scorpion" file="monsters/sandstone_scorpion.xml" />
+	<monster name="Scarab" file="monsters/scarab.xml" />
+	<monster name="Scorn of the Emperor" file="monsters/scorn_of_the_emperor.xml" />
+	<monster name="Scorpion" file="monsters/scorpion.xml" />
+	<monster name="Sea Serpent" file="monsters/sea_serpent.xml" />
+	<monster name="Seagull" file="monsters/seagull.xml" />
+	<monster name="Serpent Spawn" file="monsters/serpent_spawn.xml" />
+	<monster name="Shaburak Demon" file="monsters/shaburak_demon.xml" />
+	<monster name="Shaburak Lord" file="monsters/shaburak_lord.xml" />
+	<monster name="Shaburak Prince" file="monsters/shaburak_prince.xml" />
+	<monster name="Shadow Hound" file="monsters/shadow_hound.xml" />
+	<monster name="Shadow Pupil" file="monsters/shadow_pupil.xml" />
+	<monster name="Shardhead" file="monsters/shardhead.xml" />
+	<monster name="Shark" file="monsters/shark.xml" />
+	<monster name="Sharptooth" file="monsters/sharptooth.xml" />
+	<monster name="Sheep" file="monsters/sheep.xml" />
+	<monster name="Shiversleep" file="monsters/shiversleep.xml" />
+	<monster name="Shock Head" file="monsters/shock_head.xml" />
+	<monster name="Shredderthrower" file="monsters/shredderthrower.xml" />
+	<monster name="Sibang" file="monsters/sibang.xml" />
+	<monster name="Sight of Surrender" file="monsters/sight_of_surrender.xml" />
+	<monster name="Silencer" file="monsters/silencer.xml" />
+	<monster name="Silver Rabbit" file="monsters/silver_rabbit.xml" />
+	<monster name="Sir Valorcrest" file="monsters/sir_valorcrest.xml" />
+	<monster name="Death Dragon" file="monsters/death_dragon.xml" />
+	<monster name="Damned Soul" file="monsters/damned_soul.xml" />
+	<monster name="Skeleton Warrior" file="monsters/skeleton_warrior.xml" />
+	<monster name="Skeleton Elite Warrior" file="monsters/skeleton_elite_warrior.xml" />
+	<monster name="Skeleton" file="monsters/skeleton.xml" />
+	<monster name="Omrafir" file="monsters/omrafir.xml" />
+	<monster name="Vexclaw" file="monsters/vexclaw.xml" />
+	<monster name="Grimeleech" file="monsters/grimeleech.xml" />
+	<monster name="Reality Reaver" file="monsters/reality reaver.xml" />
+	<monster name="Instable Breach Brood" file="monsters/instable breach brood.xml" />
+	<monster name="Dread Intruder" file="monsters/dread intruder.xml" />
+	<monster name="Skunk" file="monsters/skunk.xml" />
+	<monster name="Boogy" file="monsters/boogy.xml" />
+	<monster name="Nymph" file="monsters/nymph.xml" />
+	<monster name="Faun" file="monsters/faun.xml" />
+	<monster name="Pixie" file="monsters/pixie.xml" />
+	<monster name="Dark Faun" file="monsters/dark_faun.xml" />
+	<monster name="Enfeebled Silencer" file="monsters/enfeebled_silencer.xml" />
+	<monster name="Weakened Frazzlemaw" file="monsters/weakened_frazzlemaw.xml" />
+	<monster name="Juvenile Cyclops" file="monsters/juvenile_cyclops.xml" />
+	<monster name="Hellflayer" file="monsters/hellflayer.xml" />
+	<monster name="Tunnel Tyrant" file="monsters/tunnel_tyrant.xml" />
+	<monster name="Chasm Spawn" file="monsters/chasm_spawn.xml" />
+	<monster name="Devourer" file="monsters/devourer.xml" />
+	<monster name="Lesser Fire Devil" file="monsters/lesser_fire_devil.xml" />
+	<monster name="Slick Water Elemental" file="monsters/slick_water_elemental.xml" />
+	<monster name="Slim" file="monsters/slim.xml" />
+	<monster name="Slime" file="monsters/slime.xml" />
+	<monster name="Slippery Northern Pike" file="monsters/slippery_northern_pike.xml" />
+	<monster name="Slug" file="monsters/slug.xml" />
+	<monster name="Smuggler" file="monsters/smuggler.xml" />
+	<monster name="Smuggler Baron Silvertoe" file="monsters/smuggler_baron_silvertoe.xml" />
+	<monster name="Greater Death Minion" file="monsters/greater death minion.xml" />
+	<monster name="Snake God Essence" file="monsters/snake_god_essence.xml" />
+	<monster file="monsters/dawn scorpion.xml" name="Dawn Scorpion"/>
+	<monster name="The Ravager" file="monsters/the ravager.xml" />
+	<monster name="Snake Thing" file="monsters/snake_thing.xml" />
+	<monster name="Snake" file="monsters/snake.xml" />
+	<monster name="Son of Verminor" file="monsters/son_of_verminor.xml" />
+	<monster name="Bibby Bloodbath" file="monsters/bibby bloodbath.xml" />
+	<monster name="Bullwark" file="monsters/bullwark.xml" />
+	<monster name="Lisa" file="monsters/lisa.xml" />
+	<monster name="Sacred Snake" file="monsters/Sacred Snake.xml" />
+	<monster name="Horse1" file="monsters/horse(brown).xml" />
+	<monster file="monsters/brittle skeleton.xml" name="Brittle Skeleton"/>
+	<monster name="Instable Sparkion" file="monsters/Instable Sparkion.xml" />
+	<monster name="Horse2" file="monsters/horse(fire).xml" />
+	<monster name="NomadFemale" file="monsters/nomadFemale.xml" />
+	<monster name="Horse3" file="monsters/horse(grey).xml" />
+	<monster name="Charger" file="monsters/charger.xml" />
+	<monster name="Souleater" file="monsters/souleater.xml" />
+	<monster name="Mooh'Tah Master" file="monsters/mooh'tah master.xml" />
+	<monster name="Sparkion" file="monsters/sparkion.xml" />
+	<monster name="Spark of Destruction" file="monsters/Spark of Destruction.xml" />
+	<monster name="Breach Brood" file="monsters/Breach Brood.xml" />
+	<monster name="Spectral Scum" file="monsters/spectral_scum.xml" />
+	<monster name="Spectre" file="monsters/spectre.xml" />
+	<monster name="Spider Queen" file="monsters/spider_queen.xml" />
+	<monster name="Spider" file="monsters/spider.xml" />
+	<monster name="Spidris Elite" file="monsters/spidris_elite.xml" />
+	<monster name="Spidris" file="monsters/spidris.xml" />
+	<monster name="Spirit of Earth" file="monsters/spirit_of_earth.xml" />
+	<monster name="Spirit of Fire" file="monsters/spirit_of_fire.xml" />
+	<monster name="Spirit of Water" file="monsters/spirit_of_water.xml" />
+	<monster name="Spit Nettle" file="monsters/spit_nettle.xml" />
+	<monster name="Spite of the Emperor" file="monsters/spite_of_the_emperor.xml" />
+	<monster name="Spitter" file="monsters/spitter.xml" />
+	<monster name="Splasher" file="monsters/splasher.xml" />
+	<monster name="Squidgy Slime" file="monsters/squidgy_slime.xml" />
+	<monster name="Squirrel" file="monsters/squirrel.xml" />
+	<monster name="Stalker" file="monsters/stalker.xml" />
+	<monster name="Stampor" file="monsters/stampor.xml" />
+	<monster name="Starving Wolf" file="monsters/starving_wolf.xml" />
+	<monster name="Stone Devourer" file="monsters/stone_devourer.xml" />
+	<monster name="Stone Golem" file="monsters/stone_golem.xml" />
+	<monster name="Stonecracker" file="monsters/stonecracker.xml" />
+	<monster name="Strange Slime" file="monsters/strange_slime.xml" />
+	<monster name="Svoren the Mad" file="monsters/svoren_the_mad.xml" />
+	<monster name="Swamp Troll" file="monsters/swamp_troll.xml" />
+	<monster name="Swampling" file="monsters/swampling.xml" />
+	<monster name="Swarmer Hatchling" file="monsters/swarmer_hatchling.xml" />
+	<monster name="Swarmer" file="monsters/swarmer.xml" />
+	<monster name="Tanjis" file="monsters/tanjis.xml" />
+	<monster name="Tarantula" file="monsters/tarantula.xml" />
+	<monster name="Tarnished Spirit" file="monsters/tarnished_spirit.xml" />
+	<monster name="Teleskor" file="monsters/teleskor.xml" />
+	<monster name="Terofar" file="monsters/terofar.xml" />
+	<monster name="Terramite" file="monsters/terramite.xml" />
+	<monster name="Terrified Elephant" file="monsters/terrified_elephant.xml" />
+	<monster name="Terror Bird" file="monsters/terror_bird.xml" />
+	<monster name="Terrorsleep" file="monsters/terrorsleep.xml" />
+	<monster name="Thalas" file="monsters/thalas.xml" />
+	<monster name="The Abomination" file="monsters/the_abomination.xml" />
+	<monster name="The Axeorcist" file="monsters/the_axeorcist.xml" />
+	<monster name="The Big Bad One" file="monsters/the_big_bad_one.xml" />
+	<monster name="The Blightfather" file="monsters/the_blightfather.xml" />
+	<monster name="The Bloodtusk" file="monsters/the_bloodtusk.xml" />
+	<monster name="The Bloodweb" file="monsters/the_bloodweb.xml" />
+	<monster name="The Collector" file="monsters/the_collector.xml" />
+	<monster name="The Count" file="monsters/the_count.xml" />
+	<monster name="The Dark Dancer" file="monsters/the_dark_dancer.xml" />
+	<monster name="The Dreadorian" file="monsters/the_dreadorian.xml" />
+	<monster name="The Evil Eye" file="monsters/the_evil_eye.xml" />
+	<monster name="The Fettered Shatterer" file="monsters/the_fettered_shatterer.xml" />
+	<monster name="The Frog Prince" file="monsters/the_frog_prince.xml" />
+	<monster name="The Hag" file="monsters/the_hag.xml" />
+	<monster name="The Hairy One" file="monsters/the_hairy_one.xml" />
+	<monster name="The Halloween Hare" file="monsters/the_halloween_hare.xml" />
+	<monster name="The Handmaiden" file="monsters/the_handmaiden.xml" />
+	<monster name="The Horned Fox" file="monsters/the_horned_fox.xml" />
+	<monster name="The Imperor" file="monsters/the_imperor.xml" />
+	<monster name="The Many" file="monsters/the_many.xml" />
+	<monster name="The Masked Marauder" file="monsters/the_masked_marauder.xml" />
+	<monster name="The Noxious Spawn" file="monsters/the_noxious_spawn.xml" />
+	<monster name="The Obliverator" file="monsters/the_obliverator.xml" />
+	<monster name="The Old Whopper" file="monsters/the_old_whopper.xml" />
+	<monster name="The Old Widow" file="monsters/the_old_widow.xml" />
+	<monster name="The Pale Count" file="monsters/the_pale_count.xml" />
+	<monster name="The Pit Lord" file="monsters/the_pit_lord.xml" />
+	<monster name="The Plasmother" file="monsters/the_plasmother.xml" />
+	<monster name="The Ruthless Herald" file="monsters/the_ruthless_herald.xml" />
+	<monster name="The Snapper" file="monsters/the_snapper.xml" />
+	<monster name="The Weakened Count" file="monsters/the_weakened_count.xml" />
+	<monster name="Thief" file="monsters/thief.xml" />
+	<monster name="Thornback Tortoise" file="monsters/thornback_tortoise.xml" />
+	<monster name="Thornfire Wolf" file="monsters/thornfire_wolf.xml" />
+	<monster name="Thul" file="monsters/thul.xml" />
+	<monster name="Tiger" file="monsters/tiger.xml" />
+	<monster name="Tiquandas Revenge" file="monsters/tiquandas_revenge.xml" />
+	<monster name="Tirecz" file="monsters/tirecz.xml" />
+	<monster name="Toad" file="monsters/toad.xml" />
+	<monster name="Tomb Servant" file="monsters/tomb_servant.xml" />
+	<monster name="Muglex Clan Assassin" file="monsters/muglex_clan_assassin.xml" />
+	<monster name="Muglex Clan Scavenger" file="monsters/muglex_clan_scavenger.xml" />
+	<monster name="Muglex Clan Footman" file="monsters/muglex_clan_footman.xml" />
+	<monster file="monsters/crazed dwarf.xml" name="Crazed Dwarf"/>
+	<monster name="Dawnfly" file="monsters/dawnfly.xml" />
+	<monster name="Meadow Strider" file="monsters/meadow_strider.xml" />
+	<monster name="Tormented Ghost" file="monsters/tormented_ghost.xml" />
+	<monster name="Salamander Trainer" file="monsters/salamander trainer.xml" />
+	<monster name="Troll-Trained Salamander" file="monsters/troll-trained_salamander.xml" />
+	<monster name="Tortoise" file="monsters/tortoise.xml" />
+	<monster name="Tremorak" file="monsters/tremorak.xml" />
+	<monster name="Troll Champion" file="monsters/troll_champion.xml" />
+	<monster name="Minotaur Occultist" file="monsters/minotaur_occultist.xml" />
+	<monster name="Minotaur Bruiser" file="monsters/minotaur_bruiser.xml" />
+	<monster name="Minotaur Poacher" file="monsters/minotaur_poacher.xml" />
+	<monster name="Troll Guard" file="monsters/troll_guard.xml" />
+	<monster name="Woodling" file="monsters/woodling.xml" />
+	<monster name="Scar Tribe Warrior" file="monsters/scar_tribe_warrior.xml" />
+	<monster name="Scar Tribe Shaman" file="monsters/scar_tribe_shaman.xml" />
+	<monster name="Woodling" file="monsters/woodling.xml" />
+	<monster name="Troll Legionnaire" file="monsters/troll_legionnaire.xml" />
+	<monster name="Troll Marauder" file="monsters/troll_marauder.xml" />
+	<monster name="Troll" file="monsters/troll.xml" />
+	<monster name="Undead Cavebear" file="monsters/undead_cavebear.xml" />
+	<monster name="Undead Dragon" file="monsters/undead_dragon.xml" />
+	<monster name="Undead Gladiator" file="monsters/undead_gladiator.xml" />
+	<monster name="Undead Jester" file="monsters/undead_jester.xml" />
+	<monster name="Undead Mine Worker" file="monsters/undead_mine_worker.xml" />
+	<monster name="Undead Minion" file="monsters/undead_minion.xml" />
+	<monster name="Undead Prospector" file="monsters/undead_prospector.xml" />
+	<monster name="Ungreez" file="monsters/ungreez.xml" />
+	<monster name="Ushuriel" file="monsters/ushuriel.xml" />
+	<monster name="Valkyrie" file="monsters/valkyrie.xml" />
+	<monster name="Vampire Bride" file="monsters/vampire_bride.xml" />
+	<monster name="Vampire Pig" file="monsters/vampire_pig.xml" />
+	<monster name="Vampire Viscount" file="monsters/vampire_viscount.xml" />
+	<monster name="Vampire" file="monsters/vampire.xml" />
+	<monster name="Vashresamun" file="monsters/vashresamun.xml" />
+	<monster name="Verminor" file="monsters/verminor.xml" />
+	<monster name="Versperoth" file="monsters/versperoth.xml" />
+	<monster name="Vicious Manbat" file="monsters/vicious_manbat.xml" />
+	<monster name="Vicious Squire" file="monsters/vicious_squire.xml"/>
+	<monster name="Vile Grandmaster" file="monsters/vile_grandmaster.xml"/>
+	<monster name="Vulcongra" file="monsters/vulcongra.xml" />
+	<monster name="Wailing Widow" file="monsters/wailing_widow.xml" />
+	<monster name="Walker" file="monsters/walker.xml" />
+	<monster name="War Golem" file="monsters/war_golem.xml" />
+	<monster name="War Wolf" file="monsters/war_wolf.xml" />
+	<monster name="Warlock" file="monsters/warlock.xml" />
+	<monster name="Warlord Ruzad" file="monsters/warlord_ruzad.xml" />
+	<monster name="Wasp" file="monsters/wasp.xml" />
+	<monster name="Waspoid" file="monsters/waspoid.xml" />
+	<monster name="Water Buffalo" file="monsters/water_buffalo.xml" />
+	<monster name="Water Elemental" file="monsters/water_elemental.xml" />
+	<monster name="Webster" file="monsters/webster.xml" />
+	<monster name="Weeper" file="monsters/weeper.xml" />
+	<monster name="Werewolf" file="monsters/werewolf.xml" />
+	<monster name="White Deer" file="monsters/white_deer.xml" />
+	<monster name="White Shade" file="monsters/white_shade.xml" />
+	<monster name="Wiggler" file="monsters/wiggler.xml" />
+	<monster name="Wild Dog" file="monsters/wild_dog.xml" />
+	<monster name="Wild Fire Magic" file="monsters/wild_fire_magic.xml" />
+	<monster name="Wild Fury Magic" file="monsters/wild_fury_magic.xml" />
+	<monster name="Wild Horse" file="monsters/wild_horse.xml" />
+	<monster name="Wild Nature Magic" file="monsters/wild_nature_magic.xml" />
+	<monster name="Wild Warrior" file="monsters/wild_warrior.xml" />
+	<monster name="Wild Water Magic" file="monsters/wild_water_magic.xml" />
+	<monster name="Wilting Leaf Golem" file="monsters/wilting_leaf_golem.xml" />
+	<monster name="Winter Wolf" file="monsters/winter_wolf.xml" />
+	<monster name="Wisp" file="monsters/wisp.xml" />
+	<monster name="Witch" file="monsters/witch.xml" />
+	<monster name="Wolf" file="monsters/wolf.xml" />
+	<monster name="Seacrest Serpent" file="monsters/seacrest_serpent.xml" />
+	<monster name="Werebadger" file="monsters/werebadger.xml" />
+	<monster name="Werebear" file="monsters/werebear.xml" />
+	<monster name="Wereboar" file="monsters/wereboar.xml" />
+	<monster name="Worker Golem" file="monsters/worker_golem.xml" />
+	<monster name="World Bug" file="monsters/world_bug.xml" />
+	<monster name="Worm Priestess" file="monsters/worm_priestess.xml"/>
+	<monster name="Wrath of the Emperor" file="monsters/wrath_of_the_emperor.xml" />
+	<monster name="Wyrm" file="monsters/wyrm.xml" />
+	<monster name="Wyvern" file="monsters/wyvern.xml" />
+	<monster name="Xenia" file="monsters/xenia.xml" />
+	<monster name="Yaga The Crone" file="monsters/yaga_the_crone.xml" />
+	<monster name="Yakchal" file="monsters/yakchal.xml" />
+	<monster name="Yalahari" file="monsters/yalahari.xml" />
+	<monster name="Yellow Butterfly" file="monsters/yellow_butterfly.xml" />
+	<monster name="Yeti" file="monsters/yeti.xml" />
+	<monster name="Yielothax" file="monsters/yielothax.xml" />
+	<monster name="Young Sea Serpent" file="monsters/young_sea_serpent.xml" />
+	<monster name="Young Troll" file="monsters/young_troll.xml" />
+	<monster name="Zarabustor" file="monsters/zarabustor.xml" />
+	<monster name="Zavarash" file="monsters/zavarash.xml" />
+	<monster name="Zevelon Duskbringer" file="monsters/zevelon_duskbringer.xml" />
+	<monster name="Zomba" file="monsters/zomba.xml" />
+	<monster name="Zombie" file="monsters/zombie.xml" />
+	<monster name="Zoralurk" file="monsters/zoralurk.xml" />
+	<monster name="Zugurosh" file="monsters/zugurosh.xml" />
+	<monster name="Zulazza the Corruptor" file="monsters/zulazza_the_corruptor.xml" />
+	<monster name="Zushuka" file="monsters/zushuka.xml" />
+</monsters>

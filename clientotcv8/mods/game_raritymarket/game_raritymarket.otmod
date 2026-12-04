@@ -1,0 +1,10 @@
+Module
+  name: game_raritymarket
+  description: Rarity Market
+  author: My Project
+  website: https://myproject.com.br/
+  sandboxed: true
+  autoload: true
+  scripts: [ raritymarket ]
+  @onLoad: init()
+  @onUnload: terminate()

@@ -1,0 +1,151 @@
+AnnouncementBlinkPanel < UIWidget
+  id: blinkWarningPanel
+  size: 60 60
+  anchors.top: parent.top
+  anchors.right: parent.right
+  margin-top: 4
+  margin-right: 4
+  phantom: false
+  focusable: false
+  visible: false
+
+  UIWidget
+    id: blinkIcon
+    size: 42 50
+    anchors.centerIn: parent
+    image-source: images/myprojectlogo
+    phantom: true
+
+  Label
+    id: countBadge
+    size: 18 18
+    anchors.top: parent.top
+    anchors.left: parent.left
+    margin-top: 0
+    margin-left: 0
+    text-align: center
+    font: verdana-11px-antialised
+    color: #ffffff
+    background-color: #d32f2f
+    text: 1
+    phantom: true
+
+  Label
+    id: minimizeButton
+    size: 14 14
+    anchors.top: parent.top
+    anchors.right: parent.right
+    margin-top: 0
+    margin-right: 0
+    text-align: center
+    font: verdana-11px-antialised
+    color: #ffffff
+    background-color: #4a4a4a
+    text: -
+    phantom: false
+
+
+AnnouncementRestoreTab < UIWidget
+  id: announcementRestoreTab
+  size: 22 40
+  anchors.top: parent.top
+  anchors.right: parent.right
+  margin-top: 4
+  margin-right: 4
+  phantom: false
+  focusable: false
+  visible: false
+  background-color: #2b2b2b
+  border-width: 1
+  border-color: #555555
+
+  Label
+    id: restoreArrow
+    anchors.top: parent.top
+    anchors.bottom: parent.bottom
+    anchors.left: parent.left
+    anchors.right: parent.right
+    text-align: center
+    font: verdana-11px-antialised
+    color: #F6D58A
+    text: <<
+    phantom: true
+
+  Label
+    id: restoreBadge
+    size: 16 16
+    anchors.top: parent.top
+    anchors.left: parent.left
+    margin-top: -4
+    margin-left: -4
+    text-align: center
+    font: verdana-11px-antialised
+    color: #ffffff
+    background-color: #d32f2f
+    text: 1
+    visible: false
+    phantom: true
+
+
+AnnounceWindow < MainWindow
+  id: announceWindow
+  !text: tr('Announcement')
+  size: 560 600
+
+  @onEscape: modules.game_announcement.closeWindow()
+
+  UIWidget
+    id: attentionBanner
+    size: 520 98
+    anchors.top: parent.top
+    anchors.horizontalCenter: parent.horizontalCenter
+    margin-top: -70
+    image-source: images/aviso
+    phantom: true
+
+  ScrollablePanel
+    id: announceScrollArea
+    anchors.top: parent.top
+    anchors.left: parent.left
+    anchors.right: parent.right
+    anchors.bottom: closeButton.top
+
+    margin-top: 36
+    margin-left: 12
+    margin-right: 28
+    margin-bottom: 10
+
+    vertical-scrollbar: announceScrollBar
+
+    Label
+      id: announceList
+      anchors.top: parent.top
+      anchors.left: parent.left
+      anchors.right: parent.right
+      height: 2000
+
+      text-wrap: true
+      text-align: top
+
+      color: #F6D58A
+      font: verdana-11px-antialised
+
+  VerticalScrollBar
+    id: announceScrollBar
+    anchors.top: announceScrollArea.top
+    anchors.bottom: announceScrollArea.bottom
+    anchors.right: parent.right
+    margin-right: 4
+    step: 14
+    pixels-scroll: true
+
+  Button
+    id: closeButton
+    anchors.bottom: parent.bottom
+    anchors.horizontalCenter: parent.horizontalCenter
+
+    !text: tr('Close')
+
+    width: 64
+
+    @onClick: modules.game_announcement.closeWindow()

@@ -1,0 +1,10 @@
+Module
+  name: game_craft
+  description: Game Craft System
+  author: My Project
+  website: https://myproject.com.br/
+  sandboxed: true
+  autoload: true
+  scripts: [ game_craft ]
+  @onLoad: init()
+  @onUnload: terminate()

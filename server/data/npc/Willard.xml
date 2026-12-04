@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<npc name="Willard" script="Willard.lua" walkinterval="2000" floorchange="0">
+	<health now="100" max="100" />
+	<look type="131" head="58" body="104" legs="0" feet="116" addons="0" />
+	<parameters>
+		<parameter key="module_shop" value="1" />
+		<parameter key="shop_buyable" value="
+			arrow,2544,2;
+			axe,2386,20;
+			bolt,2543,4;
+			bow,2456,400;
+			chain armor,2464,600;
+			chain helmet,2458,52;
+			chain legs,2648,240;
+			crossbow,2455,500;
+			dagger,2379,5;
+			hand axe,2380,8;
+			leather armor,2467,35;
+			leather helmet,2461,12;
+			leather legs,2649,10;
+			mace,2398,90;
+			rapier,2384,15;
+			short sword,2406,26;
+			spear,2389,10;
+			sword,2376,85;
+			throwing star,2399,50;
+			wooden shield,2512,15;" />
+		<parameter key="shop_sellable" value="
+			axe,2386,7;
+			barbarian axe,2429,185;
+			battle axe,2378,80;
+			battle hammer,2417,120;
+			battle shield,2513,95;
+			bow,2456,100;
+			brass armor,2465,150;
+			brass helmet,2460,30;
+			brass legs,2478,49;
+			brass shield,2511,16;
+			chain armor,2464,70;
+			chain helmet,2458,17;
+			chain legs,2648,25;
+			clerical mace,2423,170;
+			club,2382,1;
+			crossbow,2455,120;
+			dagger,2379,2;
+			halberd,2381,400;
+			hand axe,2380,4;
+			iron helmet,2459,150;
+			leather armor,2467,12;
+			leather helmet,2461,4;
+			leather legs,2649,9;
+			mace,2398,30;
+			morning star,2394,90;
+			plate armor,2463,400;
+			plate legs,2647,115;
+			plate shield,2510,45;
+			rapier,2384,5;
+			orcish axe,2428,25;
+			sabre,2385,12;
+			spear,2389,3;
+			spike sword,2383,240;
+			steel helmet,2457,190;
+			steel shield,2509,80;
+			sword,2376,25;
+			two handed sword,2377,450;
+			viking shield,2531,85;
+			wooden shield,2512,5;" />
+	</parameters>
+</npc>

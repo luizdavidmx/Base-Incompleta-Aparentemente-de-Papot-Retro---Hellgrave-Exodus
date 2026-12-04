@@ -1,0 +1,72 @@
+<monster name="Infernal Dwarf Soldier" nameDescription="an infernal dwarf soldier" race="blood" experience="140" speed="230" skull="red">
+  <health now="270" max="270" />
+  <look type="71" corpse="6014" />
+  <targetchange interval="4000" chance="0" />
+
+  <flags>
+    <flag summonable="0" />
+    <flag convinceable="0" />
+    <flag attackable="1" />
+    <flag hostile="1" />
+    <flag illusionable="1" />
+    <flag pushable="0" />
+    <flag canpushitems="1" />
+    <flag canpushcreatures="0" />
+    <flag targetdistance="1" />
+    <flag staticattack="90" />
+    <flag runonhealth="0" />
+    <flag canwalkonenergy="0" />
+    <flag canwalkonfire="0" />
+    <flag canwalkonpoison="0" />
+  </flags>
+
+  <attacks>
+    <attack name="melee" interval="2000" skill="70" attack="33" />
+    <attack name="physical" interval="2000" chance="26" range="7" min="-2" max="-80">
+      <attribute key="shootEffect" value="bolt" />
+    </attack>
+  </attacks>
+
+  <defenses armor="9" defense="20" />
+
+  <immunities>
+    <immunity physical="0" />
+    <immunity energy="0" />
+    <immunity fire="0" />
+    <immunity poison="1" />
+    <immunity lifedrain="0" />
+    <immunity paralyze="0" />
+    <immunity outfit="0" />
+    <immunity drunk="0" />
+    <immunity invisible="0" />
+  </immunities>
+
+  <voices interval="5000" chance="10">
+    <voice sentence="Hail Durin!" />
+  </voices>
+
+  <loot>
+    <item id="1987" chance="100000">
+      <inside>
+        <item id="2455" chance="3500" />
+        <item id="2378" chance="4900" />
+        <item id="2208" chance="84" />
+        <item id="2525" chance="2800" />
+        <item id="2481" chance="12600" />
+      </inside>
+    </item>
+
+    <item id="2464" chance="9800" />
+    <item id="2787" countmax="4" chance="91000" />
+    <item id="2554" chance="11200" />
+    <item id="2543" countmax="10" chance="91000" />
+    <item id="2148" countmax="26" chance="45000" />
+  		<item id="28380" countmax="1" chance="500" /> <!-- BAU RARO -->
+    <item id="28382" countmax="1" chance="300" /> <!-- CHAVE RARO -->
+    <item id="26430" countmax="2" chance="5000" /> <!-- CRAFT GEM -->
+    <item id="2152" countmax="20" chance="100000" /> <!-- ATÉ 1K DE GOLD -->
+	</loot>
+  <script>
+        <event name="BossAutoRemove"/>
+    </script>
+</monster>

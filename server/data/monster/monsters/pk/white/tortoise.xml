@@ -1,0 +1,53 @@
+<monster name="Blightburn Tortoise" nameDescription="a blightburn tortoise" race="blood" experience="135" speed="220" skull="white">
+	<health now="277" max="277" />
+	<look type="197" corpse="6072" />
+	<targetchange interval="5000" chance="0" />
+
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="1" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="0" />
+		<flag staticattack="90" />
+		<flag targetdistance="1" />
+		<flag runonhealth="0" />
+		<flag canwalkonenergy="0" />
+		<flag canwalkonfire="0" />
+		<flag canwalkonpoison="0" />
+	</flags>
+
+	<attacks>
+		<attack name="melee" interval="2000" skill="28" attack="30" />
+	</attacks>
+
+	<defenses armor="20" defense="20" />
+
+	<elements>
+		<element physicalPercent="35" />
+		<element icePercent="20" />
+		<element earthPercent="20" />
+		<element firePercent="-10" />
+	</elements>
+
+	<loot>
+		<item name="gold coin" countmax="40" chance="66375" />
+		<item name="battle hammer" chance="766" />
+		<item name="plate shield" chance="2992" />
+		<item id="2667" chance="4830" />
+		
+		<item name="tortoise egg" countmax="3" chance="808" />
+		<item name="turtle shell" chance="1365" />
+		<item name="tortoise shield" chance="210" />
+			<item id="28377" countmax="1" chance="500" /> <!-- BAU COMUM -->
+      <item id="28379" countmax="1" chance="300" /> <!-- CHAVE COMUM -->
+      <item id="26430" countmax="1" chance="3000" /> <!-- CRAFT GEM -->
+      <item id="2152" countmax="2" chance="100000" /> <!-- ATÉ 1K DE GOLD -->
+	</loot>
+	<script>
+        <event name="BossAutoRemove"/>
+    </script>
+</monster>

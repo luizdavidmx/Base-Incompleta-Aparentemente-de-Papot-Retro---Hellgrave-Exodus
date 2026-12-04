@@ -1,0 +1,53 @@
+<monster name="Infernal Tortoise" nameDescription="an infernal tortoise" race="blood" experience="180" speed="260" skull="red">
+	<health now="370" max="370" />
+	<look type="197" corpse="6072" />
+	<targetchange interval="5000" chance="0" />
+
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="1" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="0" />
+		<flag staticattack="90" />
+		<flag targetdistance="1" />
+		<flag runonhealth="0" />
+		<flag canwalkonenergy="0" />
+		<flag canwalkonfire="0" />
+		<flag canwalkonpoison="0" />
+	</flags>
+
+	<attacks>
+		<attack name="melee" interval="2000" skill="34" attack="35" />
+	</attacks>
+
+	<defenses armor="30" defense="30" />
+
+	<elements>
+		<element physicalPercent="35" />
+		<element icePercent="20" />
+		<element earthPercent="20" />
+		<element firePercent="-10" />
+	</elements>
+
+	<loot>
+		<item name="gold coin" countmax="54" chance="88500" />
+		<item name="battle hammer" chance="1000" />
+		<item name="plate shield" chance="3990" />
+		<item id="2667" chance="6440" />
+		
+		<item name="tortoise egg" countmax="4" chance="1078" />
+		<item name="turtle shell" chance="1820" />
+		<item name="tortoise shield" chance="280" />
+			<item id="28380" countmax="1" chance="500" /> <!-- BAU RARO -->
+    <item id="28382" countmax="1" chance="300" /> <!-- CHAVE RARO -->
+    <item id="26430" countmax="2" chance="5000" /> <!-- CRAFT GEM -->
+    <item id="2152" countmax="20" chance="100000" /> <!-- ATÉ 1K DE GOLD -->
+	</loot>
+	<script>
+        <event name="BossAutoRemove"/>
+    </script>
+</monster>

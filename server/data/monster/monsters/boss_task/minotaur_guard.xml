@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<monster name="Alfa Minotaur" nameDescription="an alfa minotaur" race="blood" experience="800" speed="210" manacost="550">
+	<health now="324" max="324"/>
+	<look type="653" corpse="5983"/>
+	<targetchange interval="2000" chance="5"/>
+	<flags>
+		<flag summonable="1"/>
+		<flag attackable="1"/>
+		<flag hostile="1"/>
+		<flag illusionable="1"/>
+		<flag convinceable="1"/>
+		<flag pushable="0"/>
+		<flag canpushitems="1"/>
+		<flag canpushcreatures="1"/>
+		<flag targetdistance="1"/>
+		<flag staticattack="90"/>
+		<flag runonhealth="0"/>
+		<flag canwalkonenergy="0"/>
+		<flag canwalkonfire="1"/>
+		<flag canwalkonpoison="0"/>
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" skill="50" attack="47"/>
+	</attacks>
+	<defenses armor="11" defense="22"/>
+	<immunities>
+		<immunity physical="0"/>
+		<immunity energy="0"/>
+		<immunity fire="0"/>
+		<immunity poison="0"/>
+		<immunity lifedrain="0"/>
+		<immunity paralyze="0"/>
+		<immunity outfit="0"/>
+		<immunity drunk="0"/>
+		<immunity invisible="0"/>
+	</immunities>
+	<voices interval="5000" chance="10">
+		<voice sentence="Kirrl Karrrl!"/>
+		<voice sentence="Kaplar"/>
+	</voices>
+	<loot>
+		<item id="1987" chance="100000">
+			<!-- bag -->
+			<inside>
+				<item id="2387" chance="15000"/>
+				<!-- double axe :: Def 12 :: Atk 35 -->
+				<item id="2580" chance="17500"/>
+				<!-- fishing rod -->
+				<item id="2388" chance="40000"/>
+				<!-- hatchet :: Arm 6 -->
+				<item id="2513" chance="75000000"/>
+				<!-- battle shield :: Def 23 -->
+			</inside>
+		</item>
+		<item id="2464" chance="100000"/>
+		<!-- chain armor :: Arm 6 -->
+		<item id="2666" chance="50000"/>
+		<!-- meat -->
+		<item id="2649" chance="55000"/>
+		<!-- leather legs -->
+		<item id="2648" chance="4000"/>
+		<!-- chain legs :: Arm 6 -->
+		<item id="2465" chance="80000"/>
+		<!-- brass armor :: Arm 8 -->
+		<item id="2148" countmax="20" chance="100000"/>
+		<!-- gold coin (era 60000, x5 estourou 300000, cap 100000) -->
+		<item id="2149" countmax="2" chance="80000"/>
+		<!-- small emerald -->
+	</loot>
+</monster>

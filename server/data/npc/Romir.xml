@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<npc name="Romir" script="Romir.lua" walkinterval="2000">
+	<health now="100" max="100" />
+	<look type="153" head="19" body="48" legs="67" feet="126" addons="3" />
+	<parameters>
+		<parameter key="message_greet" value="Hello |PLAYERNAME|. Im selling a lot of potions but also buy a vial ask me for a {trade}." />
+		<parameter key="module_shop" value="1" />
+		<parameter key="shop_buyable" value="
+			blank rune,2260,10;
+			vial of lifefluid,28328,60;
+			vial of manafluid,28327,100;
+			spellbook,2175,150;"  />
+		<parameter key="shop_sellable" value="
+			vial,2006,5;" />
+	</parameters>
+</npc>

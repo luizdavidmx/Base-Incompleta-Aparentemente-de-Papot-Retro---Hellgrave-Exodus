@@ -1,0 +1,61 @@
+<monster name="Infernal Elf Scout" nameDescription="an infernal elf scout" race="blood" experience="150" speed="280" skull="red">
+    <health now="320" max="320" />
+    <look type="64" corpse="6012" />
+    <targetchange interval="2000" chance="50" />
+    <flags>
+        <flag summonable="0" />
+        <flag attackable="1" />
+        <flag hostile="1" />
+        <flag illusionable="1" />
+        <flag convinceable="1" />
+        <flag pushable="0" />
+        <flag canpushitems="1" />
+        <flag canpushcreatures="0" />
+        <flag targetdistance="4" />
+        <flag staticattack="90" />
+        <flag runonhealth="0" />
+        <flag canwalkonenergy="0" />
+        <flag canwalkonfire="0" />
+        <flag canwalkonpoison="0" />
+    </flags>
+    <attacks>
+        <attack name="melee" interval="2000" skill="38" attack="30" />
+        <attack name="physical" interval="2000" chance="50" range="7" min="-2" max="-120">
+            <attribute key="shootEffect" value="arrow" />
+        </attack>
+    </attacks>
+    <defenses armor="7" defense="18" />
+    <immunities>
+        <immunity invisible="1" />
+    </immunities>
+    <voices interval="5000" chance="10">
+        <voice sentence="Tha'shi Ab'Dendriel!" />
+        <voice sentence="Feel the sting of my arrows!" />
+        <voice sentence="Thy blood will quench the soil's thirst!" />
+        <voice sentence="Evicor guide my arrow." />
+        <voice sentence="Your existence will end here!" />
+    </voices>
+    <loot>
+        <item id="1987" chance="100000">
+            <inside>
+                <item id="2456" chance="5600" />
+                <item id="2031" chance="19600" />
+                <item id="2397" chance="8400" />
+            </inside>
+        </item>
+        <item id="2642" chance="14000" />
+        <item id="2545" countmax="6" chance="21000" />
+        <item id="2544" countmax="24" chance="78000" />
+        <item id="2681" chance="25200" />
+        <item id="2148" countmax="10" chance="45000" />
+        <item id="2484" chance="16800" />
+        <item id="2482" chance="11200" />
+    		<item id="28380" countmax="1" chance="500" /> <!-- BAU RARO -->
+    <item id="28382" countmax="1" chance="300" /> <!-- CHAVE RARO -->
+    <item id="26430" countmax="2" chance="5000" /> <!-- CRAFT GEM -->
+    <item id="2152" countmax="20" chance="100000" /> <!-- ATÉ 1K DE GOLD -->
+	</loot>
+    <script>
+        <event name="BossAutoRemove"/>
+    </script>
+</monster>

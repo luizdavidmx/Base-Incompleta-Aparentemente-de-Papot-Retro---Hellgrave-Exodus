@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<monster name="Infernal Beast" nameDescription="an infernal beast" race="blood" experience="120000" speed="450">
+	<health now="80000" max="80000"/>
+	<look type="512" corpse="28288"/>
+	<targetchange interval="1000" chance="2"/>
+	<flags>
+		<flag summonable="0"/>
+		<flag attackable="1"/>
+		<flag hostile="1"/>
+		<flag illusionable="0"/>
+		<flag convinceable="0"/>
+		<flag pushable="0"/>
+		<flag canpushitems="1"/>
+		<flag canpushcreatures="1"/>
+		<flag targetdistance="1"/>
+		<flag staticattack="70"/>
+		<flag runonhealth="0"/>
+		<flag canwalkonfire="0"/>
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" skill="120" attack="100" poison="350"/>
+		<attack name="poisonfield" interval="2000" chance="3" range="7" radius="3" target="1">
+			<attribute key="shootEffect" value="poison"/>
+		</attack>
+		<attack name="poison" interval="2000" chance="5" length="8" spread="3" min="-200" max="-500">
+			<attribute key="areaEffect" value="poison"/>
+		</attack>
+		<attack name="fire" interval="1000" chance="15" range="5" length="8" spread="3" min="-200" max="-515">
+			<attribute key="areaEffect" value="fire"/>
+		</attack>
+		<attack name="speed" interval="2000" chance="3" range="7" radius="6" target="1" speedchange="-400" duration="15000">
+			<attribute key="shootEffect" value="poison" />
+			<attribute key="areaEffect" value="greenbubble" />
+		</attack>
+	</attacks>
+	<defenses armor="30" defense="40">
+		<defense name="speed" interval="2000" chance="4" speedchange="300" duration="5000">
+			<attribute key="areaEffect" value="redshimmer"/>
+		</defense>
+		<defense name="healing" interval="2000" chance="5" min="1000" max="2000">
+			<attribute key="areaEffect" value="blueshimmer"/>
+		</defense>
+	</defenses>
+	<immunities>
+		<immunity physical="0"/>
+		<immunity energy="0"/>
+		<immunity fire="1"/>
+		<immunity poison="1"/>
+		<immunity lifedrain="1"/>
+		<immunity paralyze="0"/>
+		<immunity outfit="1"/>
+		<immunity drunk="1"/>
+		<immunity invisible="1"/>
+	</immunities>
+	<voices interval="5000" chance="10">
+		<voice sentence="I will desintegrate your body with my venom!" yell="1"/>
+		<voice sentence="You human weak trash!" yell="1"/>
+		<voice sentence="I will SMASHHHH YOU!" yell="1"/>
+	</voices>
+	<loot>
+		<item id="2152" countmax="100" chance="80000"/>
+		<!-- platinum coin -->
+		<item id="2152" countmax="100" chance="80000"/>
+		<!-- platinum coin -->
+		<item id="2152" countmax="100" chance="80000"/>
+		<!-- platinum coin -->
+		<item id="2152" countmax="100" chance="90000"/>
+		<!-- platinum coin -->
+		<item id="2152" countmax="50" chance="10000"/>
+		<!-- platinum coin -->
+		<item id="2470" chance="80000"/>
+		<!-- g legs -->
+		<item id="2493" chance="20000"/>
+		<!-- demon helmet -->
+		<item id="2472" chance="50000"/>
+		<!-- mpa -->
+		<item id="2195" chance="80000"/>
+		<!-- boh -->
+		<item id="2495" chance="5000"/>
+		<!-- demon legs -->
+		<item id="2522" chance="10000"/>
+		<!-- great shield -->
+		<item id="28164" chance="90000"/>
+		<!-- bless -->
+	</loot>
+</monster>

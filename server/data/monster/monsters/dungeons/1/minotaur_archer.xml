@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<monster name="Dungeon Minotaur Archer" nameDescription="a dungeon minotaur archer" race="blood" experience="50" speed="180" manacost="390">
+	<health now="100" max="100"/>
+	<look type="24" corpse="5982"/>
+	<targetchange interval="2000" chance="50"/>
+	<flags>
+		<flag summonable="0"/>
+		<flag attackable="1"/>
+		<flag hostile="1"/>
+		<flag illusionable="0"/>
+		<flag convinceable="0"/>
+		<flag pushable="0"/>
+		<flag canpushitems="0"/>
+		<flag canpushcreatures="0"/>
+		<flag targetdistance="4"/>
+		<flag staticattack="90"/>
+		<flag runonhealth="29"/>
+		<flag canwalkonenergy="1"/>
+		<flag canwalkonfire="1"/>
+		<flag canwalkonpoison="1"/>
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" skill="20" attack="15"/>
+		<attack name="physical" interval="2000" chance="34" range="7" min="-1" max="-85">
+			<attribute key="shootEffect" value="bolt"/>
+		</attack>
+		<attack name="poison" interval="2000" chance="14" length="8" spread="0" min="-30" max="-42">
+			<attribute key="areaEffect" value="greenbubble"/>
+		</attack>
+	</attacks>
+	<defenses armor="7" defense="16"/>
+	<immunities>
+		<immunity physical="0"/>
+		<immunity energy="0"/>
+		<immunity fire="0"/>
+		<immunity poison="0"/>
+		<immunity lifedrain="0"/>
+		<immunity paralyze="0"/>
+		<immunity outfit="0"/>
+		<immunity drunk="0"/>
+		<immunity invisible="1"/>
+	</immunities>
+	<voices interval="5000" chance="10">
+		<voice sentence="Ruan Wihmpy!"/>
+		<voice sentence="Kaplar!"/>
+	</voices>
+	<loot>
+		<item id="1987" chance="100000">
+			<!-- bag -->
+			<inside>
+				<item id="2455" chance="7000"/>
+				<!-- crossbow -->
+				<item id="2481" chance="3000"/>
+				<!-- soldier helmet -->
+				<item id="2461" chance="7000"/>
+				<!-- leather helmet -->
+			</inside>
+		</item>
+		<item id="2666" chance="16000"/>
+		<!-- meat -->
+		<item id="2543" countmax="30" chance="100000"/>
+		<!-- bolt (chance já capada em 100%) -->
+		<item id="2543" countmax="10" chance="100000"/>
+		<!-- bolt (chance já capada em 100%) -->
+		<item id="2148" countmax="20" chance="100000"/>
+		<!-- gold coin (chance já capada em 100%) -->
+		<item id="2148" countmax="40" chance="30000"/>
+		<!-- gold coin -->
+		<item id="2649" chance="10000"/>
+		<!-- leather legs -->
+		<item id="2483" chance="1800"/>
+		<!-- scale armor :: Arm 9 -->
+		<item id="2465" chance="2000"/>
+		<!-- brass armor :: Arm 8 -->
+	</loot>
+</monster>

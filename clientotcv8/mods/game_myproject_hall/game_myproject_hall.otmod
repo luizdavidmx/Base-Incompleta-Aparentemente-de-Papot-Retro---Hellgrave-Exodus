@@ -1,0 +1,10 @@
+Module
+  name: game_myproject_hall
+  description: Hall TP
+  author: My Project
+  website: https://myproject.com.br/
+  sandboxed: true
+  autoload: true
+  scripts: [ game_myproject_hall ]
+  @onLoad: init()
+  @onUnload: terminate()

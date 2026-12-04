@@ -1,0 +1,10 @@
+Module
+  name: game_organizerbackpack
+  description: Game Item Pouch System
+  author: My Project
+  website: https://myproject.com.br/
+  sandboxed: true
+  autoload: true
+  scripts: [ organizerbackpack ]
+  @onLoad: init()
+  @onUnload: terminate()

@@ -1,0 +1,63 @@
+<monster name="Diabolic Elf Scout" nameDescription="a diabolic elf scout" race="blood" experience="225" speed="300" skull="black">
+    <health now="480" max="480" />
+    <look type="64" corpse="6012" />
+    <targetchange interval="2000" chance="50" />
+    <flags>
+        <flag summonable="0" />
+        <flag attackable="1" />
+        <flag hostile="1" />
+        <flag illusionable="1" />
+        <flag convinceable="1" />
+        <flag pushable="0" />
+        <flag canpushitems="1" />
+        <flag canpushcreatures="0" />
+        <flag targetdistance="4" />
+        <flag staticattack="90" />
+        <flag runonhealth="0" />
+        <flag canwalkonenergy="0" />
+        <flag canwalkonfire="0" />
+        <flag canwalkonpoison="0" />
+    </flags>
+    <attacks>
+        <attack name="melee" interval="2000" skill="35" attack="28" />
+        <attack name="physical" interval="2000" chance="75" range="7" min="-4" max="-180">
+            <attribute key="shootEffect" value="arrow" />
+        </attack>
+    </attacks>
+    <defenses armor="7" defense="14" />
+    <immunities>
+        <immunity invisible="1" />
+    </immunities>
+    <voices interval="5000" chance="10">
+        <voice sentence="Tha'shi Ab'Dendriel!" />
+        <voice sentence="Feel the sting of my arrows!" />
+        <voice sentence="Thy blood will quench the soil's thirst!" />
+        <voice sentence="Evicor guide my arrow." />
+        <voice sentence="Your existence will end here!" />
+    </voices>
+    <loot>
+        <item id="1987" chance="100000">
+            <inside>
+                <item id="2456" chance="8400" />
+                <item id="2031" chance="29400" />
+                <item id="2397" chance="12600" />
+            </inside>
+        </item>
+        <item id="2642" chance="21000" />
+        <item id="2545" countmax="6" chance="31500" />
+        <item id="2544" countmax="36" chance="100000" />
+        <item id="2681" chance="37800" />
+        <item id="2148" countmax="16" chance="67500" />
+        <item id="2484" chance="25200" />
+        <item id="2482" chance="16800" />
+    		<item id="28383" countmax="1" chance="400" /> <!-- BAU EPIC -->
+    <item id="28385" countmax="1" chance="300" /> <!-- CHAVE EPIC -->
+    <item id="28386" countmax="1" chance="200" /> <!-- BAU LENDARIO -->
+    <item id="28388" countmax="1" chance="100" /> <!-- CHAVE LENDARIO -->
+    <item id="26430" countmax="4" chance="20000" /> <!-- CRAFT GEM -->
+    <item id="2152" countmax="60" chance="100000" /> <!-- ATÉ 6K DE GOLD -->
+	</loot>
+    <script>
+        <event name="BossAutoRemove"/>
+    </script>
+</monster>

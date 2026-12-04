@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<monster name="Destroyer" nameDescription="a destroyer" race="undead" experience="2500" speed="290">
+	<health now="3700" max="3700"/>
+	<look type="236" corpse="6320"/>
+	<targetchange interval="2000" chance="10"/>
+	<flags>
+		<flag summonable="0"/>
+		<flag attackable="1"/>
+		<flag hostile="1"/>
+		<flag illusionable="0"/>
+		<flag convinceable="0"/>
+		<flag pushable="0"/>
+		<flag canpushitems="1"/>
+		<flag canpushcreatures="1"/>
+		<flag targetdistance="1"/>
+		<flag staticattack="70"/>
+		<flag runonhealth="0"/>
+		<flag canwalkonfire="0"/>
+		<flag canwalkonpoison="0"/>
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" skill="120" attack="80"/>
+		<attack name="physical" interval="2000" chance="15" range="7" min="-0" max="-200">
+			<attribute key="shootEffect" value="largerock"/>
+		</attack>
+	</attacks>
+	<defenses armor="50" defense="65">
+  </defenses>
+	<immunities>
+		<immunity physical="0"/>
+		<immunity energy="0"/>
+		<immunity fire="0"/>
+		<immunity poison="1"/>
+		<immunity lifedrain="1"/>
+		<immunity paralyze="1"/>
+		<immunity outfit="1"/>
+		<immunity drunk="1"/>
+		<immunity invisible="1"/>
+	</immunities>
+	<voices interval="5000" chance="10">
+		<voice sentence="COME HERE AND DIE!"/>
+		<voice sentence="Destructiooooon!"/>
+		<voice sentence="It's a good day to destroy!"/>
+	</voices>
+	<loot>
+		<item id="2148" countmax="100" chance="39275"/>
+		<!-- gold coin -->
+		<item id="2148" countmax="100" chance="39275"/>
+		<!-- gold coin -->
+		<item id="2148" countmax="100" chance="39275"/>
+		<!-- gold coin -->
+		<item id="2148" countmax="41" chance="39275"/>
+		<!-- gold coin -->
+		<item id="2666" chance="54525"/>
+		<!-- meat -->
+		<item id="2150" countmax="2" chance="5550"/>
+		<!-- small amethyst -->
+		<item id="2416" chance="15700"/>
+		<!-- crowbar -->
+		<item id="2463" chance="5050"/>
+		<!-- plate armor -->
+		<item id="2553" chance="6600"/>
+		<!-- pick -->
+		<item id="2178" chance="800"/>
+		<!-- mind stone -->
+		<item id="2489" chance="11100"/>
+		<!-- dark armor -->
+		<item id="2645" chance="1100"/>
+		<!-- steel boots -->
+		<item id="2546" countmax="12" chance="5625"/>
+		<!-- burst arrow -->
+		<item id="1987" chance="100000">
+			<!-- bag -->
+			<inside>
+				<item id="2152" countmax="3" chance="5020"/>
+				<!-- platinum coin -->
+				<item id="2125" chance="400"/>
+				<!-- crystal necklace -->
+				<item id="2393" chance="850"/>
+				<!-- giant sword -->
+			</inside>
+		</item>
+	</loot>
+</monster>

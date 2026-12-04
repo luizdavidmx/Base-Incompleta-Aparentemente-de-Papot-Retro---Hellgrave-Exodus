@@ -1,0 +1,53 @@
+<monster name="Diabolic Tortoise" nameDescription="a diabolic tortoise" race="blood" experience="270" speed="280" skull="black">
+	<health now="555" max="555" />
+	<look type="197" corpse="6072" />
+	<targetchange interval="5000" chance="0" />
+
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="1" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="0" />
+		<flag staticattack="90" />
+		<flag targetdistance="1" />
+		<flag runonhealth="0" />
+		<flag canwalkonenergy="0" />
+		<flag canwalkonfire="0" />
+		<flag canwalkonpoison="0" />
+	</flags>
+
+	<attacks>
+		<attack name="melee" interval="2000" skill="40" attack="42" />
+	</attacks>
+
+	<defenses armor="30" defense="30" />
+
+	<elements>
+		<element physicalPercent="35" />
+		<element icePercent="20" />
+		<element earthPercent="20" />
+		<element firePercent="-10" />
+	</elements>
+
+	<loot>
+		<item name="gold coin" countmax="81" chance="100000" />
+		<item name="battle hammer" chance="1533" />
+		<item name="plate shield" chance="5985" />
+		<item id="2667" chance="9660" />
+		
+		<item name="tortoise shield" chance="420" />
+			<item id="28383" countmax="1" chance="400" /> <!-- BAU EPIC -->
+    <item id="28385" countmax="1" chance="300" /> <!-- CHAVE EPIC -->
+    <item id="28386" countmax="1" chance="200" /> <!-- BAU LENDARIO -->
+    <item id="28388" countmax="1" chance="100" /> <!-- CHAVE LENDARIO -->
+    <item id="26430" countmax="4" chance="20000" /> <!-- CRAFT GEM -->
+    <item id="2152" countmax="60" chance="100000" /> <!-- ATÉ 6K DE GOLD -->
+	</loot>
+	<script>
+        <event name="BossAutoRemove"/>
+    </script>
+</monster>

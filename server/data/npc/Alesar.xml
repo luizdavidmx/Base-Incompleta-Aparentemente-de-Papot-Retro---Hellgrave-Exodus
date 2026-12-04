@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<npc name="Alesar" script="Alesar.lua" walkinterval="2000" floorchange="0">
+	<health now="100" max="100" />
+	<look type="80" />
+	<parameters>
+		<parameter key="module_shop" value="1" />
+		<parameter key="shop_buyable" value="
+			ancient shield, 2532, 5000;
+			dark armor, 2489, 1500;
+			dark helmet, 2490, 1000;
+			ice rapier, 2396, 5000;
+			serpent sword, 2409, 6000;" />
+
+		<parameter key="shop_sellable" value="
+			ancient shield, 2532, 900;
+			dark armor, 2489, 400;
+			dark helmet, 2490, 250;
+			serpent sword, 2409, 900;
+			black shield, 2529, 800;
+			dragon hammer, 2434, 2000;
+			giant sword, 2393, 17000;
+			knight armor, 2476, 5000;
+			knight axe, 2430, 2000;
+			knight legs, 2477, 5000;
+			mystic turban, 2663, 150;
+			poison dagger, 2411, 50;
+			skull staff, 2436, 6000;
+			strange helmet, 2479, 500;
+			tower shield, 2528, 8000;
+			vampire shield, 2534, 15000;
+			warrior helmet, 2475, 5000;
+			bonebreaker, 7428, 8500;
+			dreaded cleaver, 7419, 12750;
+			haunted blade, 7407, 6800;
+			onyx flail, 7421, 18700;
+			ornamented axe, 7411, 17000;
+			titan axe, 7413, 3400;" />
+	</parameters>
+</npc>

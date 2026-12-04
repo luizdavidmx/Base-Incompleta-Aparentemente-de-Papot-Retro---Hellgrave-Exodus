@@ -1,0 +1,79 @@
+<monster name="Infernal Necromancer" nameDescription="an infernal necromancer" race="blood" experience="1160" speed="250" skull="red"> 
+	<health now="1160" max="1160" />
+	<look type="9" corpse="20455" />
+	<targetchange interval="2000" chance="50" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="1" />
+		<flag targetdistance="4" />
+		<flag staticattack="90" />
+		<flag runonhealth="0" />
+		<flag canwalkonenergy="0" />
+		<flag canwalkonfire="0" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" skill="40" attack="55" poison="150" />
+		<attack name="lifedrain" interval="2000" chance="20" range="1" min="-120" max="-200">
+			<attribute key="areaEffect" value="redspark" />
+		</attack>
+		<attack name="speed" interval="2000" chance="8" range="7" speedchange="-320" duration="10000">
+			<attribute key="areaEffect" value="redshimmer" />
+		</attack>
+		<attack name="poison" interval="2000" chance="17" range="7" min="-70" max="-190">
+			<attribute key="shootEffect" value="poison" />
+			<attribute key="areaEffect" value="poison" />
+		</attack>
+	</attacks>
+	<defenses armor="50" defense="40">
+		<defense name="healing" interval="2000" chance="25" min="84" max="136">
+			<attribute key="areaEffect" value="blueshimmer" />
+		</defense>
+	</defenses>
+	<immunities>
+		<immunity physical="0" />
+		<immunity energy="0" />
+		<immunity fire="0" />
+		<immunity poison="1" />
+		<immunity lifedrain="1" />
+		<immunity paralyze="0" />
+		<immunity outfit="1" />
+		<immunity drunk="1" />
+		<immunity invisible="1" />
+	</immunities>
+	<summons maxSummons="2">
+		<summon name="ghoul" interval="2000" chance="17" max="2" />
+		<summon name="ghost" interval="2000" chance="15" max="1" />
+		<summon name="mummy" interval="2000" chance="13" max="1" />
+	</summons>
+	<voices interval="5000" chance="10">
+		<voice sentence="Your corpse will be mine!" />
+		<voice sentence="Taste the sweetness of death!" />
+	</voices>
+	<loot>
+		<item id="1987" chance="100000">
+			<inside>
+				<item id="2436" chance="1400" />
+				<item id="2423" chance="4200" />
+				<item id="2406" chance="21000" />
+				<item id="2663" chance="1400" />
+			</inside>
+		</item>
+		<item id="2483" chance="14000" />
+		<item id="2796" chance="2100" />
+		<item id="2195" chance="490" />
+		<item id="2148" countmax="81" chance="45000" />
+			<item id="28380" countmax="1" chance="500" /> <!-- BAU RARO -->
+    <item id="28382" countmax="1" chance="300" /> <!-- CHAVE RARO -->
+    <item id="26430" countmax="2" chance="5000" /> <!-- CRAFT GEM -->
+    <item id="2152" countmax="20" chance="100000" /> <!-- ATÉ 1K DE GOLD -->
+	</loot>
+	<script>
+        <event name="BossAutoRemove"/>
+    </script>
+</monster>

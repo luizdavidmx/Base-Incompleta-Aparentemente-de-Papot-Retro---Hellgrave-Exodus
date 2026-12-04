@@ -1,0 +1,239 @@
+BestiaryTrackerItem < Panel
+  height: 34
+  margin-bottom: 5
+  phantom: false
+  border-width: 1
+  border-color: alpha
+  padding: 1
+
+  $hover:
+    border-color: white
+
+  UICreature
+    id: creature
+    size: 32 32
+    anchors.left: parent.left
+    anchors.top: parent.top
+    phantom: true
+
+  UIWidget
+    id: spacer
+    width: 3
+    anchors.left: creature.right
+    anchors.top: creature.top
+
+  Label
+    id: label
+    anchors.left: spacer.right
+    anchors.top: creature.top
+    text-auto-resize: true
+    color: #888888
+    margin-left: 2
+
+  Label
+    id: kills
+    anchors.right: parent.right
+    anchors.top: creature.top
+    text-align: right
+    text-auto-resize: true
+    color: #888888
+    margin-left: 2
+
+  LifeProgressBar
+    id: killsBar
+    height: 8
+    anchors.left: spacer.right
+    anchors.right: parent.right
+    anchors.top: label.bottom
+    margin-top: 2
+    phantom: true
+
+TrackerButton < Panel
+  height: 34
+  margin-bottom: 5
+  phantom: false
+  border-width: 1
+  border-color: alpha
+  padding: 1
+
+  $hover:
+    border-color: white
+
+  UICreature
+    id: creature
+    size: 32 32
+    anchors.left: parent.left
+    anchors.top: parent.top
+    phantom: true
+
+  UIWidget
+    id: spacer
+    width: 3
+    anchors.left: creature.right
+    anchors.top: creature.top
+
+  Label
+    id: label
+    anchors.left: spacer.right
+    anchors.top: creature.top
+    text-auto-resize: true
+    color: #888888
+    margin-left: 2
+
+  Label
+    id: kills
+    anchors.right: parent.right
+    anchors.top: creature.top
+    text-align: right
+    text-auto-resize: true
+    color: #888888
+    margin-left: 2
+
+  LifeProgressBar
+    id: killsBar
+    height: 8
+    anchors.left: spacer.right
+    anchors.right: parent.right
+    anchors.top: label.bottom
+    margin-top: 2
+    phantom: true
+
+OrderBestiaryCheckbox < CheckBox
+  height: 16
+  width: 230
+  text-align: left
+  text-offset: 18 1
+  font: verdana-11px-antialised
+  color: #dfdfdf
+  margin-right: 1
+
+  $hover:
+    background-color: #80808044
+    color: #ffffff
+
+OrderBestiaryPanel < UIWidget
+  size: 250 118
+  image-source: /images/ui/3pixel_frame_borderimage
+  image-border: 5
+  focusable: true
+
+  Panel
+    id: options
+    anchors.fill: parent
+    margin: 6
+    layout:
+      type: verticalBox
+
+    OrderBestiaryCheckbox
+      id: ascName
+      !text: tr('Sort by name')
+      margin-top: 4
+
+    OrderBestiaryCheckbox
+      id: completionPercent
+      !text: tr('Sort by completion percentage')
+      margin-top: 3
+
+    OrderBestiaryCheckbox
+      id: remainingKills
+      !text: tr('Sort by remaining kills')
+      margin-top: 3
+
+    HorizontalSeparator
+      id: separator
+      margin-top: 4
+      margin-bottom: 2
+
+    OrderBestiaryCheckbox
+      id: ascKills
+      !text: tr('Sort ascending')
+      margin-top: 3
+
+    OrderBestiaryCheckbox
+      id: descKills
+      !text: tr('Sort descending')
+      margin-top: 3
+
+MiniWindow
+  id: bestiaryTracker
+  !text: tr('Kill Tracker')
+  icon: /images/icons/icon-prey-widget
+  width: 196
+  height: 300
+  &fixedScroll: true
+  @onOpen: modules.game_bestiarytracker.BestiaryTracker.onMiniWindowOpen()
+  @onClose: modules.game_bestiarytracker.BestiaryTracker.onMiniWindowClose()
+  &save: true
+  &autoOpen: false
+
+  UIButton
+    id: order
+    anchors.top: lockButton.top
+    anchors.right: lockButton.left
+    size: 14 14
+    image-source: /modules/game_bestiarytracker/images/button-contextmenu-idle
+    margin-right: 1
+    @onClick: modules.game_bestiarytracker.BestiaryTracker.openOrderBestTrackerPanel(self)
+
+    $pressed:
+      image-source: /modules/game_bestiarytracker/images/button-contextmenu-pressed
+
+    $on:
+      image-source: /modules/game_bestiarytracker/images/button-contextmenu-pressed
+
+  UIButton
+    id: newWindow
+    anchors.top: order.top
+    anchors.right: order.left
+    size: 14 14
+    image-source: /modules/game_bestiarytracker/images/window-button-up
+    margin-right: 1
+    tooltip: Open Bestiary
+    @onClick: modules.game_bestiarytracker.BestiaryTracker.openBestiary()
+
+    $pressed:
+      image-source: /modules/game_bestiarytracker/images/window-button-down
+
+    $on:
+      image-source: /modules/game_bestiarytracker/images/window-button-down
+
+  MiniWindowContents
+    id: contentsPanel
+    padding-left: 2
+    padding-right: 5
+    padding-bottom: 3
+    layout:
+      type: verticalBox
+
+    Label
+      !text: tr('Bestiary')
+      font: verdana-11px-rounded
+      color: #C0C0C0
+
+    HorizontalSeparator
+      margin-top: 3
+      margin-bottom: 3
+
+    Panel
+      id: bestiaryContainer
+      width: 178
+      layout:
+        type: verticalBox
+        fit-children: true
+
+    Label
+      !text: tr('Tasks')
+      font: verdana-11px-rounded
+      color: #C0C0C0
+      margin-top: 6
+
+    HorizontalSeparator
+      margin-top: 3
+      margin-bottom: 3
+
+    Panel
+      id: tasksContainer
+      width: 178
+      layout:
+        type: verticalBox
+        fit-children: true

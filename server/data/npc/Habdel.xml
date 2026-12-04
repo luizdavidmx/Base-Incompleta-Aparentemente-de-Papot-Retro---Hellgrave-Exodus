@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<npc name="Habdel" script="Habdel.lua" walkinterval="2000" floorchange="0">
+	<health now="100" max="100" />
+	<look type="129" head="95" body="1" legs="0" feet="58" addons="1" />
+	<parameters>
+		<parameter key="module_shop" value="1" />
+		<parameter key="shop_buyable" value="
+			club,2382,5;
+			dagger,2379,5;
+			mace,2398,93;
+			rapier,2384,15;
+			sabre,2385,25;
+			spear,2389,10;
+			sword,2376,85;
+			throwing star,2399,50;" />
+		<parameter key="shop_sellable" value="
+			battle axe,2378,75;
+			battle hammer,2417,50;
+			carlin sword,2395,118;
+			club,2382,1;
+			dagger,2379,1;
+			double axe,2387,260;
+			halberd,2381,310;
+			mace,2398,23;
+			morning star,2394,90;
+			rapier,2384,5;
+			sabre,2385,3;
+			spear,2389,1;
+			sword,2376,15;
+			two handed sword,2377,190;
+			war hammer,2391,470;" />
+	</parameters>
+</npc>

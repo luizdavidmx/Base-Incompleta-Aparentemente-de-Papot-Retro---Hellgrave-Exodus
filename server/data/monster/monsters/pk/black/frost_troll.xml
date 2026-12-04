@@ -1,0 +1,73 @@
+<monster name="Diabolic Frost Troll" nameDescription="a diabolic frost troll" race="blood" experience="69" speed="220" skull="black">
+	<health now="165" max="165" />
+	<look type="53" corpse="5998" />
+	<targetchange interval="4000" chance="0" />
+
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="1" />
+		<flag convinceable="0" />
+		<flag pushable="1" />
+		<flag canpushitems="0" />
+		<flag canpushcreatures="0" />
+		<flag targetdistance="1" />
+		<flag staticattack="90" />
+		<flag runonhealth="10" />
+		<flag canwalkonenergy="0" />
+		<flag canwalkonfire="0" />
+		<flag canwalkonpoison="0" />
+	</flags>
+
+	<attacks>
+		<attack name="melee" interval="2000" skill="10" attack="18" />
+	</attacks>
+
+	<defenses armor="7" defense="9" />
+
+	<immunities>
+		<immunity physical="0" />
+		<immunity energy="0" />
+		<immunity fire="0" />
+		<immunity poison="0" />
+		<immunity lifedrain="0" />
+		<immunity paralyze="0" />
+		<immunity outfit="0" />
+		<immunity drunk="0" />
+		<immunity invisible="0" />
+	</immunities>
+
+	<voices interval="5000" chance="10">
+		<voice sentence="Brrr" />
+		<voice sentence="Broar!" />
+	</voices>
+
+	<loot>
+		<item id="1987" chance="100000">
+
+			<inside>
+				<item id="2384" chance="31500" />
+				<item id="2651" chance="25200" />
+				<item id="2389" chance="42000" />
+				<item id="2512" chance="31500" />
+				<item id="2382" chance="18900" />
+			</inside>
+		</item>
+
+		<item id="2667" chance="37800" />
+
+		<item id="2245" chance="16800" />
+
+		<item id="2148" countmax="27" chance="70000" />
+			<item id="28383" countmax="1" chance="400" /> <!-- BAU EPIC -->
+    <item id="28385" countmax="1" chance="300" /> <!-- CHAVE EPIC -->
+    <item id="28386" countmax="1" chance="200" /> <!-- BAU LENDARIO -->
+    <item id="28388" countmax="1" chance="100" /> <!-- CHAVE LENDARIO -->
+    <item id="26430" countmax="4" chance="20000" /> <!-- CRAFT GEM -->
+    <item id="2152" countmax="60" chance="100000" /> <!-- ATÉ 6K DE GOLD -->
+	</loot>
+	<script>
+        <event name="BossAutoRemove"/>
+    </script>
+</monster>

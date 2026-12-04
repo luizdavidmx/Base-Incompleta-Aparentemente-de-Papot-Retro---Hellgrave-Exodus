@@ -1,0 +1,310 @@
+monster.cpp:    nameDescription(mType->nameDescription),
+monster.cpp:    defaultOutfit = mType->info.outfit;
+monster.cpp:    currentOutfit = mType->info.outfit;
+monster.cpp:    skull = mType->info.skull;
+monster.cpp:    healthMax = mType->info.healthMax;
+monster.cpp:    health = mType->info.health;
+monster.cpp:    baseSpeed = mType->info.baseSpeed;
+monster.cpp:    internalLight = mType->info.light;
+monster.cpp:    hiddenHealth = mType->info.hiddenHealth;
+monster.cpp:	int32_t baseXp = mType->info.experience;
+monster.cpp:    for (const std::string& scriptName : mType->info.scripts) {
+monster.cpp:    return mType->info.experience; // já contém XP com bônus aplicado via setExperience
+monster.cpp:        originalExperience = mType->info.experience;
+monster.cpp:    mType->info.experience = experience;
+monster.cpp:		return mType->name;
+monster.cpp:		return mType->nameDescription;
+monster.cpp:			return mType->info.canWalkOnEnergy;
+monster.cpp:			return mType->info.canWalkOnFire;
+monster.cpp:			return mType->info.canWalkOnPoison;
+monster.cpp:	if (mType->info.creatureAppearEvent != -1) {
+monster.cpp:		LuaScriptInterface* scriptInterface = mType->info.scriptInterface;
+monster.cpp:		env->setScriptId(mType->info.creatureAppearEvent, scriptInterface);
+monster.cpp:		scriptInterface->pushFunction(mType->info.creatureAppearEvent);
+monster.cpp:	if (mType->info.creatureDisappearEvent != -1) {
+monster.cpp:		LuaScriptInterface* scriptInterface = mType->info.scriptInterface;
+monster.cpp:		env->setScriptId(mType->info.creatureDisappearEvent, scriptInterface);
+monster.cpp:		scriptInterface->pushFunction(mType->info.creatureDisappearEvent);
+monster.cpp:	if (mType->info.creatureMoveEvent != -1) {
+monster.cpp:		LuaScriptInterface* scriptInterface = mType->info.scriptInterface;
+monster.cpp:		env->setScriptId(mType->info.creatureMoveEvent, scriptInterface);
+monster.cpp:		scriptInterface->pushFunction(mType->info.creatureMoveEvent);
+monster.cpp:				if ((offset_x > 1 || offset_y > 1) && mType->info.changeTargetChance > 0) {
+monster.cpp:	if (mType->info.creatureSayEvent != -1) {
+monster.cpp:		LuaScriptInterface* scriptInterface = mType->info.scriptInterface;
+monster.cpp:		env->setScriptId(mType->info.creatureSayEvent, scriptInterface);
+monster.cpp:		scriptInterface->pushFunction(mType->info.creatureSayEvent);
+monster.cpp:		auto it = mType->info.elementMap.find(combatType);
+monster.cpp:		if (it != mType->info.elementMap.end()) {
+monster.cpp:	if (mType->info.thinkEvent != -1) {
+monster.cpp:		LuaScriptInterface* scriptInterface = mType->info.scriptInterface;
+monster.cpp:		env->setScriptId(mType->info.thinkEvent, scriptInterface);
+monster.cpp:		scriptInterface->pushFunction(mType->info.thinkEvent);
+monster.cpp:	for (const spellBlock_t& spellBlock : mType->info.attackSpells) {
+monster.cpp:		for (const spellBlock_t& spellBlock : mType->info.attackSpells) {
+monster.cpp:		if (mType->info.changeTargetSpeed != 0) {
+monster.cpp:					targetChangeTicks = mType->info.changeTargetSpeed;
+monster.cpp:				if (targetChangeTicks >= mType->info.changeTargetSpeed) {
+monster.cpp:					targetChangeCooldown = mType->info.changeTargetSpeed;
+monster.cpp:					if (mType->info.changeTargetChance >= uniform_random(1, 100)) {
+monster.cpp:						if (mType->info.targetDistance <= 1) {
+monster.cpp:	for (const spellBlock_t& spellBlock : mType->info.defenseSpells) {
+monster.cpp:	if (!isSummon() && summons.size() < mType->info.maxSummons && hasFollowPath) {
+monster.cpp:		for (const summonBlock_t& summonBlock : mType->info.summons) {
+monster.cpp:			if (summons.size() >= mType->info.maxSummons) {
+monster.cpp:	if (mType->info.yellSpeedTicks == 0) {
+monster.cpp:	if (yellTicks >= mType->info.yellSpeedTicks) {
+monster.cpp:		if (!mType->info.voiceVector.empty() && (mType->info.yellChance >= static_cast<uint32_t>(uniform_random(1, 100)))) {
+monster.cpp:			uint32_t index = uniform_random(0, mType->info.voiceVector.size() - 1);
+monster.cpp:			const voiceBlock_t& vb = mType->info.voiceVector[index];
+monster.cpp:				else if (mType->info.staticAttackChance < static_cast<uint32_t>(uniform_random(1, 100)))
+monster.cpp:	if (!flee && (distance > mType->info.targetDistance || !g_game.isSightClear(creaturePos, targetPos, true))) {
+monster.cpp:	} else if (!flee && distance == mType->info.targetDistance) {
+monster.cpp:	internalLight = mType->info.light;
+monster.cpp:	if (!mType->info.isChallengeable && !force) {
+monster.cpp:	fpp.maxTargetDist = mType->info.targetDistance;
+monster.cpp:		} else if (mType->info.targetDistance <= 1) {
+monster.cpp:	} else if (mType->info.targetDistance <= 1) {
+monster.cpp:		return master->mType->info.canPushItems;
+monster.cpp:	return mType->info.canPushItems;
+monster.h:			return mType->info.race;
+monster.h:			return mType->info.armor;
+monster.h:			return mType->info.defense;
+monster.h:			return mType->info.pushable && baseSpeed != 0;
+monster.h:			return mType->info.isAttackable;
+monster.h:			return mType->info.isBoss;
+monster.h:			return mType->info.canPushCreatures;
+monster.h:			return mType->info.isHostile;
+monster.h:			return mType->info.manaCost;
+monster.h:			return !isSummon() && getHealth() <= mType->info.runAwayHealth && challengeFocusDuration <= 0;
+monster.h:			return mType->info.minLevel;
+monster.h:			return mType->info.maxLevel;
+monster.h:			return mType->info.minLevel != 0 || mType->info.maxLevel != 0;
+monster.h:			return skillLoss ? mType->info.experience : 0;
+monster.h:			return mType->info.lookcorpse;
+monster.h:			return mType->info.damageImmunities;
+monster.h:			return mType->info.conditionImmunities;
+luascript.cpp:		pushBoolean(L, itemType->corpseType != RACE_NONE);
+luascript.cpp:		pushBoolean(L, itemType->isDoor());
+luascript.cpp:		pushBoolean(L, itemType->isContainer());
+luascript.cpp:		pushBoolean(L, itemType->isFluidContainer());
+luascript.cpp:		pushBoolean(L, itemType->moveable);
+luascript.cpp:		pushBoolean(L, itemType->isRune());
+luascript.cpp:		pushBoolean(L, itemType->stackable);
+luascript.cpp:		pushBoolean(L, itemType->canReadText);
+luascript.cpp:		pushBoolean(L, itemType->canWriteText);
+luascript.cpp:		pushBoolean(L, itemType->blockProjectile || itemType->blockSolid);
+luascript.cpp:		pushBoolean(L, itemType->isGroundTile());
+luascript.cpp:		pushBoolean(L, itemType->isMagicField());
+luascript.cpp:		pushBoolean(L, itemType->isUseable());
+luascript.cpp:		pushBoolean(L, itemType->isPickupable());
+luascript.cpp:		lua_pushnumber(L, itemType->type);
+luascript.cpp:		lua_pushnumber(L, itemType->group);
+luascript.cpp:		lua_pushnumber(L, itemType->id);
+luascript.cpp:		lua_pushnumber(L, itemType->clientId);
+luascript.cpp:		pushString(L, itemType->name);
+luascript.cpp:		pushString(L, itemType->getPluralName());
+luascript.cpp:		pushString(L, itemType->article);
+luascript.cpp:		pushString(L, itemType->description);
+luascript.cpp:		lua_pushnumber(L, itemType->slotPosition);
+luascript.cpp:		lua_pushnumber(L, itemType->charges);
+luascript.cpp:		lua_pushnumber(L, itemType->fluidSource);
+luascript.cpp:		lua_pushnumber(L, itemType->maxItems);
+luascript.cpp:	uint64_t weight = static_cast<uint64_t>(itemType->weight) * std::max<int32_t>(1, count);
+luascript.cpp:		lua_pushnumber(L, itemType->hitChance);
+luascript.cpp:		lua_pushnumber(L, itemType->shootRange);
+luascript.cpp:		lua_pushnumber(L, itemType->attack);
+luascript.cpp:		lua_pushnumber(L, itemType->attackSpeed);
+luascript.cpp:		lua_pushnumber(L, itemType->defense);
+luascript.cpp:		lua_pushnumber(L, itemType->extraDefense);
+luascript.cpp:		lua_pushnumber(L, itemType->armor);
+luascript.cpp:		lua_pushnumber(L, itemType->weaponType);
+luascript.cpp:		lua_pushnumber(L, itemType->ammoType);
+luascript.cpp:		lua_pushnumber(L, itemType->corpseType);
+luascript.cpp:		Abilities& abilities = itemType->getAbilities();
+luascript.cpp:		pushBoolean(L, itemType->showAttributes);
+luascript.cpp:		pushBoolean(L, itemType->showCount);
+luascript.cpp:		pushBoolean(L, itemType->showCharges);
+luascript.cpp:		pushBoolean(L, itemType->showDuration);
+luascript.cpp:		pushBoolean(L, itemType->allowDistRead);
+luascript.cpp:		lua_pushinteger(L, itemType->wieldInfo);
+luascript.cpp:		lua_pushinteger(L, itemType->decayTime);
+luascript.cpp:		lua_pushinteger(L, itemType->levelDoor);
+luascript.cpp:		pushString(L, itemType->vocationString);
+luascript.cpp:		lua_pushinteger(L, itemType->minReqLevel);
+luascript.cpp:		lua_pushinteger(L, itemType->minReqMagicLevel);
+luascript.cpp:	auto& abilities = itemType->abilities;
+luascript.cpp:	auto& abilities = itemType->abilities;
+luascript.cpp:		lua_pushnumber(L, itemType->transformEquipTo);
+luascript.cpp:		lua_pushnumber(L, itemType->transformDeEquipTo);
+luascript.cpp:		lua_pushnumber(L, itemType->destroyTo);
+luascript.cpp:		lua_pushnumber(L, itemType->decayTo);
+luascript.cpp:		lua_pushnumber(L, itemType->minReqLevel);
+luascript.cpp:		pushBoolean(L, itemType->hasSubType());
+luascript.cpp:		pushBoolean(L, itemType->storeItem);
+monsters.cpp:					condition->setOutfit(mType->info.outfit);
+monsters.cpp:			mType->info = {};
+monsters.cpp:	mType->name = attr.as_string();
+monsters.cpp:		mType->nameDescription = attr.as_string();
+monsters.cpp:		mType->nameDescription = "a " + asLowerCaseString(mType->name);
+monsters.cpp:			mType->info.race = RACE_VENOM;
+monsters.cpp:			mType->info.race = RACE_BLOOD;
+monsters.cpp:			mType->info.race = RACE_UNDEAD;
+monsters.cpp:			mType->info.race = RACE_FIRE;
+monsters.cpp:			mType->info.race = RACE_ENERGY;
+monsters.cpp:		mType->info.experience = pugi::cast<uint64_t>(attr.value());
+monsters.cpp:		mType->info.baseSpeed = pugi::cast<int32_t>(attr.value());
+monsters.cpp:		mType->info.manaCost = pugi::cast<uint32_t>(attr.value());
+monsters.cpp:		mType->info.skull = getSkullType(asLowerCaseString(attr.as_string()));
+monsters.cpp:		mType->bestiaryInfo.raceId = attr.as_uint();
+monsters.cpp:			mType->info.scriptInterface = scriptInterface.get();
+monsters.cpp:			mType->info.creatureAppearEvent = scriptInterface->getEvent("onCreatureAppear");
+monsters.cpp:			mType->info.creatureDisappearEvent = scriptInterface->getEvent("onCreatureDisappear");
+monsters.cpp:			mType->info.creatureMoveEvent = scriptInterface->getEvent("onCreatureMove");
+monsters.cpp:			mType->info.creatureSayEvent = scriptInterface->getEvent("onCreatureSay");
+monsters.cpp:			mType->info.thinkEvent = scriptInterface->getEvent("onThink");
+monsters.cpp:			mType->info.health = pugi::cast<int32_t>(attr.value());
+monsters.cpp:			mType->info.healthMax = pugi::cast<int32_t>(attr.value());
+monsters.cpp:		if (mType->info.health > mType->info.healthMax) {
+monsters.cpp:			mType->info.health = mType->info.healthMax;
+monsters.cpp:			mType->info.minLevel = pugi::cast<int32_t>(attr.value());
+monsters.cpp:			mType->info.maxLevel = pugi::cast<int32_t>(attr.value());
+monsters.cpp:				mType->info.isSummonable = attr.as_bool();
+monsters.cpp:				mType->info.isAttackable = attr.as_bool();
+monsters.cpp:				mType->info.isHostile = attr.as_bool();
+monsters.cpp:				mType->info.isIgnoringSpawnBlock = attr.as_bool();
+monsters.cpp:				mType->info.isIllusionable = attr.as_bool();
+monsters.cpp:				mType->info.isChallengeable = attr.as_bool();
+monsters.cpp:				mType->info.isConvinceable = attr.as_bool();
+monsters.cpp:				mType->info.pushable = attr.as_bool();
+monsters.cpp:				mType->info.isBoss = attr.as_bool();
+monsters.cpp:				mType->info.canPushItems = attr.as_bool();
+monsters.cpp:				mType->info.canPushCreatures = attr.as_bool();
+monsters.cpp:				mType->info.staticAttackChance = staticAttack;
+monsters.cpp:				mType->info.light.level = pugi::cast<uint16_t>(attr.value());
+monsters.cpp:				mType->info.light.color = pugi::cast<uint16_t>(attr.value());
+monsters.cpp:				mType->info.targetDistance = targetDistance;
+monsters.cpp:				mType->info.runAwayHealth = pugi::cast<int32_t>(attr.value());
+monsters.cpp:				mType->info.hiddenHealth = attr.as_bool();
+monsters.cpp:				mType->info.canWalkOnEnergy = attr.as_bool();
+monsters.cpp:				mType->info.canWalkOnFire = attr.as_bool();
+monsters.cpp:				mType->info.canWalkOnPoison = attr.as_bool();
+monsters.cpp:				mType->info.ignoreDailyMonster = attr.as_bool();
+monsters.cpp:		if (mType->info.canPushCreatures) {
+monsters.cpp:			mType->info.pushable = false;
+monsters.cpp:			mType->bestiaryInfo.className = attr.as_string();
+monsters.cpp:			mType->bestiaryInfo.prowess = pugi::cast<uint32_t>(attr.value());
+monsters.cpp:			mType->bestiaryInfo.expertise = pugi::cast<uint32_t>(attr.value());
+monsters.cpp:			mType->bestiaryInfo.mastery = pugi::cast<uint32_t>(attr.value());
+monsters.cpp:			mType->bestiaryInfo.charmPoints = pugi::cast<uint32_t>(attr.value());
+monsters.cpp:				mType->bestiaryInfo.difficulty = 0;
+monsters.cpp:				mType->bestiaryInfo.difficulty = 1;
+monsters.cpp:				mType->bestiaryInfo.difficulty = 2;
+monsters.cpp:				mType->bestiaryInfo.difficulty = 3;
+monsters.cpp:				mType->bestiaryInfo.difficulty = 4;
+monsters.cpp:				mType->bestiaryInfo.difficulty = 5;
+monsters.cpp:			mType->bestiaryInfo.occurrence = pugi::cast<uint32_t>(attr.value());
+monsters.cpp:			mType->bestiaryInfo.locations = attr.as_string();
+monsters.cpp:		if (!isValidBestiaryInfo(mType->bestiaryInfo)) {
+monsters.cpp:			mType->bestiaryInfo = {};
+monsters.cpp:			std::cout << "[Warning - Monsters::loadMonster] invalid bestiary info for " << mType->name << "."
+monsters.cpp:	if (mType->info.manaCost == 0 && (mType->info.isSummonable || mType->info.isConvinceable)) {
+monsters.cpp:			mType->info.changeTargetSpeed = pugi::cast<uint32_t>(attr.value());
+monsters.cpp:			mType->info.changeTargetChance = chance;
+monsters.cpp:			mType->info.outfit.lookType = pugi::cast<uint16_t>(attr.value());
+monsters.cpp:				mType->info.outfit.lookHead = pugi::cast<uint16_t>(attr.value());
+monsters.cpp:				mType->info.outfit.lookBody = pugi::cast<uint16_t>(attr.value());
+monsters.cpp:				mType->info.outfit.lookLegs = pugi::cast<uint16_t>(attr.value());
+monsters.cpp:				mType->info.outfit.lookFeet = pugi::cast<uint16_t>(attr.value());
+monsters.cpp:				mType->info.outfit.lookAddons = pugi::cast<uint16_t>(attr.value());
+monsters.cpp:			mType->info.outfit.lookTypeEx = pugi::cast<uint16_t>(attr.value());
+monsters.cpp:			mType->info.outfit.lookMount = pugi::cast<uint16_t>(attr.value());
+monsters.cpp:			mType->info.outfit.lookAura = pugi::cast<uint16_t>(attr.value());
+monsters.cpp:			mType->info.outfit.lookWings = pugi::cast<uint16_t>(attr.value());
+monsters.cpp:			mType->info.outfit.lookShader = shader ? shader->id : 0;
+monsters.cpp:			mType->info.lookcorpse = pugi::cast<uint16_t>(attr.value());
+monsters.cpp:				mType->info.attackSpells.emplace_back(std::move(sb));
+monsters.cpp:			mType->info.defense = pugi::cast<int32_t>(attr.value());
+monsters.cpp:			mType->info.armor = pugi::cast<int32_t>(attr.value());
+monsters.cpp:				mType->info.defenseSpells.emplace_back(std::move(sb));
+monsters.cpp:					mType->info.damageImmunities |= COMBAT_PHYSICALDAMAGE;
+monsters.cpp:					mType->info.conditionImmunities |= CONDITION_BLEEDING;
+monsters.cpp:					mType->info.damageImmunities |= COMBAT_ENERGYDAMAGE;
+monsters.cpp:					mType->info.conditionImmunities |= CONDITION_ENERGY;
+monsters.cpp:					mType->info.damageImmunities |= COMBAT_FIREDAMAGE;
+monsters.cpp:					mType->info.conditionImmunities |= CONDITION_FIRE;
+monsters.cpp:					mType->info.damageImmunities |= COMBAT_EARTHDAMAGE;
+monsters.cpp:					mType->info.conditionImmunities |= CONDITION_POISON;
+monsters.cpp:					mType->info.damageImmunities |= COMBAT_DROWNDAMAGE;
+monsters.cpp:					mType->info.conditionImmunities |= CONDITION_DROWN;
+monsters.cpp:					mType->info.damageImmunities |= COMBAT_ICEDAMAGE;
+monsters.cpp:					mType->info.conditionImmunities |= CONDITION_FREEZING;
+monsters.cpp:					mType->info.damageImmunities |= COMBAT_HOLYDAMAGE;
+monsters.cpp:					mType->info.conditionImmunities |= CONDITION_DAZZLED;
+monsters.cpp:					mType->info.damageImmunities |= COMBAT_DEATHDAMAGE;
+monsters.cpp:					mType->info.conditionImmunities |= CONDITION_CURSED;
+monsters.cpp:					mType->info.damageImmunities |= COMBAT_LIFEDRAIN;
+monsters.cpp:					mType->info.damageImmunities |= COMBAT_MANADRAIN;
+monsters.cpp:					mType->info.conditionImmunities |= CONDITION_PARALYZE;
+monsters.cpp:					mType->info.conditionImmunities |= CONDITION_OUTFIT;
+monsters.cpp:					mType->info.conditionImmunities |= CONDITION_DRUNK;
+monsters.cpp:					mType->info.conditionImmunities |= CONDITION_INVISIBLE;
+monsters.cpp:					mType->info.conditionImmunities |= CONDITION_BLEEDING;
+monsters.cpp:					mType->info.damageImmunities |= COMBAT_PHYSICALDAMAGE;
+monsters.cpp:					mType->info.conditionImmunities |= CONDITION_BLEEDING;
+monsters.cpp:					mType->info.damageImmunities |= COMBAT_ENERGYDAMAGE;
+monsters.cpp:					mType->info.conditionImmunities |= CONDITION_ENERGY;
+monsters.cpp:					mType->info.damageImmunities |= COMBAT_FIREDAMAGE;
+monsters.cpp:					mType->info.conditionImmunities |= CONDITION_FIRE;
+monsters.cpp:					mType->info.damageImmunities |= COMBAT_EARTHDAMAGE;
+monsters.cpp:					mType->info.conditionImmunities |= CONDITION_POISON;
+monsters.cpp:					mType->info.damageImmunities |= COMBAT_DROWNDAMAGE;
+monsters.cpp:					mType->info.conditionImmunities |= CONDITION_DROWN;
+monsters.cpp:					mType->info.damageImmunities |= COMBAT_ICEDAMAGE;
+monsters.cpp:					mType->info.conditionImmunities |= CONDITION_FREEZING;
+monsters.cpp:					mType->info.damageImmunities |= COMBAT_HOLYDAMAGE;
+monsters.cpp:					mType->info.conditionImmunities |= CONDITION_DAZZLED;
+monsters.cpp:					mType->info.damageImmunities |= COMBAT_DEATHDAMAGE;
+monsters.cpp:					mType->info.conditionImmunities |= CONDITION_CURSED;
+monsters.cpp:					mType->info.damageImmunities |= COMBAT_LIFEDRAIN;
+monsters.cpp:					mType->info.damageImmunities |= COMBAT_MANADRAIN;
+monsters.cpp:					mType->info.conditionImmunities |= CONDITION_PARALYZE;
+monsters.cpp:					mType->info.conditionImmunities |= CONDITION_OUTFIT;
+monsters.cpp:					mType->info.conditionImmunities |= CONDITION_BLEEDING;
+monsters.cpp:					mType->info.conditionImmunities |= CONDITION_DRUNK;
+monsters.cpp:					mType->info.conditionImmunities |= CONDITION_INVISIBLE;
+monsters.cpp:			mType->info.yellSpeedTicks = pugi::cast<uint32_t>(attr.value());
+monsters.cpp:			mType->info.yellChance = chance;
+monsters.cpp:			mType->info.voiceVector.emplace_back(vb);
+monsters.cpp:				mType->info.lootItems.emplace_back(std::move(lootBlock));
+monsters.cpp:				mType->info.elementMap[COMBAT_PHYSICALDAMAGE] = pugi::cast<int32_t>(attr.value());
+monsters.cpp:				if (mType->info.damageImmunities & COMBAT_PHYSICALDAMAGE) {
+monsters.cpp:				mType->info.elementMap[COMBAT_ICEDAMAGE] = pugi::cast<int32_t>(attr.value());
+monsters.cpp:				if (mType->info.damageImmunities & COMBAT_ICEDAMAGE) {
+monsters.cpp:				mType->info.elementMap[COMBAT_EARTHDAMAGE] = pugi::cast<int32_t>(attr.value());
+monsters.cpp:				if (mType->info.damageImmunities & COMBAT_EARTHDAMAGE) {
+monsters.cpp:				mType->info.elementMap[COMBAT_FIREDAMAGE] = pugi::cast<int32_t>(attr.value());
+monsters.cpp:				if (mType->info.damageImmunities & COMBAT_FIREDAMAGE) {
+monsters.cpp:				mType->info.elementMap[COMBAT_ENERGYDAMAGE] = pugi::cast<int32_t>(attr.value());
+monsters.cpp:				if (mType->info.damageImmunities & COMBAT_ENERGYDAMAGE) {
+monsters.cpp:				mType->info.elementMap[COMBAT_HOLYDAMAGE] = pugi::cast<int32_t>(attr.value());
+monsters.cpp:				if (mType->info.damageImmunities & COMBAT_HOLYDAMAGE) {
+monsters.cpp:				mType->info.elementMap[COMBAT_DEATHDAMAGE] = pugi::cast<int32_t>(attr.value());
+monsters.cpp:				if (mType->info.damageImmunities & COMBAT_DEATHDAMAGE) {
+monsters.cpp:				mType->info.elementMap[COMBAT_DROWNDAMAGE] = pugi::cast<int32_t>(attr.value());
+monsters.cpp:				if (mType->info.damageImmunities & COMBAT_DROWNDAMAGE) {
+monsters.cpp:				mType->info.elementMap[COMBAT_LIFEDRAIN] = pugi::cast<int32_t>(attr.value());
+monsters.cpp:				if (mType->info.damageImmunities & COMBAT_LIFEDRAIN) {
+monsters.cpp:				mType->info.elementMap[COMBAT_MANADRAIN] = pugi::cast<int32_t>(attr.value());
+monsters.cpp:				if (mType->info.damageImmunities & COMBAT_MANADRAIN) {
+monsters.cpp:			mType->info.maxSummons = std::min<uint32_t>(pugi::cast<uint32_t>(attr.value()), 100);
+monsters.cpp:			int32_t max = mType->info.maxSummons;
+monsters.cpp:				mType->info.summons.emplace_back(sb);
+monsters.cpp:				mType->info.scripts.emplace_back(attr.as_string());
+monsters.cpp:	mType->info.summons.shrink_to_fit();
+monsters.cpp:	mType->info.lootItems.shrink_to_fit();
+monsters.cpp:	mType->info.attackSpells.shrink_to_fit();
+monsters.cpp:	mType->info.defenseSpells.shrink_to_fit();
+monsters.cpp:	mType->info.voiceVector.shrink_to_fit();
+monsters.cpp:	mType->info.scripts.shrink_to_fit();
+spawn.cpp:						std::cout << "[Warning - Spawns::loadFromXml] " << mType->name << ' ' << pos << " total chance for set can not be higher than 100." << std::endl;

@@ -1,0 +1,279 @@
+CharacterWidget < UIWidget
+  width: 210
+  height: 88
+  background-color: #00000044
+  border: 1 #5c5b5b
+  focusable: true
+
+  &updateOnStates: |
+    function(self)
+      local children = self:getChildren()
+      for i = 1, #children do
+        children[i]:setOn(self:isFocused())
+      end
+    end
+
+  @onFocusChange: self:updateOnStates()
+  @onSetup: self:updateOnStates()
+
+  $focus:
+    background-color: #ffffff11
+    border: 1 #017d00
+
+  Label
+    id: name
+    anchors.top: parent.top
+    anchors.left: parent.left
+    anchors.right: parent.right
+    margin-top: 10
+    color: #ffffff
+    text-wrap: false
+    text-auto-resize: false
+    text-align: center
+    font: terminus-10px
+
+    $on:
+      color: #ffffff
+
+  Label
+    id: vocation
+    anchors.top: name.bottom
+    anchors.left: parent.left
+    anchors.right: parent.right
+    margin-top: 6
+    color: #bdbdbd
+    text-wrap: false
+    text-auto-resize: false
+    text-align: center
+    font: terminus-10px
+
+    $on:
+      color: #ffffff
+
+  Label
+    id: level
+    anchors.top: vocation.bottom
+    anchors.left: parent.left
+    anchors.right: parent.right
+    margin-top: 6
+    color: #9fd3ff
+    text-wrap: false
+    text-auto-resize: false
+    text-align: center
+    font: terminus-10px
+
+    $on:
+      color: #ffffff
+
+  UICreature
+    id: outfit
+    size: 1 1
+    visible: false
+
+  Label
+    id: worldName
+    visible: false
+
+
+CharacterMapMarker < UIWidget
+  size: 150 190
+  anchors.left: parent.left
+  anchors.top: parent.top
+  focusable: false
+  phantom: false
+
+  Label
+    id: nameShadow
+    anchors.top: parent.top
+    anchors.left: parent.left
+    anchors.right: parent.right
+    margin-top: 76
+    margin-left: 36
+    text-align: center
+    color: #000000
+    text-auto-resize: false
+    text-wrap: false
+    font: terminus-14px-bold
+
+  Label
+    id: name
+    anchors.top: parent.top
+    anchors.left: parent.left
+    anchors.right: parent.right
+    margin-top: 75
+    margin-left: 35
+    text-align: center
+    color: #bdbdbd
+    text-auto-resize: false
+    text-wrap: false
+    font: terminus-14px-bold
+
+  UICreature
+    id: outfit
+    size: 126 126
+    anchors.top: parent.top
+    anchors.horizontalCenter: parent.horizontalCenter
+    margin-top: 56
+
+
+StaticMainWindow
+  id: charactersWindow
+  !text: tr('Character List')
+  visible: false
+  size: 710 590
+
+  $mobile:
+    size: 710 590
+
+  @onEnter: CharacterList.doLogin()
+  @onEscape: CharacterList.hide(true)
+  @onSetup: |
+    g_keyboard.bindKeyPress('Up', function() self:getChildById('characters'):focusPreviousChild(KeyboardFocusReason) end, self)
+    g_keyboard.bindKeyPress('Down', function() self:getChildById('characters'):focusNextChild(KeyboardFocusReason) end, self)
+
+  ScrollablePanel
+    id: characters
+    anchors.top: parent.top
+    anchors.left: parent.left
+    width: 225
+    height: 468
+    margin-left: 25
+    margin-top: 32
+    vertical-scrollbar: characterListScrollBar
+    image-source: /images/ui/panel_side
+    image-border: 20
+    auto-focus: first
+    padding: 6
+
+    layout:
+      type: verticalBox
+      spacing: 4
+
+  VerticalScrollBar
+    id: characterListScrollBar
+    anchors.top: characters.top
+    anchors.bottom: characters.bottom
+    anchors.left: characters.right
+    margin-left: 2
+    step: 88
+    pixels-scroll: true
+
+  Panel
+    id: mapHolder
+    anchors.top: parent.top
+    anchors.left: characterListScrollBar.right
+    margin-top: 32
+    margin-left: 7
+    width: 384
+    height: 472
+    image-source: /images/ui/panel_side
+    image-border: 30
+    padding: 0
+
+    UIWidget
+      id: mapRoot
+      size: 384 472
+      anchors.horizontalCenter: parent.horizontalCenter
+      anchors.verticalCenter: parent.verticalCenter
+      margin-left: 0
+      margin-top: 0
+      focusable: false
+
+      Panel
+        id: mapBackground
+        anchors.fill: parent
+        image-source: /images/ui/character_map
+        image-border: 0
+        margin-left: 0
+        margin-top: 0
+        focusable: false
+
+      UIWidget
+        id: mapLayer
+        anchors.fill: parent
+        focusable: false
+        phantom: false
+
+  Label
+    id: accountStatusCaption
+    !text: tr('Status') .. ':'
+    anchors.left: characters.left
+    anchors.top: characters.bottom
+    text-auto-resize: true
+    margin-top: 8
+
+  Label
+    id: accountStatusLabel
+    !text: tr('Free Account')
+    anchors.left: accountStatusCaption.right
+    anchors.verticalCenter: accountStatusCaption.verticalCenter
+    text-auto-resize: true
+    margin-left: 6
+
+    $on:
+      color: #FF0000
+
+  Button
+    id: autoReconnect
+    width: 80
+    anchors.left: parent.left
+    anchors.bottom: parent.bottom
+    visible: false
+
+    $mobile:
+      size: 70 20
+
+    $!on:
+      image-color: red
+      !text: tr('Reconnect')
+
+    $on:
+      !text: tr('Reconnect')
+      image-color: green
+
+  Button
+    id: buttonCreateCharacter
+    !text: tr('Create Character')
+    margin-bottom: 0
+    margin-left: 95
+    image-color: green
+    anchors.bottom: parent.bottom
+    anchors.left: parent.left
+    @onClick: CharacterList.showCreateCharacter()
+    visible: false
+
+  Button
+    !text: tr('Delete')
+    size: 50 23
+    image-color: red
+    margin-left: 27
+    anchors.bottom: parent.bottom
+    anchors.horizontalCenter: parent.horizontalCenter
+    @onClick: DeleteCharacter.show()
+    visible: false
+
+  Button
+    id: buttonOk
+    !text: tr('Ok')
+    width: 70
+    anchors.right: buttonCancel.left
+    anchors.bottom: parent.bottom
+    margin-right: 8
+    margin-bottom: 20
+    @onClick: CharacterList.doLogin()
+
+    $mobile:
+      size: 55 20
+
+  Button
+    id: buttonCancel
+    !text: tr('Cancel')
+    width: 70
+    anchors.right: parent.right
+    anchors.bottom: parent.bottom
+    margin-right: 25
+    margin-bottom: 20
+    @onClick: CharacterList.hide(true)
+
+    $mobile:
+      size: 55 20

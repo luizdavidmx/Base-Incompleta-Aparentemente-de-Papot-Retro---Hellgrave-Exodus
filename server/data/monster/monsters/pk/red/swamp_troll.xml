@@ -1,0 +1,60 @@
+<monster name="Infernal Swamp Troll" nameDescription="an infernal swamp troll" race="blood" experience="50" speed="180" skull="red">
+    <health now="110" max="110" />
+    <look type="76" corpse="6018" />
+    <targetchange interval="2000" chance="0" />
+    <flags>
+        <flag summonable="0" />
+        <flag convinceable="0" />
+        <flag attackable="1" />
+        <flag hostile="1" />
+        <flag illusionable="1" />
+        <flag pushable="1" />
+        <flag canpushitems="0" />
+        <flag canpushcreatures="0" />
+        <flag targetdistance="1" />
+        <flag staticattack="90" />
+        <flag runonhealth="15" />
+        <flag canwalkonenergy="0" />
+        <flag canwalkonfire="0" />
+        <flag canwalkonpoison="0" />
+    </flags>
+    <attacks>
+        <attack name="melee" interval="2000" skill="25" attack="17" poison="20" />
+    </attacks>
+    <defenses armor="6" defense="10" />
+    <immunities>
+        <immunity physical="0" />
+        <immunity energy="0" />
+        <immunity fire="0" />
+        <immunity poison="0" />
+        <immunity lifedrain="0" />
+        <immunity paralyze="0" />
+        <immunity outfit="0" />
+        <immunity drunk="0" />
+        <immunity invisible="0" />
+    </immunities>
+    <voices interval="5000" chance="10">
+        <voice sentence="Grrrr" />
+        <voice sentence="Groar!" />
+        <voice sentence="Me strong! Me ate spinach!" />
+    </voices>
+    <loot>
+        <item id="1987" chance="100000">
+            <inside>
+                <item id="2379" chance="78000" />
+                <item id="2580" chance="140" />
+            </inside>
+        </item>
+        <item id="2643" chance="14000" />
+        <item id="2667" chance="100000" />
+        <item id="2050" chance="21000" />
+        <item id="2148" countmax="22" chance="70000" />
+    		<item id="28380" countmax="1" chance="500" /> <!-- BAU RARO -->
+    <item id="28382" countmax="1" chance="300" /> <!-- CHAVE RARO -->
+    <item id="26430" countmax="2" chance="5000" /> <!-- CRAFT GEM -->
+    <item id="2152" countmax="20" chance="100000" /> <!-- ATÉ 1K DE GOLD -->
+	</loot>
+    <script>
+        <event name="BossAutoRemove"/>
+    </script>
+</monster>

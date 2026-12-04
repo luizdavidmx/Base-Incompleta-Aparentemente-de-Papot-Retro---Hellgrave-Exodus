@@ -1,0 +1,10 @@
+Module
+  name: game_charstats
+  description: Game Character Stats
+  author: My Project
+  website: https://myproject.com.br/
+  sandboxed: true
+  autoload: true
+  scripts: [ character_info ]
+  @onLoad: init()
+  @onUnload: terminate()

@@ -1,0 +1,81 @@
+<monster name="Blightburn Minotaur Mage" nameDescription="a blightburn minotaur mage" race="blood" experience="225" speed="210" skull="white">
+  <health now="233" max="233" />
+  <look type="23" corpse="5981" />
+  <targetchange interval="2000" chance="50" />
+
+  <flags>
+    <flag summonable="0" />
+    <flag convinceable="0" />
+    <flag attackable="1" />
+    <flag hostile="1" />
+    <flag illusionable="1" />
+    <flag pushable="0" />
+    <flag canpushitems="1" />
+    <flag canpushcreatures="0" />
+    <flag targetdistance="4" />
+    <flag staticattack="90" />
+    <flag runonhealth="0" />
+    <flag canwalkonenergy="0" />
+    <flag canwalkonfire="0" />
+    <flag canwalkonpoison="0" />
+  </flags>
+
+  <attacks>
+    <attack name="melee" interval="2000" skill="21" attack="17" />
+    <attack name="energy" interval="2000" chance="17" range="7" min="-23" max="-68">
+      <attribute key="shootEffect" value="energy" />
+      <attribute key="areaEffect" value="energy" />
+    </attack>
+    <attack name="fire" interval="2000" chance="10" range="7" radius="1" target="1" min="-53" max="-142">
+      <attribute key="shootEffect" value="fire" />
+      <attribute key="areaEffect" value="firearea" />
+    </attack>
+    <attack name="energyfield" interval="2000" chance="12" range="7" radius="1" target="1">
+      <attribute key="shootEffect" value="energy" />
+    </attack>
+  </attacks>
+
+  <defenses armor="18" defense="40" />
+
+  <immunities>
+    <immunity physical="0" />
+    <immunity energy="1" />
+    <immunity fire="0" />
+    <immunity poison="0" />
+    <immunity lifedrain="0" />
+    <immunity paralyze="0" />
+    <immunity outfit="1" />
+    <immunity drunk="1" />
+    <immunity invisible="1" />
+  </immunities>
+
+  <voices interval="5000" chance="10">
+    <voice sentence="Learrn tha secrret uf deathhh!" />
+    <voice sentence="Kaplar!" />
+  </voices>
+
+  <loot>
+    <item id="1987" chance="100000">
+      <inside>
+        <item id="2050" countmax="3" chance="58500" />
+        <item id="2404" chance="4200" />
+        <item id="2403" chance="10500" />
+      </inside>
+    </item>
+    <item id="2684" chance="10500" countmax="11" />
+    <item id="2148" chance="90000" countmax="16" />
+    <item id="2817" chance="100000" />
+    <item id="2461" chance="10500" />
+    <item id="2465" chance="4200" />
+    <item id="2649" chance="15750" />
+    <item id="2648" chance="2100" />
+    <item id="1987" chance="100000" />
+  		<item id="28377" countmax="1" chance="500" /> <!-- BAU COMUM -->
+      <item id="28379" countmax="1" chance="300" /> <!-- CHAVE COMUM -->
+      <item id="26430" countmax="1" chance="3000" /> <!-- CRAFT GEM -->
+      <item id="2152" countmax="2" chance="100000" /> <!-- ATÉ 1K DE GOLD -->
+	</loot>
+  <script>
+        <event name="BossAutoRemove"/>
+    </script>
+</monster>

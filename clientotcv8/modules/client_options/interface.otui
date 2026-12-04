@@ -1,0 +1,155 @@
+OptionPanel
+      
+  OptionCheckBox
+    id: showFps
+    !text: tr('Show framerate')
+    !tooltip: tr('Display framerate')
+
+  OptionCheckBox
+    id: showPing
+    !text: tr('Show connection ping')
+    !tooltip: tr('Display connection speed to the server (milliseconds)')
+
+  OptionCheckBox
+    id: displayNames
+    !text: tr('Display creature names')
+
+  OptionCheckBox
+    id: displayCreatureBars
+    !text: tr('Show creatures health bar')
+    
+  OptionCheckBox
+    id: displayHealth
+    !text: tr('Display player health bars')
+
+  OptionCheckBox
+    id: topBar
+    !text: tr('Show topbar')
+    
+  OptionCheckBox
+    id: showHealthManaCircle
+    !text: tr('Show health and mana circle')
+    $mobile:
+      visible: false
+
+  OptionCheckBox
+    id: dontStretchShrink
+    !text: tr('Don\'t stretch or shrink map')
+    !tooltip: tr('Prevent the map from stretching or shrinking to fit the window.')
+    visible: false
+
+  OptionCheckBox
+    id: showLeftHorizontalPanel
+    !text: tr('Show left horizontal minimap panel')
+    
+  OptionCheckBox
+    id: showRightHorizontalPanel
+    !text: tr('Show right horizontal minimap panel')
+
+  Label
+    margin-top: 5
+    text: Show Bottom Action Bars:
+
+  Panel
+    margin-top: 2
+    height: 16
+    layout:
+      type: horizontalBox
+
+    OptionCheckBox
+      id: actionbar1
+      !text: tr('Bar 1')
+      width: 60
+
+    OptionCheckBox
+      id: actionbar2
+      !text: tr('Bar 2')
+      width: 60
+
+    OptionCheckBox
+      id: actionbar3
+      !text: tr('Bar 3')
+      width: 60
+
+  Label
+    text: Show Left Action Bars:
+    $mobile:
+      visible: false
+
+  Panel
+    margin-top: 2
+    height: 16
+
+    $mobile:
+      visible: false
+
+    layout:
+      type: horizontalBox
+
+    OptionCheckBox
+      id: actionbar4
+      !text: tr('Bar 1')
+      width: 60
+
+    OptionCheckBox
+      id: actionbar5
+      !text: tr('Bar 2')
+      width: 60
+
+    OptionCheckBox
+      id: actionbar6
+      !text: tr('Bar 3')
+      width: 60
+
+  Label
+    text: Show Right Action Bars:
+    $mobile:
+      visible: false
+
+  Panel
+    margin-top: 2
+    height: 16
+    layout:
+      type: horizontalBox
+
+    $mobile:
+      visible: false
+
+    OptionCheckBox
+      id: actionbar7
+      !text: tr('Bar 1')
+      width: 60
+
+    OptionCheckBox
+      id: actionbar8
+      !text: tr('Bar 2')
+      width: 60
+
+    OptionCheckBox
+      id: actionbar9
+      !text: tr('Bar 3')
+      width: 60
+
+  Label
+
+  OptionCheckBox
+    id: actionbarLock
+    !text: tr('Disable action bar hotkeys when chat mode is on')
+
+  Label
+    id: floorFadingLabel
+    margin-top: 6
+    @onSetup: |
+      local value = modules.client_options.getOption('floorFading')
+      self:setText(tr('Floor fading: %s ms', value))
+
+  OptionScrollbar
+    id: floorFading
+    margin-top: 3
+    minimum: 0
+    maximum: 2000
+
+  Label
+    id: floorFadingLabel2
+    margin-top: 6
+    !text: (tr('Choose the floor fading value that you want'))

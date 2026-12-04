@@ -1,0 +1,70 @@
+<monster name="Infernal Orc Leader" nameDescription="an infernal orc leader" race="blood" experience="540" speed="290" skull="red">
+	<health now="900" max="900" />
+	<look type="59" corpse="6001" />
+	<targetchange interval="2000" chance="5" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="1" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="1" />
+		<flag targetdistance="1" />
+		<flag staticattack="90" />
+		<flag runonhealth="0" />
+		<flag canwalkonfire="1" />
+		<flag canwalkonenergy="0" />
+		<flag canwalkonpoison="0" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" skill="31" attack="58" />
+		<attack name="physical" interval="2000" chance="17" range="7" min="-1" max="-140">
+			<attribute key="shootEffect" value="throwingknife" />
+		</attack>
+	</attacks>
+	<defenses armor="20" defense="45" />
+	<immunities>
+		<immunity physical="0" />
+		<immunity energy="0" />
+		<immunity fire="1" />
+		<immunity poison="0" />
+		<immunity lifedrain="0" />
+		<immunity paralyze="0" />
+		<immunity outfit="1" />
+		<immunity drunk="1" />
+		<immunity invisible="1" />
+	</immunities>
+	<voices interval="5000" chance="10">
+		<voice sentence="Ulderek futgyr human!" />
+	</voices>
+	<loot>
+		<item id="1987" chance="100000">
+			<inside>
+				<item id="2413" chance="1120" />
+				<item id="2419" chance="16800" />
+				<item id="2475" chance="140" />
+				<item id="2207" chance="1400" />
+				<item id="2379" chance="32200" />
+				<item id="2397" chance="11200" />
+				<item id="2510" chance="14000" />
+			</inside>
+		</item>
+		<item id="1988" chance="28000" />
+		<item id="2463" chance="2100" />
+		<item id="2647" chance="560" />
+		<item id="2478" chance="3500" />
+		<item id="2410" countmax="8" chance="14000" />
+		<item id="2666" countmax="4" chance="21000" />
+		<item id="2667" chance="78000" />
+		<item id="2148" countmax="63" chance="42000" />
+			<item id="28380" countmax="1" chance="500" /> <!-- BAU RARO -->
+    <item id="28382" countmax="1" chance="300" /> <!-- CHAVE RARO -->
+    <item id="26430" countmax="2" chance="5000" /> <!-- CRAFT GEM -->
+    <item id="2152" countmax="20" chance="100000" /> <!-- ATÉ 1K DE GOLD -->
+	</loot>
+	<script>
+        <event name="BossAutoRemove"/>
+    </script>
+</monster>

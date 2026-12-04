@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<monster name="Alfa Wasp" nameDescription="an alfa wasp" race="venom" experience="120" speed="350" manacost="280">
+	<health now="61" max="61"/>
+	<look type="663" corpse="5989"/>
+	<targetchange interval="2000" chance="10"/>
+	<flags>
+		<flag summonable="1"/>
+		<flag attackable="1"/>
+		<flag hostile="1"/>
+		<flag illusionable="1"/>
+		<flag convinceable="0"/>
+		<flag pushable="1"/>
+		<flag canpushitems="0"/>
+		<flag canpushcreatures="0"/>
+		<flag targetdistance="1"/>
+		<flag staticattack="90"/>
+		<flag runonhealth="0"/>
+		<flag canwalkonenergy="0"/>
+		<flag canwalkonfire="0"/>
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" skill="23" attack="16" poison="25"/> 
+	</attacks>
+	<defenses armor="3" defense="6"/>
+	<immunities>
+		<immunity physical="0"/>
+		<immunity energy="0"/>
+		<immunity fire="0"/>
+		<immunity poison="1"/>
+		<immunity lifedrain="0"/>
+		<immunity paralyze="0"/>
+		<immunity outfit="0"/>
+		<immunity drunk="0"/>
+		<immunity invisible="0"/>
+	</immunities>
+	<voices interval="5000" chance="10">
+		<voice sentence="Bssssss"/>
+	</voices>
+	<loot>
+		<item id="5902" countmax="3" chance="10000"/>
+		<!-- honeycomb -->
+		<item id="2149" countmax="2" chance="50000"/>
+		<!-- small emerald -->
+	</loot>
+</monster>

@@ -1,0 +1,1545 @@
+ItemSlotFrame < Panel
+  size: 44 44
+  image-source: /images/ui/item-blessed
+  image-border: 6
+  phantom: false
+  focusable: false
+
+  UIItem
+    id: icon
+    anchors.centerIn: parent
+    size: 34 34
+    focusable: false
+    phantom: true
+    virtual: true
+
+MarketOfferRow < UIWidget
+  height: 56
+  image-source: /images/ui/panel_side
+  image-border: 6
+  margin-top: 3
+  margin-left: 2
+  margin-right: 2
+  focusable: true
+
+  ItemSlotFrame
+    id: iconSlot
+    anchors.left: parent.left
+    anchors.verticalCenter: parent.verticalCenter
+    margin-left: 6
+
+  Label
+    id: nameLabel
+    anchors.left: iconSlot.right
+    anchors.top: parent.top
+    margin-left: 8
+    margin-top: 6
+    width: 130
+    height: 16
+    font: verdana-11px-rounded
+    color: #ffffff
+    text-wrap: false
+
+  Label
+    id: sellerLabel
+    anchors.left: iconSlot.right
+    anchors.top: nameLabel.bottom
+    margin-left: 8
+    margin-top: 2
+    width: 260
+    height: 14
+    font: verdana-11px-rounded
+    color: #888888
+    text-wrap: false
+
+  Label
+    id: priceLabel
+    anchors.right: parent.right
+    anchors.verticalCenter: parent.verticalCenter
+    margin-right: 8
+    width: 90
+    height: 16
+    text-align: right
+    font: terminus-14px-bold
+    color: #55ff88
+
+MyOfferRow < MarketOfferRow
+  Button
+    id: cancelButton
+    anchors.right: priceLabel.left
+    anchors.verticalCenter: parent.verticalCenter
+    margin-right: 6
+    width: 60
+    height: 22
+    font: verdana-11px-rounded
+    text: Cancelar
+
+HistoryRow < MarketOfferRow
+  Label
+    id: statusLabel
+    anchors.right: priceLabel.left
+    anchors.verticalCenter: parent.verticalCenter
+    margin-right: 8
+    width: 90
+    height: 16
+    text-align: right
+    font: terminus-14px-bold
+    color: #ffffff
+
+PaymentRow < UIWidget
+  height: 60
+  image-source: /images/ui/panel_side
+  image-border: 6
+  margin-top: 3
+  margin-left: 2
+  margin-right: 2
+
+  Label
+    id: itemNameLabel
+    anchors.left: parent.left
+    anchors.top: parent.top
+    margin-left: 10
+    margin-top: 6
+    width: 220
+    height: 16
+    font: verdana-11px-rounded
+    color: #ffffff
+    text-wrap: false
+
+  Label
+    id: dateLabel
+    anchors.left: parent.left
+    anchors.top: itemNameLabel.bottom
+    margin-left: 10
+    margin-top: 2
+    width: 220
+    height: 14
+    font: verdana-11px-rounded
+    color: #888888
+    text-wrap: false
+
+  Label
+    id: grossLabel
+    anchors.right: parent.right
+    anchors.top: parent.top
+    margin-right: 10
+    margin-top: 8
+    width: 240
+    height: 16
+    text-align: right
+    font: verdana-11px-rounded
+    color: #cccccc
+
+  Label
+    id: netLabel
+    anchors.right: parent.right
+    anchors.top: grossLabel.bottom
+    margin-right: 10
+    margin-top: 2
+    width: 240
+    height: 16
+    text-align: right
+    font: terminus-14px-bold
+    color: #55ff88
+
+AttrIconRow < UIWidget
+  font: verdana-11px-rounded
+  color: #88ff88
+  phantom: true
+  height: 19
+  text-offset: 24 0
+  text-horizontal-auto-resize: true
+  text-align: left
+  margin-top: 2
+
+  UIWidget
+    id: icon
+    anchors.left: parent.left
+    anchors.verticalCenter: parent.verticalCenter
+    image-source: icons
+    phantom: true
+    size: 19 19
+
+// =====================================================
+// CHAR BAZAR - estilos novos
+//
+// ADAPTAR: UICreature e o widget nativo padrao do OTClient pra
+// renderizar outfit (usado na tela de selecao de personagem). Se
+// o seu fork usar outro nome de classe, so trocar aqui.
+// =====================================================
+CharBazarOfferRow < UIWidget
+  height: 64
+  image-source: /images/ui/panel_side
+  image-border: 6
+  margin-top: 3
+  margin-left: 2
+  margin-right: 2
+  focusable: true
+
+  Panel
+    id: outfitFrame
+    anchors.left: parent.left
+    anchors.verticalCenter: parent.verticalCenter
+    margin-left: 6
+    size: 52 52
+    image-source: /images/ui/item-blessed
+    image-border: 6
+    phantom: false
+    focusable: false
+
+    UICreature
+      id: outfit
+      anchors.centerIn: parent
+      size: 40 40
+      focusable: false
+      phantom: true
+
+  Label
+    id: nameLabel
+    anchors.left: outfitFrame.right
+    anchors.top: parent.top
+    margin-left: 8
+    margin-top: 8
+    width: 200
+    height: 16
+    font: verdana-11px-rounded
+    color: #ffffff
+    text-wrap: false
+
+  Label
+    id: infoLabel
+    anchors.left: outfitFrame.right
+    anchors.top: nameLabel.bottom
+    margin-left: 8
+    margin-top: 2
+    width: 380
+    height: 14
+    font: verdana-11px-rounded
+    color: #888888
+    text-wrap: false
+
+  Label
+    id: pricePixLabel
+    anchors.right: parent.right
+    anchors.bottom: parent.verticalCenter
+    margin-right: 8
+    margin-bottom: 1
+    width: 150
+    height: 16
+    text-align: right
+    font: terminus-14px-bold
+    color: #55ff88
+
+  Label
+    id: pricePointsLabel
+    anchors.right: parent.right
+    anchors.top: parent.verticalCenter
+    margin-right: 8
+    margin-top: 1
+    width: 150
+    height: 16
+    text-align: right
+    font: terminus-14px-bold
+    color: #55ccff
+
+CharBazarPickRow < CharBazarOfferRow
+  Button
+    id: pickButton
+    anchors.right: parent.right
+    anchors.verticalCenter: parent.verticalCenter
+    margin-right: 8
+    width: 84
+    height: 24
+    font: verdana-11px-rounded
+    text: Selecionar
+
+MyCharOfferRow < CharBazarOfferRow
+  Button
+    id: cancelButton
+    anchors.right: pricePixLabel.left
+    anchors.verticalCenter: parent.verticalCenter
+    margin-right: 10
+    width: 70
+    height: 22
+    font: verdana-11px-rounded
+    text: Cancelar
+
+// Linha de texto simples (sem outfit) - historico/compras/pagamentos de
+// personagem, onde nao precisa mostrar o boneco de novo.
+CharTextRow < UIWidget
+  height: 44
+  image-source: /images/ui/panel_side
+  image-border: 6
+  margin-top: 3
+  margin-left: 2
+  margin-right: 2
+
+  Label
+    id: nameLabel
+    anchors.left: parent.left
+    anchors.top: parent.top
+    margin-left: 10
+    margin-top: 6
+    width: 260
+    height: 16
+    font: verdana-11px-rounded
+    color: #ffffff
+    text-wrap: false
+
+  Label
+    id: infoLabel
+    anchors.left: parent.left
+    anchors.top: nameLabel.bottom
+    margin-left: 10
+    margin-top: 2
+    width: 260
+    height: 14
+    font: verdana-11px-rounded
+    color: #888888
+    text-wrap: false
+
+  Label
+    id: priceLabel
+    anchors.right: parent.right
+    anchors.verticalCenter: parent.verticalCenter
+    margin-right: 10
+    width: 220
+    height: 32
+    text-align: right
+    text-wrap: true
+    font: terminus-14px-bold
+    color: #55ff88
+
+MainWindow
+  id: pix_marketWindow
+  size: 820 660
+  text: PIX Market
+  image-source: /images/ui/window
+  image-border: 6
+  image-border-top: 27
+  text-offset: 0 3
+  draggable: true
+  @onEscape: modules.game_pix_market.toggle()
+
+  Button
+    id: closeButton
+    anchors.top: parent.top
+    anchors.right: parent.right
+    size: 14 14
+    margin: 3
+    image-source: /images/ui/miniwindow_buttons
+    image-clip: 28 0 14 14
+    @onClick: modules.game_pix_market.toggle()
+
+  // ── Tabs ──────────────────────────────
+  Button
+    id: browseTabButton
+    anchors.top: parent.top
+    anchors.left: parent.left
+    margin-top: 30
+    margin-left: 10
+    width: 90
+    height: 24
+    font: verdana-11px-rounded
+    text: Comprar
+    enabled: false
+
+  Button
+    id: myOffersTabButton
+    anchors.top: parent.top
+    anchors.left: browseTabButton.right
+    margin-top: 30
+    margin-left: 4
+    width: 90
+    height: 24
+    font: verdana-11px-rounded
+    text: Meus Anuncios
+
+  Button
+    id: historyTabButton
+    anchors.top: parent.top
+    anchors.left: myOffersTabButton.right
+    margin-top: 30
+    margin-left: 4
+    width: 90
+    height: 24
+    font: verdana-11px-rounded
+    text: Historico
+
+  Button
+    id: purchasesTabButton
+    anchors.top: parent.top
+    anchors.left: historyTabButton.right
+    margin-top: 30
+    margin-left: 4
+    width: 90
+    height: 24
+    font: verdana-11px-rounded
+    text: Compras
+
+  Button
+    id: paymentsTabButton
+    anchors.top: parent.top
+    anchors.left: purchasesTabButton.right
+    margin-top: 30
+    margin-left: 4
+    width: 90
+    height: 24
+    font: verdana-11px-rounded
+    text: Pagamentos
+
+  Button
+    id: charBazarTabButton
+    anchors.top: parent.top
+    anchors.left: paymentsTabButton.right
+    margin-top: 30
+    margin-left: 4
+    width: 100
+    height: 24
+    font: verdana-11px-rounded
+    text: Char Bazar
+
+  // ── Browse panel ──────────────────────────────
+  Panel
+    id: browsePanel
+    anchors.top: browseTabButton.bottom
+    anchors.left: parent.left
+    anchors.right: parent.right
+    anchors.bottom: footerInfo.top
+    margin-top: 6
+    margin-left: 6
+    margin-right: 6
+    margin-bottom: 6
+    phantom: true
+
+    Panel
+      id: categoryPanel
+      anchors.top: parent.top
+      anchors.left: parent.left
+      width: 90
+      anchors.bottom: parent.bottom
+      phantom: true
+
+      Button
+        id: catAllButton
+        anchors.top: parent.top
+        anchors.left: parent.left
+        anchors.right: parent.right
+        height: 22
+        font: verdana-11px-rounded
+        text: All
+        enabled: false
+
+      Button
+        id: catHelmetButton
+        anchors.top: prev.bottom
+        anchors.left: parent.left
+        anchors.right: parent.right
+        margin-top: 2
+        height: 22
+        font: verdana-11px-rounded
+        text: Helmet
+
+      Button
+        id: catArmorButton
+        anchors.top: prev.bottom
+        anchors.left: parent.left
+        anchors.right: parent.right
+        margin-top: 2
+        height: 22
+        font: verdana-11px-rounded
+        text: Armor
+
+      Button
+        id: catLegsButton
+        anchors.top: prev.bottom
+        anchors.left: parent.left
+        anchors.right: parent.right
+        margin-top: 2
+        height: 22
+        font: verdana-11px-rounded
+        text: Legs
+
+      Button
+        id: catBootsButton
+        anchors.top: prev.bottom
+        anchors.left: parent.left
+        anchors.right: parent.right
+        margin-top: 2
+        height: 22
+        font: verdana-11px-rounded
+        text: Boots
+
+      Button
+        id: catWeaponButton
+        anchors.top: prev.bottom
+        anchors.left: parent.left
+        anchors.right: parent.right
+        margin-top: 2
+        height: 22
+        font: verdana-11px-rounded
+        text: Weapon
+
+      Button
+        id: catShieldButton
+        anchors.top: prev.bottom
+        anchors.left: parent.left
+        anchors.right: parent.right
+        margin-top: 2
+        height: 22
+        font: verdana-11px-rounded
+        text: Shield
+
+      Button
+        id: catRingButton
+        anchors.top: prev.bottom
+        anchors.left: parent.left
+        anchors.right: parent.right
+        margin-top: 2
+        height: 22
+        font: verdana-11px-rounded
+        text: Ring
+
+      Button
+        id: catAmuletButton
+        anchors.top: prev.bottom
+        anchors.left: parent.left
+        anchors.right: parent.right
+        margin-top: 2
+        height: 22
+        font: verdana-11px-rounded
+        text: Amulet
+
+      Button
+        id: catContainerButton
+        anchors.top: prev.bottom
+        anchors.left: parent.left
+        anchors.right: parent.right
+        margin-top: 2
+        height: 22
+        font: verdana-11px-rounded
+        text: Container
+
+      Button
+        id: catOtherButton
+        anchors.top: prev.bottom
+        anchors.left: parent.left
+        anchors.right: parent.right
+        margin-top: 2
+        height: 22
+        font: verdana-11px-rounded
+        text: Other
+
+      Button
+        id: catGoldCoinButton
+        anchors.top: prev.bottom
+        anchors.left: parent.left
+        anchors.right: parent.right
+        margin-top: 2
+        height: 22
+        font: verdana-11px-rounded
+        text: Gold Coins
+
+      Button
+        id: catRuneButton
+        anchors.top: prev.bottom
+        anchors.left: parent.left
+        anchors.right: parent.right
+        margin-top: 2
+        height: 22
+        font: verdana-11px-rounded
+        text: Runes
+
+    Label
+      id: offersTitle
+      anchors.top: parent.top
+      anchors.left: categoryPanel.right
+      anchors.right: previewPanel.left
+      margin-left: 6
+      margin-right: 14
+      height: 18
+      text-align: center
+      font: terminus-14px-bold
+      color: #ffd700
+      text: "Ofertas"
+
+    ComboBox
+      id: sortComboBox
+      anchors.top: offersTitle.bottom
+      anchors.left: categoryPanel.right
+      anchors.right: previewPanel.left
+      margin-left: 6
+      margin-right: 14
+      margin-top: 4
+      height: 22
+
+    ScrollablePanel
+      id: offersScroll
+      anchors.top: sortComboBox.bottom
+      anchors.bottom: parent.bottom
+      anchors.left: categoryPanel.right
+      anchors.right: previewPanel.left
+      margin-top: 4
+      margin-left: 6
+      margin-right: 14
+      padding-right: 18
+      vertical-scrollbar: offersScrollBar
+      layout:
+        type: verticalBox
+        spacing: 0
+
+    VerticalScrollBar
+      id: offersScrollBar
+      anchors.top: offersScroll.top
+      anchors.bottom: offersScroll.bottom
+      anchors.right: offersScroll.right
+      margin-right: 2
+      step: 56
+      pixels-scroll: true
+
+    Panel
+      id: previewPanel
+      anchors.top: parent.top
+      anchors.bottom: parent.bottom
+      anchors.right: parent.right
+      width: 340
+      image-source: /images/ui/panel_side
+      image-border: 8
+      phantom: false
+
+      Label
+        id: previewTitle
+        anchors.top: parent.top
+        anchors.left: parent.left
+        anchors.right: parent.right
+        margin-top: 8
+        height: 18
+        text-align: center
+        font: terminus-14px-bold
+        color: #ffd700
+        text: "Preview"
+
+      Panel
+        id: previewSlot
+        anchors.top: previewTitle.bottom
+        anchors.horizontalCenter: parent.horizontalCenter
+        margin-top: 10
+        size: 60 60
+        image-source: /images/ui/item-blessed
+        image-border: 6
+        phantom: false
+        focusable: false
+        visible: false
+
+        UIItem
+          id: previewIcon
+          anchors.centerIn: parent
+          size: 44 44
+          focusable: false
+          phantom: true
+          virtual: true
+
+      Label
+        id: previewNameLabel
+        anchors.top: previewTitle.bottom
+        anchors.horizontalCenter: parent.horizontalCenter
+        margin-top: 76
+        width: 320
+        height: 18
+        text-align: center
+        font: terminus-14px-bold
+        color: #ffffff
+        text: ""
+
+      Label
+        id: previewRarityLabel
+        anchors.top: previewNameLabel.bottom
+        anchors.horizontalCenter: parent.horizontalCenter
+        margin-top: 2
+        width: 320
+        height: 16
+        text-align: center
+        font: verdana-11px-rounded
+        text: ""
+
+      ScrollablePanel
+        id: previewAttrsScroll
+        anchors.top: previewRarityLabel.bottom
+        anchors.left: parent.left
+        anchors.right: parent.right
+        margin-top: 10
+        margin-left: 14
+        margin-right: 14
+        height: 220
+        vertical-scrollbar: previewAttrsScrollBar
+        layout:
+          type: verticalBox
+          spacing: 2
+
+      VerticalScrollBar
+        id: previewAttrsScrollBar
+        anchors.top: previewAttrsScroll.top
+        anchors.bottom: previewAttrsScroll.bottom
+        anchors.right: previewAttrsScroll.right
+        margin-right: 2
+        step: 16
+        pixels-scroll: true
+
+      Label
+        id: previewPriceLabel
+        anchors.bottom: buyButton.top
+        anchors.horizontalCenter: parent.horizontalCenter
+        margin-bottom: 10
+        width: 320
+        height: 20
+        text-align: center
+        font: terminus-14px-bold
+        color: #55ff88
+        text: ""
+
+      Button
+        id: buyButton
+        anchors.bottom: parent.bottom
+        anchors.horizontalCenter: parent.horizontalCenter
+        margin-bottom: 12
+        width: 140
+        height: 28
+        font: almendra-14px
+        text: Comprar
+        enabled: false
+
+  // ── My Offers panel ──────────────────────────────
+  Panel
+    id: myOffersPanel
+    anchors.top: browseTabButton.bottom
+    anchors.left: parent.left
+    anchors.right: parent.right
+    anchors.bottom: footerInfo.top
+    margin-top: 6
+    margin-left: 6
+    margin-right: 6
+    margin-bottom: 6
+    phantom: true
+    visible: false
+
+    Panel
+      id: sellPanel
+      anchors.top: parent.top
+      anchors.left: parent.left
+      anchors.right: parent.right
+      height: 132
+      image-source: /images/ui/panel_side
+      image-border: 8
+      phantom: false
+
+      Panel
+        id: sellSlot
+        anchors.left: parent.left
+        anchors.top: parent.top
+        margin-left: 12
+        margin-top: 12
+        size: 60 60
+        image-source: /images/ui/item-blessed
+        image-border: 6
+        phantom: false
+        focusable: true
+
+        UIItem
+          id: sellIcon
+          anchors.centerIn: parent
+          size: 44 44
+          focusable: false
+          phantom: true
+          virtual: true
+
+      Label
+        id: sellHintLabel
+        anchors.left: sellSlot.right
+        anchors.right: parent.right
+        anchors.top: parent.top
+        margin-left: 14
+        margin-right: 14
+        margin-top: 10
+        height: 40
+        text-wrap: true
+        font: verdana-11px-rounded
+        color: #999999
+        text: "Arraste um item aqui pra reservar pra venda (nao aceita itens estacaveis)"
+
+      Label
+        id: sellPriceHint
+        anchors.left: sellSlot.right
+        anchors.top: sellHintLabel.bottom
+        margin-left: 14
+        margin-top: 8
+        width: 90
+        height: 22
+        font: verdana-11px-rounded
+        color: #cccccc
+        text: "Preco (R$):"
+
+      TextEdit
+        id: sellPriceEdit
+        anchors.left: sellPriceHint.right
+        anchors.top: sellHintLabel.bottom
+        margin-left: 2
+        margin-top: 6
+        width: 90
+        height: 22
+        font: terminus-14px-bold
+
+      Button
+        id: sellConfirmButton
+        anchors.right: parent.right
+        anchors.top: parent.top
+        margin-right: 14
+        margin-top: 12
+        width: 110
+        height: 26
+        font: almendra-14px
+        text: Anunciar
+        enabled: false
+
+      Button
+        id: sellCancelButton
+        anchors.right: parent.right
+        anchors.top: sellConfirmButton.bottom
+        margin-right: 14
+        margin-top: 6
+        width: 110
+        height: 24
+        font: verdana-11px-rounded
+        text: Cancelar
+        visible: false
+
+    Label
+      id: myOffersTitle
+      anchors.top: sellPanel.bottom
+      anchors.left: parent.left
+      margin-top: 10
+      height: 16
+      font: terminus-14px-bold
+      color: #ffd700
+      text: "Seus anuncios ativos"
+
+    ScrollablePanel
+      id: myOffersScroll
+      anchors.top: myOffersTitle.bottom
+      anchors.left: parent.left
+      anchors.right: parent.right
+      anchors.bottom: parent.bottom
+      margin-top: 6
+      padding-right: 18
+      vertical-scrollbar: myOffersScrollBar
+      layout:
+        type: verticalBox
+        spacing: 0
+
+    VerticalScrollBar
+      id: myOffersScrollBar
+      anchors.top: myOffersScroll.top
+      anchors.bottom: myOffersScroll.bottom
+      anchors.right: myOffersScroll.right
+      margin-right: 2
+      step: 56
+      pixels-scroll: true
+
+  // ── History panel ──────────────────────────────
+  Panel
+    id: historyPanel
+    anchors.top: browseTabButton.bottom
+    anchors.left: parent.left
+    anchors.right: parent.right
+    anchors.bottom: footerInfo.top
+    margin-top: 6
+    margin-left: 6
+    margin-right: 6
+    margin-bottom: 6
+    phantom: true
+    visible: false
+
+    Label
+      id: historyTitle
+      anchors.top: parent.top
+      anchors.left: parent.left
+      margin-top: 4
+      height: 16
+      font: terminus-14px-bold
+      color: #ffd700
+      text: "Historico de ofertas"
+
+    ScrollablePanel
+      id: historyScroll
+      anchors.top: historyTitle.bottom
+      anchors.left: parent.left
+      anchors.right: parent.right
+      anchors.bottom: parent.bottom
+      margin-top: 6
+      padding-right: 18
+      vertical-scrollbar: historyScrollBar
+      layout:
+        type: verticalBox
+        spacing: 0
+
+    VerticalScrollBar
+      id: historyScrollBar
+      anchors.top: historyScroll.top
+      anchors.bottom: historyScroll.bottom
+      anchors.right: historyScroll.right
+      margin-right: 2
+      step: 56
+      pixels-scroll: true
+
+  // ── Purchases panel ──────────────────────────────
+  Panel
+    id: purchasesPanel
+    anchors.top: browseTabButton.bottom
+    anchors.left: parent.left
+    anchors.right: parent.right
+    anchors.bottom: footerInfo.top
+    margin-top: 6
+    margin-left: 6
+    margin-right: 6
+    margin-bottom: 6
+    phantom: true
+    visible: false
+
+    Label
+      id: purchasesTitle
+      anchors.top: parent.top
+      anchors.left: parent.left
+      margin-top: 4
+      height: 16
+      font: terminus-14px-bold
+      color: #ffd700
+      text: "Suas compras"
+
+    ScrollablePanel
+      id: purchasesScroll
+      anchors.top: purchasesTitle.bottom
+      anchors.left: parent.left
+      anchors.right: parent.right
+      anchors.bottom: parent.bottom
+      margin-top: 6
+      padding-right: 18
+      vertical-scrollbar: purchasesScrollBar
+      layout:
+        type: verticalBox
+        spacing: 0
+
+    VerticalScrollBar
+      id: purchasesScrollBar
+      anchors.top: purchasesScroll.top
+      anchors.bottom: purchasesScroll.bottom
+      anchors.right: purchasesScroll.right
+      margin-right: 2
+      step: 56
+      pixels-scroll: true
+
+  // ── Payments panel ──────────────────────────────
+  Panel
+    id: paymentsPanel
+    anchors.top: browseTabButton.bottom
+    anchors.left: parent.left
+    anchors.right: parent.right
+    anchors.bottom: footerInfo.top
+    margin-top: 6
+    margin-left: 6
+    margin-right: 6
+    margin-bottom: 6
+    phantom: true
+    visible: false
+
+    Label
+      id: paymentsTitle
+      anchors.top: parent.top
+      anchors.left: parent.left
+      margin-top: 4
+      height: 16
+      font: terminus-14px-bold
+      color: #ffd700
+      text: "Pagamentos recebidos"
+
+    ScrollablePanel
+      id: paymentsScroll
+      anchors.top: paymentsTitle.bottom
+      anchors.left: parent.left
+      anchors.right: parent.right
+      anchors.bottom: parent.bottom
+      margin-top: 6
+      padding-right: 18
+      vertical-scrollbar: paymentsScrollBar
+      layout:
+        type: verticalBox
+        spacing: 0
+
+    VerticalScrollBar
+      id: paymentsScrollBar
+      anchors.top: paymentsScroll.top
+      anchors.bottom: paymentsScroll.bottom
+      anchors.right: paymentsScroll.right
+      margin-right: 2
+      step: 60
+      pixels-scroll: true
+
+  // ── Char Bazar panel ──────────────────────────────
+  Panel
+    id: charBazarPanel
+    anchors.top: browseTabButton.bottom
+    anchors.left: parent.left
+    anchors.right: parent.right
+    anchors.bottom: footerInfo.top
+    margin-top: 6
+    margin-left: 6
+    margin-right: 6
+    margin-bottom: 6
+    phantom: true
+    visible: false
+
+    Button
+      id: charBazarBuyModeButton
+      anchors.top: parent.top
+      anchors.left: parent.left
+      width: 130
+      height: 22
+      font: verdana-11px-rounded
+      text: Comprar Personagem
+      enabled: false
+
+    Button
+      id: charBazarSellModeButton
+      anchors.top: parent.top
+      anchors.left: charBazarBuyModeButton.right
+      margin-left: 4
+      width: 130
+      height: 22
+      font: verdana-11px-rounded
+      text: Vender Personagem
+
+    Button
+      id: charBazarHistoryModeButton
+      anchors.top: parent.top
+      anchors.left: charBazarSellModeButton.right
+      margin-left: 4
+      width: 100
+      height: 22
+      font: verdana-11px-rounded
+      text: Historico
+
+    Button
+      id: charBazarPurchasesModeButton
+      anchors.top: parent.top
+      anchors.left: charBazarHistoryModeButton.right
+      margin-left: 4
+      width: 100
+      height: 22
+      font: verdana-11px-rounded
+      text: Compras
+
+    Button
+      id: charBazarPaymentsModeButton
+      anchors.top: parent.top
+      anchors.left: charBazarPurchasesModeButton.right
+      margin-left: 4
+      width: 100
+      height: 22
+      font: verdana-11px-rounded
+      text: Pagamentos
+
+    // -- Comprar --
+    Panel
+      id: charBazarBuySubPanel
+      anchors.top: charBazarBuyModeButton.bottom
+      anchors.left: parent.left
+      anchors.right: parent.right
+      anchors.bottom: parent.bottom
+      margin-top: 6
+      phantom: true
+
+      // Filtros de mundo/vocacao + ordenacao por preco - mesmo espirito
+      // do sortComboBox do Item Market (browsePanel).
+      Panel
+        id: charBazarFilterRow
+        anchors.top: parent.top
+        anchors.left: parent.left
+        anchors.right: parent.right
+        height: 22
+        phantom: true
+
+        ComboBox
+          id: charBazarWorldFilterComboBox
+          anchors.top: parent.top
+          anchors.left: parent.left
+          width: 180
+          height: 22
+
+        ComboBox
+          id: charBazarVocationFilterComboBox
+          anchors.top: parent.top
+          anchors.left: charBazarWorldFilterComboBox.right
+          margin-left: 6
+          width: 180
+          height: 22
+
+        ComboBox
+          id: charBazarSortComboBox
+          anchors.top: parent.top
+          anchors.left: charBazarVocationFilterComboBox.right
+          margin-left: 6
+          width: 180
+          height: 22
+
+      ScrollablePanel
+        id: charBazarOffersScroll
+        anchors.top: charBazarFilterRow.bottom
+        anchors.left: parent.left
+        anchors.right: parent.right
+        anchors.bottom: parent.bottom
+        margin-top: 6
+        padding-right: 18
+        vertical-scrollbar: charBazarOffersScrollBar
+        layout:
+          type: verticalBox
+          spacing: 0
+
+      VerticalScrollBar
+        id: charBazarOffersScrollBar
+        anchors.top: charBazarOffersScroll.top
+        anchors.bottom: charBazarOffersScroll.bottom
+        anchors.right: charBazarOffersScroll.right
+        margin-right: 2
+        step: 64
+        pixels-scroll: true
+
+    // -- Vender --
+    Panel
+      id: charBazarSellSubPanel
+      anchors.top: charBazarBuyModeButton.bottom
+      anchors.left: parent.left
+      anchors.right: parent.right
+      anchors.bottom: parent.bottom
+      margin-top: 6
+      phantom: true
+      visible: false
+
+      Panel
+        id: charBazarSellForm
+        anchors.top: parent.top
+        anchors.left: parent.left
+        anchors.right: parent.right
+        height: 172
+        image-source: /images/ui/panel_side
+        image-border: 8
+        phantom: false
+
+        Panel
+          id: charBazarSellOutfitFrame
+          anchors.left: parent.left
+          anchors.top: parent.top
+          margin-left: 12
+          margin-top: 12
+          size: 60 60
+          image-source: /images/ui/item-blessed
+          image-border: 6
+          phantom: false
+
+          UICreature
+            id: charBazarSellOutfit
+            anchors.centerIn: parent
+            size: 48 48
+            phantom: true
+
+        // Hint (antes de reservar) e nome/mundo (depois de reservar) ocupam
+        // a MESMA area, mutuamente exclusivos - mas a fileira de preco
+        // abaixo usa margem FIXA a partir do topo do painel (nao encadeada
+        // no nameLabel), pra nunca ficar por baixo do texto por causa do
+        // hint quebrar em varias linhas.
+        Label
+          id: charBazarSellHintLabel
+          anchors.left: charBazarSellOutfitFrame.right
+          anchors.right: parent.right
+          anchors.top: parent.top
+          margin-left: 14
+          margin-right: 14
+          margin-top: 12
+          height: 42
+          text-wrap: true
+          font: verdana-11px-rounded
+          color: #999999
+          text: "Escolha um personagem da lista abaixo pra reservar pra venda (precisa estar offline, nivel 8+)."
+
+        Label
+          id: charBazarSellNameLabel
+          anchors.left: charBazarSellOutfitFrame.right
+          anchors.right: parent.right
+          anchors.top: parent.top
+          margin-left: 14
+          margin-right: 14
+          margin-top: 12
+          height: 42
+          text-wrap: true
+          font: terminus-14px-bold
+          color: #ffffff
+          text: ""
+
+        Label
+          id: charBazarSellPricePixHint
+          anchors.left: charBazarSellOutfitFrame.right
+          anchors.top: parent.top
+          margin-left: 14
+          margin-top: 62
+          width: 60
+          height: 22
+          font: verdana-11px-rounded
+          color: #55ff88
+          text: "Pix (R$):"
+
+        TextEdit
+          id: charBazarSellPricePixEdit
+          anchors.left: charBazarSellPricePixHint.right
+          anchors.top: charBazarSellPricePixHint.top
+          margin-left: 2
+          width: 70
+          height: 22
+          font: terminus-14px-bold
+
+        CheckBox
+          id: charBazarAcceptsPixCheckBox
+          anchors.left: charBazarSellPricePixEdit.right
+          anchors.verticalCenter: charBazarSellPricePixEdit.verticalCenter
+          margin-left: 8
+          width: 18
+          height: 18
+          text: ""
+
+        Label
+          id: charBazarSellPricePointsHint
+          anchors.left: charBazarSellOutfitFrame.right
+          anchors.top: charBazarSellPricePixHint.bottom
+          margin-left: 14
+          margin-top: 8
+          width: 60
+          height: 22
+          font: verdana-11px-rounded
+          color: #55ccff
+          text: "Points:"
+
+        TextEdit
+          id: charBazarSellPricePointsEdit
+          anchors.left: charBazarSellPricePointsHint.right
+          anchors.top: charBazarSellPricePixHint.bottom
+          margin-left: 2
+          margin-top: 6
+          width: 70
+          height: 22
+          font: terminus-14px-bold
+
+        CheckBox
+          id: charBazarAcceptsPointsCheckBox
+          anchors.left: charBazarSellPricePointsEdit.right
+          anchors.verticalCenter: charBazarSellPricePointsEdit.verticalCenter
+          margin-left: 8
+          width: 18
+          height: 18
+          text: ""
+
+        Button
+          id: charBazarSellConfirmButton
+          anchors.left: charBazarSellOutfitFrame.right
+          anchors.top: charBazarSellPricePointsHint.bottom
+          margin-left: 14
+          margin-top: 14
+          width: 110
+          height: 26
+          font: almendra-14px
+          text: Anunciar
+          enabled: false
+
+        Button
+          id: charBazarSellCancelButton
+          anchors.left: charBazarSellConfirmButton.right
+          anchors.top: charBazarSellConfirmButton.top
+          margin-left: 8
+          width: 110
+          height: 24
+          font: verdana-11px-rounded
+          text: Cancelar reserva
+          visible: false
+
+      Label
+        id: charBazarPickTitle
+        anchors.top: charBazarSellForm.bottom
+        anchors.left: parent.left
+        margin-top: 10
+        height: 16
+        font: terminus-14px-bold
+        color: #ffd700
+        text: "Personagens da conta"
+
+      ScrollablePanel
+        id: charBazarPickScroll
+        anchors.top: charBazarPickTitle.bottom
+        anchors.left: parent.left
+        anchors.right: parent.right
+        height: 130
+        margin-top: 6
+        padding-right: 18
+        vertical-scrollbar: charBazarPickScrollBar
+        layout:
+          type: verticalBox
+          spacing: 0
+
+      VerticalScrollBar
+        id: charBazarPickScrollBar
+        anchors.top: charBazarPickScroll.top
+        anchors.bottom: charBazarPickScroll.bottom
+        anchors.right: charBazarPickScroll.right
+        margin-right: 2
+        step: 64
+        pixels-scroll: true
+
+      Label
+        id: charBazarMyOffersTitle
+        anchors.top: charBazarPickScroll.bottom
+        anchors.left: parent.left
+        margin-top: 10
+        height: 16
+        font: terminus-14px-bold
+        color: #ffd700
+        text: "Seus anuncios de personagem"
+
+      ScrollablePanel
+        id: charBazarMyOffersScroll
+        anchors.top: charBazarMyOffersTitle.bottom
+        anchors.left: parent.left
+        anchors.right: parent.right
+        anchors.bottom: parent.bottom
+        margin-top: 6
+        padding-right: 18
+        vertical-scrollbar: charBazarMyOffersScrollBar
+        layout:
+          type: verticalBox
+          spacing: 0
+
+      VerticalScrollBar
+        id: charBazarMyOffersScrollBar
+        anchors.top: charBazarMyOffersScroll.top
+        anchors.bottom: charBazarMyOffersScroll.bottom
+        anchors.right: charBazarMyOffersScroll.right
+        margin-right: 2
+        step: 64
+        pixels-scroll: true
+
+    // -- Historico --
+    Panel
+      id: charBazarHistorySubPanel
+      anchors.top: charBazarBuyModeButton.bottom
+      anchors.left: parent.left
+      anchors.right: parent.right
+      anchors.bottom: parent.bottom
+      margin-top: 6
+      phantom: true
+      visible: false
+
+      ScrollablePanel
+        id: charBazarHistoryScroll
+        anchors.fill: parent
+        padding-right: 18
+        vertical-scrollbar: charBazarHistoryScrollBar
+        layout:
+          type: verticalBox
+          spacing: 0
+
+      VerticalScrollBar
+        id: charBazarHistoryScrollBar
+        anchors.top: charBazarHistoryScroll.top
+        anchors.bottom: charBazarHistoryScroll.bottom
+        anchors.right: charBazarHistoryScroll.right
+        margin-right: 2
+        step: 44
+        pixels-scroll: true
+
+    // -- Compras --
+    Panel
+      id: charBazarPurchasesSubPanel
+      anchors.top: charBazarBuyModeButton.bottom
+      anchors.left: parent.left
+      anchors.right: parent.right
+      anchors.bottom: parent.bottom
+      margin-top: 6
+      phantom: true
+      visible: false
+
+      ScrollablePanel
+        id: charBazarPurchasesScroll
+        anchors.fill: parent
+        padding-right: 18
+        vertical-scrollbar: charBazarPurchasesScrollBar
+        layout:
+          type: verticalBox
+          spacing: 0
+
+      VerticalScrollBar
+        id: charBazarPurchasesScrollBar
+        anchors.top: charBazarPurchasesScroll.top
+        anchors.bottom: charBazarPurchasesScroll.bottom
+        anchors.right: charBazarPurchasesScroll.right
+        margin-right: 2
+        step: 44
+        pixels-scroll: true
+
+    // -- Pagamentos --
+    Panel
+      id: charBazarPaymentsSubPanel
+      anchors.top: charBazarBuyModeButton.bottom
+      anchors.left: parent.left
+      anchors.right: parent.right
+      anchors.bottom: parent.bottom
+      margin-top: 6
+      phantom: true
+      visible: false
+
+      ScrollablePanel
+        id: charBazarPaymentsScroll
+        anchors.fill: parent
+        padding-right: 18
+        vertical-scrollbar: charBazarPaymentsScrollBar
+        layout:
+          type: verticalBox
+          spacing: 0
+
+      VerticalScrollBar
+        id: charBazarPaymentsScrollBar
+        anchors.top: charBazarPaymentsScroll.top
+        anchors.bottom: charBazarPaymentsScroll.bottom
+        anchors.right: charBazarPaymentsScroll.right
+        margin-right: 2
+        step: 44
+        pixels-scroll: true
+
+  // ── Footer de aviso (fixo, aparece em todas as abas) ──────────────
+  Panel
+    id: footerInfo
+    anchors.left: parent.left
+    anchors.right: parent.right
+    anchors.bottom: parent.bottom
+    margin-left: 6
+    margin-right: 6
+    margin-bottom: 6
+    height: 42
+    image-source: /images/ui/panel_side
+    image-border: 6
+    phantom: false
+
+    Label
+      id: footerInfoLabel
+      anchors.fill: parent
+      margin-left: 10
+      margin-right: 10
+      text-align: center
+      text-wrap: true
+      font: verdana-11px-rounded
+      color: #ffaa55
+      text: "Mais de 2 QR Codes abertos sem pagar em 10 minutos ou 5 QR Codes gerados sem pagar em 1h geram 24h de bloqueio. So gere QR Codes de itens/personagens que voce vai realmente pagar pra nao ser bloqueado."
+
+
+  // ── Overlay que bloqueia clique nos elementos de tras enquanto o popup esta aberto ──
+  Panel
+    id: howItWorksOverlay
+    anchors.fill: parent
+    background-color: #000000
+    opacity: 0.55
+    visible: false
+    phantom: false
+    focusable: false
+
+  // ── Popup explicativo (aparece toda vez que abre a janela) ──────
+  Panel
+    id: howItWorksPopup
+    anchors.centerIn: parent
+    size: 420 440
+    image-source: /images/ui/window
+    image-border: 6
+    image-border-top: 27
+    visible: false
+    padding: 16
+
+    Label
+      id: howItWorksTitle
+      anchors.top: parent.top
+      anchors.left: parent.left
+      anchors.right: parent.right
+      margin-top: 6
+      height: 20
+      text-align: center
+      font: terminus-14px-bold
+      color: #ffd700
+      text: "Como funciona o PIX Market"
+
+    Label
+      id: howItWorksText
+      anchors.top: howItWorksTitle.bottom
+      anchors.left: parent.left
+      anchors.right: parent.right
+      margin-top: 12
+      height: 320
+      text-align: left
+      text-wrap: true
+      font: verdana-11px-rounded
+      color: #e0e0e0
+      text: "- ! PRA PODER SER UM VENDEDOR !  E necessario ter uma conta no Mercado Pago e autorizar a API a fazer pagamentos pra sua conta.\n\n- Existe uma TAXA DE 15% EM CADA VENDA, cobrada pela API de terceiros.\n\n- Se voce tiver cap/espaco livre na BP o item comprado sera entregue na sua BP, se nao tiver cap/espaco entao o item vai pro seu depot da HOMETOWN. \n\n- O pagamento e automatico: o item e entregue na hora apos a confirmacao, e o valor cai automaticamente na conta Mercado Pago do vendedor.\n\n- Maximo de 2 ofertas diarias por jogador.\n\n- Somente players em mainland conseguem usar o sistema.\n\n- Gerar mais de 2 QR Codes sem pagar em 30 minutos gera 24h de bloqueio. So gere cobrancas que voce for realmente pagar.\n\n- O comprador tem 10 minutos para pagar o qr code gerado ou item voltara para as ofertas caso nao pague, se nao pagar por 2 vezes sera bloqueado."
+
+    Button
+      id: howItWorksCloseButton
+      anchors.bottom: parent.bottom
+      anchors.horizontalCenter: parent.horizontalCenter
+      margin-bottom: 10
+      width: 200
+      height: 30
+      font: almendra-14px
+      color: #0fa958
+      text: Li e concordo
+
+  // ── Confirmation popup (usado pra compra E pra "conectar conta") ──────
+  Panel
+    id: buyConfirmPopup
+    anchors.centerIn: parent
+    size: 320 150
+    image-source: /images/ui/window
+    image-border: 6
+    image-border-top: 27
+    visible: false
+    padding: 14
+
+    Label
+      id: buyConfirmText
+      anchors.top: parent.top
+      anchors.left: parent.left
+      anchors.right: parent.right
+      margin-top: 20
+      height: 60
+      text-align: center
+      text-wrap: true
+      font: verdana-11px-rounded
+      color: #ffffff
+      text: ""
+
+    Button
+      id: buyConfirmYesButton
+      anchors.bottom: parent.bottom
+      anchors.right: parent.horizontalCenter
+      margin-bottom: 16
+      margin-right: 8
+      width: 100
+      height: 26
+      text: Sim
+
+    Button
+      id: buyConfirmNoButton
+      anchors.bottom: parent.bottom
+      anchors.left: parent.horizontalCenter
+      margin-bottom: 16
+      margin-left: 8
+      width: 100
+      height: 26
+      text: Nao

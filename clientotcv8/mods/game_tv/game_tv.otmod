@@ -1,0 +1,11 @@
+Module
+  name: game_tv
+  description: Live cast TV window
+  author: My Project
+  sandboxed: false
+  autoload: true
+  scripts: [ game_tv ]
+  @onLoad: init()
+  @onUnload: terminate()
+  dependencies:
+    - game_interface

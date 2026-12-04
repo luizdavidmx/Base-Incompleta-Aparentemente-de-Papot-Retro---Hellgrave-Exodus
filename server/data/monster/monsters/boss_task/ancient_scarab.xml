@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<monster name="Alfa Ancient Scarab" nameDescription="an alfa ancient scarab" race="venom" experience="3600" speed="230">
+	<health now="1750" max="1750"/>
+	<look type="636" corpse="6021"/>
+	<targetchange interval="2000" chance="10"/>
+	<flags>
+		<flag summonable="0"/>
+		<flag attackable="1"/>
+		<flag hostile="1"/>
+		<flag illusionable="0"/>
+		<flag convinceable="0"/>
+		<flag pushable="0"/>
+		<flag canpushitems="1"/>
+		<flag canpushcreatures="1"/>
+		<flag targetdistance="1"/>
+		<flag staticattack="80"/>
+		<flag runonhealth="0"/>
+		<flag canwalkonenergy="0"/>
+		<flag canwalkonfire="0"/>
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" skill="30" attack="142" poison="100"/>
+		<attack name="poison" interval="2000" chance="14" range="7" min="-20" max="-182">
+			<attribute key="shootEffect" value="poison"/>
+			<attribute key="areaEffect" value="poison"/>
+		</attack>
+		<attack name="speed" interval="2000" chance="14" range="7" speedchange="-400" duration="25000">
+			<attribute key="areaEffect" value="redshimmer"/>
+		</attack>
+		<attack name="poisoncondition" interval="2000" chance="14" radius="5" target="0" min="-594" max="-729">
+			<attribute key="areaEffect" value="poison"/>
+		</attack>
+	</attacks>
+	<defenses armor="25" defense="23">
+		<defense name="speed" interval="2000" chance="8" speedchange="380" duration="9000">
+			<attribute key="areaEffect" value="redshimmer"/>
+		</defense>
+	</defenses>
+	<elements>
+		<element firePercent="30"/>
+		<element energyPercent="-10"/>
+		<element physicalPercent="-20"/>
+		<element deathPercent="-15"/>
+	</elements>
+	<immunities>
+		<immunity ice="1"/>
+		<immunity earth="1"/>
+		<immunity invisible="1"/>
+	</immunities>
+	<summons maxSummons="3">
+		<summon name="Larva" interval="2000" chance="10"/>
+	</summons>
+	<loot>
+		<item id="1987" chance="100000">
+			<!-- bag  -->
+			<inside>
+				<item id="2142" chance="5000"/>
+				<!-- ancient amulet -->
+				<item id="2135" chance="2500"/>
+				<!-- scarab amulet -->
+				<item id="2440" chance="1500"/>
+				<!-- daramanian waraxe :: Def 15 :: Atk 39 -->
+				<item id="2540" chance="2500"/>
+				<!-- scarab shield :: Def 25 -->
+				<item id="28454" chance="50000"/>
+				<!-- traditional sai -->
+			</inside>
+		</item>
+		<item id="2463" chance="50000"/>
+		<!-- plate armor :: Arm 10 -->
+		<item id="2159" countmax="1" chance="5000"/>
+		<!-- scarab coin -->
+		<item id="2159" countmax="2" chance="25000"/>
+		<!-- scarab coin -->
+		<item id="2162" chance="54500"/>
+		<!-- magic lightwand -->
+		<item id="2150" countmax="30" chance="50000"/>
+		<!-- small amethyst -->
+		<item id="2149" countmax="30" chance="50000"/>
+		<!-- small emerald -->
+		<item id="2148" countmax="100" chance="100000"/>
+		<!-- gold coin (cap) -->
+		<item id="2148" countmax="66" chance="100000"/>
+		<!-- gold coin (cap) -->
+		<item id="2148" countmax="22" chance="100000"/>
+		<!-- gold coin (cap) -->
+	</loot>
+</monster>

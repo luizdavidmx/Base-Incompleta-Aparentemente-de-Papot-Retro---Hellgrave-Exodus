@@ -1,0 +1,250 @@
+MainWindow
+  id: simpleTransferWindow
+  text: Transferir Raridade
+  font: almendra-14px
+  size: 460 400
+  image-source: /images/ui/window
+  image-border-left: 100
+  image-border-right: 100
+  image-border-top: 50
+  image-border-bottom: 50
+  draggable: true
+
+  Label
+    id: transferTitleLabel
+    anchors.top: parent.top
+    anchors.horizontalCenter: parent.horizontalCenter
+    margin-top: 8
+    width: 400
+    height: 18
+    text-align: center
+    font: terminus-14px-bold
+    color: #ffd700
+    text: "Transferir Raridade"
+
+  Label
+    id: transferInfoLabel
+    anchors.top: prev.bottom
+    anchors.horizontalCenter: parent.horizontalCenter
+    margin-top: 6
+    width: 400
+    height: 48
+    text-align: center
+    text-wrap: true
+    font: almendra-14px
+    color: #aaaaaa
+    text: "Arraste um item Legendary no slot esquerdo, e o item que vai RECEBER a raridade no slot direito (precisa ter raridade menor que Legendary). Custo: 4.300.000 gold."
+
+  // ── Slot esquerdo (item COM raridade Legendary, perde a raridade) ───────
+  Panel
+    id: transferLeftWrapper
+    anchors.top: transferInfoLabel.bottom
+    anchors.right: parent.horizontalCenter
+    margin-top: 16
+    margin-right: 30
+    width: 90
+    height: 140
+    phantom: false
+    focusable: false
+
+    Label
+      id: transferLeftCaption
+      anchors.top: parent.top
+      anchors.horizontalCenter: parent.horizontalCenter
+      width: 90
+      height: 16
+      text-align: center
+      font: almendra-14px
+      color: #ffd700
+      text: "Item Legendary"
+
+    Panel
+      id: transferLeftSlot
+      anchors.top: transferLeftCaption.bottom
+      anchors.horizontalCenter: parent.horizontalCenter
+      margin-top: 6
+      size: 60 60
+      image-source: /images/ui/item-blessed
+      image-border: 6
+      phantom: false
+      focusable: true
+
+      UIItem
+        id: transferLeftItem
+        anchors.centerIn: parent
+        size: 44 44
+        focusable: false
+        phantom: false
+        visible: true
+
+    Label
+      id: transferLeftLabel
+      anchors.top: transferLeftSlot.bottom
+      anchors.horizontalCenter: parent.horizontalCenter
+      margin-top: 4
+      width: 90
+      height: 26
+      text-align: center
+      text-wrap: true
+      font: almendra-14px
+      color: #cccccc
+      text: ""
+
+    Button
+      id: transferRemoveLeftButton
+      anchors.top: transferLeftLabel.bottom
+      anchors.horizontalCenter: parent.horizontalCenter
+      margin-top: 4
+      width: 70
+      height: 20
+      font: almendra-14px
+      text: Remover
+      visible: false
+
+  // ── Slot direito (item que VAI RECEBER a raridade Legendary) ────────────
+  Panel
+    id: transferRightWrapper
+    anchors.top: transferInfoLabel.bottom
+    anchors.left: parent.horizontalCenter
+    margin-top: 16
+    margin-left: 30
+    width: 90
+    height: 140
+    phantom: false
+    focusable: false
+
+    Label
+      id: transferRightCaption
+      anchors.top: parent.top
+      anchors.horizontalCenter: parent.horizontalCenter
+      width: 90
+      height: 16
+      text-align: center
+      font: almendra-14px
+      color: #aaaaaa
+      text: "Vai Receber"
+
+    Panel
+      id: transferRightSlot
+      anchors.top: transferRightCaption.bottom
+      anchors.horizontalCenter: parent.horizontalCenter
+      margin-top: 6
+      size: 60 60
+      image-source: /images/ui/item-blessed
+      image-border: 6
+      phantom: false
+      focusable: true
+
+      UIItem
+        id: transferRightItem
+        anchors.centerIn: parent
+        size: 44 44
+        focusable: false
+        phantom: false
+        visible: true
+
+    Label
+      id: transferRightLabel
+      anchors.top: transferRightSlot.bottom
+      anchors.horizontalCenter: parent.horizontalCenter
+      margin-top: 4
+      width: 90
+      height: 26
+      text-align: center
+      text-wrap: true
+      font: almendra-14px
+      color: #cccccc
+      text: ""
+
+    Button
+      id: transferRemoveRightButton
+      anchors.top: transferRightLabel.bottom
+      anchors.horizontalCenter: parent.horizontalCenter
+      margin-top: 4
+      width: 70
+      height: 20
+      font: almendra-14px
+      text: Remover
+      visible: false
+
+  // seta central indicando a direcao da transferencia (so decorativo) -
+  // ancorada só em relação a widgets do MESMO nivel/parent (nunca
+  // atravessando pra dentro de transferLeftWrapper), pra recalcular junto
+  // com a janela sem nenhum delay/desalinhamento durante o arrasto.
+  Label
+    id: transferArrowLabel
+    anchors.top: transferInfoLabel.bottom
+    anchors.horizontalCenter: parent.horizontalCenter
+    margin-top: 68
+    width: 30
+    height: 20
+    text-align: center
+    font: terminus-14px-bold
+    color: #ffd700
+    text: "->"
+
+  Button
+    id: transferCloseButton
+    anchors.bottom: parent.bottom
+    anchors.horizontalCenter: parent.horizontalCenter
+    margin-bottom: 16
+    width: 110
+    height: 26
+    font: almendra-14px
+    text: Fechar
+
+  Button
+    id: transferConfirmButton
+    anchors.bottom: transferCloseButton.top
+    anchors.horizontalCenter: parent.horizontalCenter
+    margin-bottom: 10
+    width: 190
+    height: 28
+    font: almendra-14px
+    text: Transferir Raridade
+    enabled: false
+
+  // ── Popup de confirmacao (mesmo padrao usado no Rarity Market) ──────────
+  Panel
+    id: transferConfirmPopup
+    anchors.centerIn: parent
+    size: 340 150
+    image-source: /images/ui/window
+    image-border: 6
+    image-border-top: 27
+    visible: false
+    padding: 14
+    always-on-top: true
+
+    Label
+      id: transferConfirmText
+      anchors.top: parent.top
+      anchors.left: parent.left
+      anchors.right: parent.right
+      margin-top: 20
+      height: 60
+      text-align: center
+      text-wrap: true
+      font: almendra-14px
+      color: #ffffff
+      text: "Voce quer mesmo pagar 4.300.000 gold para transferir a raridade de seu item?"
+
+    Button
+      id: transferConfirmYesButton
+      anchors.bottom: parent.bottom
+      anchors.right: parent.horizontalCenter
+      margin-bottom: 16
+      margin-right: 8
+      width: 100
+      height: 26
+      text: Yes
+
+    Button
+      id: transferConfirmNoButton
+      anchors.bottom: parent.bottom
+      anchors.left: parent.horizontalCenter
+      margin-bottom: 16
+      margin-left: 8
+      width: 100
+      height: 26
+      text: No

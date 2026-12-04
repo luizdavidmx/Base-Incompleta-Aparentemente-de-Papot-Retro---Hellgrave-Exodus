@@ -1,0 +1,118 @@
+MainWindow
+  id: paymentWindow
+  size: 300 430
+  text: Formas de pagamento
+
+  UIWindow
+    id: paymentImage
+    size: 80 80
+    anchors.horizontalCenter: parent.horizontalCenter
+    anchors.top: parent.top
+    margin-top: 10
+    draggable: false
+
+  Panel
+    id: pointsPreviewPanel
+    size: 270 32
+    anchors.horizontalCenter: parent.horizontalCenter
+    anchors.top: paymentImage.bottom
+    margin-top: 12
+
+    UIWidget
+      id: pointsPreviewIcon
+      size: 24 24
+      anchors.left: parent.left
+      anchors.verticalCenter: parent.verticalCenter
+      margin-left: 65
+      margin-top: -5
+      image-source: /mods/game_store/images/store-coin-default.png
+
+    Label
+      id: pointsPreviewLabel
+      size: 220 24
+      text: 10 Premium Points
+      anchors.left: pointsPreviewIcon.right
+      anchors.verticalCenter: parent.verticalCenter
+      margin-left: 1
+      color: #ffd77a
+      font: verdana-11px-rounded
+
+  MenuLabel
+    id: valorLabel
+    !text: tr("Valor:")
+    anchors.horizontalCenter: parent.horizontalCenter
+    anchors.top: pointsPreviewPanel.bottom
+    margin-top: 8
+    color: #00db0c
+
+  TextEdit
+    id: valorSpinBox
+    size: 100 25
+    anchors.horizontalCenter: parent.horizontalCenter
+    anchors.top: valorLabel.bottom
+    margin-top: 1
+    text: 1
+    numeric: true
+    maxLength: 5
+    @onTextChange: updatePremiumPointsPreview()
+    @onTextEdit: updatePremiumPointsPreview()
+    @onKeyPress: scheduleEvent(function() updatePremiumPointsPreview() end, 1)
+
+  MenuLabel
+    id: paymentMethodLabel
+    !text: tr("Escolha o metodo de pagamento:")
+    anchors.horizontalCenter: parent.horizontalCenter
+    anchors.top: valorSpinBox.bottom
+    margin-top: 15
+    color: #00db0c
+
+  ComboBox
+    id: paymentMethodComboBox
+    size: 200 25
+    anchors.horizontalCenter: parent.horizontalCenter
+    anchors.top: paymentMethodLabel.bottom
+    margin-top: 5
+
+  MenuLabel
+    id: currencyLabel
+    !text: tr("Escolha a moeda:")
+    anchors.horizontalCenter: parent.horizontalCenter
+    anchors.top: paymentMethodComboBox.bottom
+    margin-top: 15
+    color: #00db0c
+
+  ComboBox
+    id: currencyComboBox
+    size: 200 25
+    anchors.horizontalCenter: parent.horizontalCenter
+    anchors.top: currencyLabel.bottom
+    margin-top: 5
+
+  Button
+    id: cancelarButton
+    size: 100 30
+    !text: tr("CANCELAR")
+    anchors.left: parent.left
+    anchors.top: currencyComboBox.bottom
+    margin-top: 20
+    margin-left: 20
+    @onClick: cancelDonate()
+
+  Button
+    id: confirmarButton
+    size: 100 30
+    !text: tr("CONFIRMAR")
+    anchors.right: parent.right
+    anchors.top: currencyComboBox.bottom
+    margin-top: 20
+    margin-right: 20
+    @onClick: sendDonate()
+
+  Button
+    id: historyButton
+    size: 100 30
+    !text: tr("HISTORICO")
+    anchors.horizontalCenter: parent.horizontalCenter
+    anchors.top: cancelarButton.bottom
+    margin-top: 15
+    @onClick: fetchTransactionHistory()

@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<monster name="Alfa Larva" nameDescription="an alfa larva" race="venom" experience="220" speed="170" manacost="355">
+	<health now="123" max="123"/>
+	<look type="651" corpse="6023"/>
+	<targetchange interval="2000" chance="0"/>
+	<flags>
+		<flag summonable="1"/>
+		<flag attackable="1"/>
+		<flag hostile="1"/>
+		<flag illusionable="1"/>
+		<flag convinceable="0"/>
+		<flag pushable="1"/>
+		<flag canpushitems="0"/>
+		<flag canpushcreatures="0"/>
+		<flag targetdistance="1"/>
+		<flag staticattack="90"/>
+		<flag runonhealth="0"/>
+		<flag canwalkonenergy="0"/>
+		<flag canwalkonfire="0"/>
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" skill="30" attack="27" poison="15"/>
+	</attacks>
+	<defenses armor="4" defense="8"/>
+	<immunities>
+		<immunity physical="0"/>
+		<immunity energy="0"/>
+		<immunity fire="0"/>
+		<immunity poison="1"/>
+		<immunity lifedrain="0"/>
+		<immunity paralyze="1"/>
+		<immunity outfit="0"/>
+		<immunity drunk="0"/>
+		<immunity invisible="0"/>
+	</immunities>
+	<loot>
+		<item id="2666" chance="100000"/>
+		<!-- meat (era 30000, x5 estourou 150000, cap 100000) -->
+		<item id="2148" countmax="100" chance="100000"/>
+		<!-- gold coin (era 35000, x5 estourou 175000, cap 100000) -->
+		<item id="2149" countmax="1" chance="80000"/>
+		<!-- small emerald -->
+	</loot>
+</monster>

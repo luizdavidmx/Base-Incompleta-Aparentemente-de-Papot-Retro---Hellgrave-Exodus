@@ -1,0 +1,73 @@
+<monster name="Blightburn Dwarf Soldier" nameDescription="a dwarf soldier" race="blood" experience="105" speed="190" skull="white">
+  <health now="203" max="203" />
+  <look type="71" corpse="6014" />
+  <targetchange interval="4000" chance="0" />
+
+  <flags>
+    <flag summonable="0" />
+    <flag convinceable="0" />
+    <flag attackable="1" />
+    <flag hostile="1" />
+    <flag illusionable="1" />
+    <flag pushable="0" />
+    <flag canpushitems="1" />
+    <flag canpushcreatures="0" />
+    <flag targetdistance="1" />
+    <flag staticattack="90" />
+    <flag runonhealth="0" />
+    <flag canwalkonenergy="0" />
+    <flag canwalkonfire="0" />
+    <flag canwalkonpoison="0" />
+  </flags>
+
+  <attacks>
+    <attack name="melee" interval="2000" skill="50" attack="26" />
+    <attack name="physical" interval="2000" chance="20" range="7" min="-2" max="-60">
+      <attribute key="shootEffect" value="bolt" />
+    </attack>
+  </attacks>
+
+  <defenses armor="9" defense="20" />
+
+  <immunities>
+    <immunity physical="0" />
+    <immunity energy="0" />
+    <immunity fire="0" />
+    <immunity poison="1" />
+    <immunity lifedrain="0" />
+    <immunity paralyze="0" />
+    <immunity outfit="0" />
+    <immunity drunk="0" />
+    <immunity invisible="0" />
+  </immunities>
+
+  <voices interval="5000" chance="10">
+    <voice sentence="Hail Durin!" />
+  </voices>
+
+  <loot>
+    <item id="1987" chance="58500">
+      <inside>
+        <item id="2455" chance="2630" />
+        <item id="2378" chance="3680" />
+        <item id="2208" chance="84" />
+        <item id="2525" chance="2100" />
+        <item id="2481" chance="9450" />
+      </inside>
+    </item>
+
+    <item id="2464" chance="7350" />
+    <item id="2787" countmax="3" chance="68300" />
+    <item id="2554" chance="8400" />
+    <item id="2543" countmax="8" chance="68300" />
+    <item id="2148" countmax="19" chance="33800" />
+    
+  		<item id="28377" countmax="1" chance="500" /> <!-- BAU COMUM -->
+      <item id="28379" countmax="1" chance="300" /> <!-- CHAVE COMUM -->
+      <item id="26430" countmax="1" chance="3000" /> <!-- CRAFT GEM -->
+      <item id="2152" countmax="2" chance="100000" /> <!-- ATÉ 1K DE GOLD -->
+	</loot>
+  <script>
+        <event name="BossAutoRemove"/>
+    </script>
+</monster>

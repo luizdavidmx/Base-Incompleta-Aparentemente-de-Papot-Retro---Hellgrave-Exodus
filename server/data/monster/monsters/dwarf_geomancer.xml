@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<monster name="Dwarf Geomancer" nameDescription="a dwarf geomancer" race="blood" experience="265" speed="220">
+	<health now="380" max="380"/>
+	<look type="66" corpse="6015"/>
+	<targetchange interval="2000" chance="50"/>
+	<flags>
+		<flag summonable="0"/>
+		<flag attackable="1"/>
+		<flag hostile="1"/>
+		<flag illusionable="1"/>
+		<flag convinceable="0"/>
+		<flag pushable="0"/>
+		<flag canpushitems="1"/>
+		<flag canpushcreatures="1"/>
+		<flag targetdistance="4"/>
+		<flag staticattack="70"/>
+		<flag runonhealth="150"/>
+		<flag canwalkonenergy="0"/>
+		<flag canwalkonpoison="0"/>
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" skill="55" attack="34"/>
+		<attack name="physical" interval="2000" chance="34" range="7" min="-1" max="-105">
+			<attribute key="shootEffect" value="largerock"/>
+		</attack>
+		<attack name="manadrain" interval="2000" chance="25" range="7" min="-50" max="-80"/>
+	</attacks>
+	<defenses armor="18" defense="39">
+		<defense name="healing" interval="2000" chance="50" min="75" max="125">
+			<attribute key="areaEffect" value="blueshimmer"/>
+		</defense>
+	</defenses>
+	<immunities>
+		<immunity physical="0"/>
+		<immunity energy="0"/>
+		<immunity fire="1"/>
+		<immunity poison="1"/>
+		<immunity lifedrain="0"/>
+		<immunity paralyze="0"/>
+		<immunity outfit="1"/>
+		<immunity drunk="1"/>
+		<immunity invisible="1"/>
+	</immunities>
+	<voices interval="5000" chance="10">
+		<voice sentence="Hail Durin!"/>
+		<voice sentence="Earth is the strongest element."/>
+		<voice sentence="Dust to dust."/>
+	</voices>
+	<loot>
+		<item id="1987" chance="100000">
+			<!-- bag -->
+			<inside>
+				<item id="2162" chance="12000"/>
+				<!-- magic lightwand -->
+				<item id="2146" countmax="1" chance="100"/>
+				<!-- small sapphire -->
+				<item id="2175" chance="400"/>
+				<!-- spellbook :: Def 14 -->
+				<item id="2481" chance="8000"/>
+				<!-- soldier helmet -->
+				<item id="2423" chance="1000"/>
+				<!-- clerical mace -->
+			</inside>
+		</item>
+		<item id="2468" chance="20000"/>
+		<!-- studded legs -->
+		<item id="2238" chance="40000"/>
+		<!-- leather boots -->
+		<item id="1987" chance="50000"/>
+		<!-- bag -->
+		<item id="2787" countmax="2" chance="60000"/>
+		<!-- white mushroom -->
+		<item id="2673" countmax="2" chance="18000"/>
+		<!-- pear -->
+		<item id="2260" chance="10000"/>
+		<!-- blank rune -->
+		<item id="2213" chance="300"/>
+		<!-- dwarven ring -->
+		<item id="2148" countmax="30" chance="70000"/>
+		<!-- gold coin -->
+	</loot>
+</monster>

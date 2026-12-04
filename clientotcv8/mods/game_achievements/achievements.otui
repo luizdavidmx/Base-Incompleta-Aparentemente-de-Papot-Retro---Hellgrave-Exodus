@@ -1,0 +1,328 @@
+AchievementCategoryButton < UIButton
+  height: 22
+  font: verdana-11px-antialised
+  color: #c8c8c8
+  text-align: left
+  text-offset: 8 2
+  image-source:
+  background-color: #00000000
+  change-cursor-image: true
+  cursor: pointer
+
+  $hover:
+    background-color: #ffffff18
+    color: #ffffff
+
+  $pressed:
+    background-color: #6a5a3a
+    text-offset: 9 3
+
+  $on:
+    background-color: #6a5a3a
+    color: #ffe6a0
+
+AchievementListRow < UIWidget
+  height: 32
+  focusable: true
+  background-color: #4a4a4a
+
+  $hover:
+    background-color: #585858
+
+  $focus:
+    background-color: #6a5a3a
+
+  Label
+    id: titleLabel
+    anchors.left: parent.left
+    anchors.right: percentLabel.left
+    anchors.verticalCenter: parent.verticalCenter
+    margin-left: 10
+    margin-right: 4
+    font: verdana-11px-antialised
+    color: #e6e6e6
+    text-align: left
+
+  Label
+    id: percentLabel
+    anchors.right: arrow.left
+    anchors.verticalCenter: parent.verticalCenter
+    width: 48
+    margin-right: 2
+    font: verdana-11px-antialised
+    color: #aaaaaa
+    text-align: right
+
+  UIWidget
+    id: arrow
+    size: 10 12
+    anchors.right: parent.right
+    anchors.verticalCenter: parent.verticalCenter
+    margin-right: 8
+    image-source: /images/game/console/rightarrow
+    image-smooth: false
+    opacity: 0.7
+
+MainWindow
+  id: achievementsWindow
+  size: 580 500
+  !text: tr('Achievements')
+  @onEscape: modules.game_achievements.toggle()
+
+  Panel
+    id: headerPanel
+    anchors.top: parent.top
+    anchors.left: parent.left
+    anchors.right: parent.right
+    height: 20
+
+    Label
+      id: headerLabel
+      text: Select an achievement
+      anchors.left: parent.left
+      anchors.verticalCenter: parent.verticalCenter
+      font: verdana-11px-antialised
+      color: #dcdcdc
+
+    Label
+      id: summaryLabel
+      text: 0 / 0 unlocked
+      anchors.right: parent.right
+      anchors.verticalCenter: parent.verticalCenter
+      width: 180
+      font: verdana-11px-antialised
+      color: #aaaaaa
+      text-align: right
+
+  TextEdit
+    id: searchEdit
+    anchors.top: headerPanel.bottom
+    anchors.left: parent.left
+    anchors.right: parent.right
+    margin-top: 6
+    height: 22
+    font: verdana-11px-antialised
+    placeholder: Search...
+
+  Panel
+    id: categoryPanel
+    anchors.top: searchEdit.bottom
+    anchors.left: parent.left
+    anchors.bottom: detailPanel.top
+    margin-top: 6
+    margin-bottom: 6
+    width: 128
+    image-source: /images/ui/3pixel_frame_borderimage
+    image-border: 5
+    padding: 6
+    layout:
+      type: verticalBox
+      spacing: 1
+
+    AchievementCategoryButton
+      id: catAll
+      text: All
+      &cat: all
+
+    AchievementCategoryButton
+      id: statusProgress
+      text: In Progress
+      &cat: progress
+
+    AchievementCategoryButton
+      id: statusDone
+      text: Completed
+      &cat: done
+
+    AchievementCategoryButton
+      id: catKills
+      text: Kills
+      &cat: kills
+
+    AchievementCategoryButton
+      id: catDonations
+      text: Donations
+      &cat: donations
+
+    AchievementCategoryButton
+      id: catLevel
+      text: Level
+      &cat: level
+
+    AchievementCategoryButton
+      id: catQuests
+      text: Quests
+      &cat: quests
+
+    AchievementCategoryButton
+      id: catCraft
+      text: Craft
+      &cat: craft
+
+    AchievementCategoryButton
+      id: catTasks
+      text: Tasks
+      &cat: tasks
+
+    AchievementCategoryButton
+      id: catSpecial
+      text: PK Monsters
+      &cat: special
+
+    AchievementCategoryButton
+      id: catNpc
+      text: NPC
+      &cat: trading
+
+    AchievementCategoryButton
+      id: catTitles
+      text: Titles
+      &cat: titles
+
+  Panel
+    id: listPanel
+    anchors.top: searchEdit.bottom
+    anchors.left: parent.left
+    anchors.right: parent.right
+    anchors.bottom: detailPanel.top
+    margin-top: 6
+    margin-bottom: 6
+    margin-left: 136
+    image-source: /images/ui/3pixel_frame_borderimage
+    image-border: 5
+
+    Label
+      id: listTitle
+      text: Achievements
+      anchors.top: parent.top
+      anchors.left: parent.left
+      margin-top: 6
+      margin-left: 8
+      font: verdana-11px-antialised
+      color: #d0d0d0
+
+    ScrollablePanel
+      id: achievementsScroll
+      anchors.top: listTitle.bottom
+      anchors.left: parent.left
+      anchors.right: parent.right
+      anchors.bottom: parent.bottom
+      margin-top: 4
+      margin-left: 4
+      margin-right: 16
+      margin-bottom: 4
+      vertical-scrollbar: achievementsScrollBar
+      layout:
+        type: verticalBox
+        spacing: 1
+
+    VerticalScrollBar
+      id: achievementsScrollBar
+      anchors.top: achievementsScroll.top
+      anchors.bottom: achievementsScroll.bottom
+      anchors.right: parent.right
+      margin-right: 2
+      step: 32
+      pixels-scroll: true
+
+  Panel
+    id: detailPanel
+    anchors.left: parent.left
+    anchors.right: parent.right
+    anchors.bottom: bottomSep.top
+    margin-bottom: 8
+    height: 86
+    image-source: /images/ui/3pixel_frame_borderimage
+    image-border: 5
+
+    Label
+      id: detailTitle
+      text: Choose an achievement
+      anchors.top: parent.top
+      anchors.left: parent.left
+      anchors.right: parent.right
+      margin-top: 6
+      margin-left: 8
+      margin-right: 8
+      font: verdana-11px-antialised
+      color: #ffd37a
+
+    Label
+      id: detailDesc
+      text:
+      anchors.top: detailTitle.bottom
+      anchors.left: parent.left
+      anchors.right: parent.right
+      margin-top: 2
+      margin-left: 8
+      margin-right: 8
+      font: verdana-11px-antialised
+      color: #c8c8c8
+      height: 16
+
+    UIWidget
+      id: progressBarBg
+      anchors.top: detailDesc.bottom
+      anchors.left: parent.left
+      anchors.right: parent.right
+      margin-top: 6
+      margin-left: 8
+      margin-right: 8
+      height: 12
+      background-color: #303030
+      border: 1 #111111
+
+      UIWidget
+        id: progressBarFill
+        anchors.left: parent.left
+        anchors.top: parent.top
+        anchors.bottom: parent.bottom
+        width: 1
+        background-color: #5599ff
+
+    Label
+      id: detailProgress
+      anchors.fill: progressBarBg
+      text-align: center
+      font: verdana-11px-antialised
+      color: #ffffff
+
+    Label
+      id: cooldownLabel
+      text:
+      anchors.top: progressBarBg.bottom
+      anchors.left: parent.left
+      anchors.right: parent.right
+      margin-top: 4
+      margin-left: 8
+      font: verdana-11px-antialised
+      color: #55ff88
+      height: 14
+
+  HorizontalSeparator
+    id: bottomSep
+    anchors.left: parent.left
+    anchors.right: parent.right
+    anchors.bottom: closeButton.top
+    margin-bottom: 8
+
+  Button
+    id: closeButton
+    !text: tr('Close')
+    font: cipsoftFont
+    anchors.right: parent.right
+    anchors.bottom: parent.bottom
+    color: #ffffff
+    size: 54 21
+    @onClick: modules.game_achievements.toggle()
+
+  Button
+    id: selectButton
+    !text: tr('Select')
+    font: cipsoftFont
+    anchors.right: closeButton.left
+    anchors.bottom: parent.bottom
+    margin-right: 6
+    color: #ffffff
+    size: 72 21
+    enabled: false

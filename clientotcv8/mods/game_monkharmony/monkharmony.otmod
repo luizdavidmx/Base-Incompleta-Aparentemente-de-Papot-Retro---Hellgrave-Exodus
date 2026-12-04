@@ -1,0 +1,11 @@
+Module
+  name: game_monkharmony
+  description: Monk Harmony
+  author: My Project
+  website: https://myproject.com.br/
+  sandboxed: true
+  autoload: true
+  autoload-priority: 1000
+  scripts: [ monkharmony ]
+  @onLoad: init()
+  @onUnload: terminate()

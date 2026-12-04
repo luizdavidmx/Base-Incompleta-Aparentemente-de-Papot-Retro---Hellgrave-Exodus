@@ -1,0 +1,56 @@
+MainWindow
+  id: transferWindow
+  size: 250 160
+  !text: 'Transfer Premium Points'
+  @onEscape: modules.game_store.cancelTransfer()
+
+  Label
+    !text: 'Enter the player name:'
+    anchors.top: parent.top
+    anchors.left: parent.left
+    anchors.right: parent.right
+    margin-top: 5
+    text-align: center
+
+  TextEdit
+    id: transferTarget
+    anchors.top: prev.bottom
+    anchors.left: parent.left
+    anchors.right: parent.right
+    margin-top: 5
+
+  Label
+    !text: 'Select amount to transfer:'
+    anchors.top: prev.bottom
+    anchors.left: parent.left
+    anchors.right: parent.right
+    margin-top: 5
+    text-align: center
+
+  TextEdit
+    id: transferAmount
+    anchors.top: prev.bottom
+    anchors.horizontalCenter: parent.horizontalCenter
+    margin-top: 5
+    size: 100 22
+    text: 1
+    numeric: true
+    max-length: 9
+    @onSetup: self:setValidCharacters('0123456789')
+
+
+  Button
+    anchors.bottom: parent.bottom
+    anchors.right: parent.right
+    !text: 'Confirm'
+    width: 64
+    margin-bottom: -2
+    @onClick: modules.game_store.confirmTransfer()
+
+  Button
+    anchors.bottom: parent.bottom
+    anchors.left: parent.left
+    !text: 'Cancel'
+    width: 64
+    margin-bottom: -2
+    @onClick: modules.game_store.cancelTransfer()

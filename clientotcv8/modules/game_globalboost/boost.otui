@@ -1,0 +1,4 @@
+UIWidget
+  id: boostWidgetBase
+  size: 60 75
+

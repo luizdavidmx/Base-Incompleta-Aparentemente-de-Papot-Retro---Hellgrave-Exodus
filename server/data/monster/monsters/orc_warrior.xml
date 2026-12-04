@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<monster name="Orc Warrior" nameDescription="an orc warrior" race="blood" experience="50" speed="190" manacost="360">
+	<health now="125" max="125"/>
+	<look type="7" corpse="5979"/>
+	<targetchange interval="4000" chance="0"/>
+	<flags>
+		<flag summonable="1"/>
+		<flag attackable="1"/>
+		<flag hostile="1"/>
+		<flag illusionable="1"/>
+		<flag convinceable="1"/>
+		<flag pushable="1"/>
+		<flag canpushitems="0"/>
+		<flag canpushcreatures="0"/>
+		<flag targetdistance="1"/>
+		<flag staticattack="90"/>
+		<flag runonhealth="10"/>
+		<flag canwalkonenergy="0"/>
+		<flag canwalkonfire="0"/>
+		<flag canwalkonpoison="0"/>
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" skill="46" attack="24"/>
+	</attacks>
+	<defenses armor="11" defense="17"/>
+	<immunities>
+		<immunity physical="0"/>
+		<immunity energy="0"/>
+		<immunity fire="0"/>
+		<immunity poison="0"/>
+		<immunity lifedrain="0"/>
+		<immunity paralyze="0"/>
+		<immunity outfit="0"/>
+		<immunity drunk="0"/>
+		<immunity invisible="0"/>
+	</immunities>
+	<voices interval="5000" chance="10">
+		<voice sentence="Grow truk grrrr."/>
+		<voice sentence="Trak grrrr brik."/>
+		<voice sentence="Alk!"/>
+	</voices>
+	<loot>
+		<item id="1987" chance="100000">
+			<!-- bag -->
+			<inside>
+				<item id="2530" chance="500"/>
+				<!-- copper shield :: Def 19 -->
+				<item id="2411" chance="100"/>
+				<!-- poison dagger :: Def 8 :: Atk 18 -->
+				<item id="2512" chance="18000"/>
+				<!-- wooden shield -->
+				<item id="2385" chance="50000"/>
+				<!-- sabre :: Def 10 :: Atk 12 -->
+			</inside>
+		</item>
+		<item id="2666" chance="15000"/>
+		<!-- meat -->
+		<item id="2464" chance="7500"/>
+		<!-- chain armor :: Arm 6 -->
+		<item id="2148" countmax="15" chance="65000"/>
+		<!-- gold coin -->
+		<item id="2007" chance="7000"/>
+		<!-- 7% bottle -->
+	</loot>
+</monster>

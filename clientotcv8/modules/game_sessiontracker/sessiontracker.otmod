@@ -1,0 +1,9 @@
+Module
+  name: game_sessiontracker
+  description: Keep tracking of you session gameplay
+  author: Kanohn
+  sandboxed: true
+  autoload: true
+  scripts: [ sessiontracker ]
+  @onLoad: init()
+  @onUnload: terminate()

@@ -1,0 +1,11 @@
+Module
+  name: game_hotkeys
+  description: Manage client hotkeys
+  author: andrefaramir, BeniS
+  website: https://myproject.com.br/
+  sandboxed: true
+  scripts: [ hotkeys_extra, hotkeys_manager ]
+  dependencies:
+    - client_profiles
+  @onLoad: init()
+  @onUnload: terminate()

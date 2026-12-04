@@ -1,0 +1,76 @@
+<monster name="Blightburn Merlkin" nameDescription="a blightburn merlkin" race="blood" experience="218" speed="210" skull="white">
+  <health now="353" max="353" />
+  <look type="117" corpse="6044" />
+  <targetchange interval="2000" chance="50" />
+
+  <flags>
+    <flag summonable="0" />
+    <flag convinceable="0" />
+    <flag attackable="1" />
+    <flag hostile="1" />
+    <flag illusionable="1" />
+    <flag pushable="0" />
+    <flag canpushitems="1" />
+    <flag canpushcreatures="0" />
+    <flag targetdistance="4" />
+    <flag staticattack="70" />
+    <flag runonhealth="0" />
+    <flag canwalkonenergy="0" />
+    <flag canwalkonfire="0" />
+    <flag canwalkonpoison="0" />
+  </flags>
+
+  <attacks>
+    <attack name="melee" interval="2000" skill="28" attack="17" />
+    <attack name="fire" interval="2000" chance="20" range="7" min="-2" max="-135">
+      <attribute key="shootEffect" value="fire" />
+      <attribute key="areaEffect" value="firearea" />
+    </attack>
+    <attack name="energy" interval="2000" chance="51" range="7" min="-23" max="-68">
+      <attribute key="shootEffect" value="energy" />
+      <attribute key="areaEffect" value="energy" />
+    </attack>
+    <attack name="poisonfield" interval="2000" chance="23" range="7" radius="1" target="1">
+      <attribute key="shootEffect" value="energy" />
+    </attack>
+  </attacks>
+
+  <defenses armor="16" defense="40">
+    <defense name="healing" interval="2000" chance="15" min="15" max="60">
+      <attribute key="areaEffect" value="blueshimmer" />
+    </defense>
+  </defenses>
+
+  <immunities>
+    <immunity physical="0" />
+    <immunity energy="0" />
+    <immunity fire="0" />
+    <immunity poison="0" />
+    <immunity lifedrain="0" />
+    <immunity paralyze="0" />
+    <immunity outfit="0" />
+    <immunity drunk="0" />
+    <immunity invisible="0" />
+  </immunities>
+
+  <voices interval="5000" chance="10">
+    <voice sentence="Ugh! Ugh! Ugh!" />
+    <voice sentence="Holy banana!" />
+    <voice sentence="Chakka! Chakka!" />
+  </voices>
+
+  <loot>
+    <item name="gold coin" countmax="61" chance="90000" />
+    <item name="banana" countmax="18" chance="58500" />
+    <item id="2162" chance="5250" />
+    <item name="orange" countmax="8" chance="1050" />
+    <item name="small amethyst" chance="525" />    
+  		<item id="28377" countmax="1" chance="500" /> <!-- BAU COMUM -->
+      <item id="28379" countmax="1" chance="300" /> <!-- CHAVE COMUM -->
+      <item id="26430" countmax="1" chance="3000" /> <!-- CRAFT GEM -->
+      <item id="2152" countmax="4" chance="100000" /> <!-- ATÉ 1K DE GOLD -->
+	</loot>
+  <script>
+        <event name="BossAutoRemove"/>
+    </script>
+</monster>

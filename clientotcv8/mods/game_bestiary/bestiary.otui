@@ -1,0 +1,620 @@
+BestiaryMonsterCard < Panel
+  size: 150 170
+  image-source: /images/ui/panel_flat
+  image-border: 1
+  image-color: #999999
+  padding: 6
+  focusable: false
+  phantom: false
+
+  UICreature
+    id: preview
+    anchors.top: parent.top
+    anchors.horizontalCenter: parent.horizontalCenter
+    size: 48 48
+    animate: true
+
+  Label
+    id: name
+    anchors.top: prev.bottom
+    anchors.horizontalCenter: parent.horizontalCenter
+    margin-top: 4
+    text-align: center
+    text-auto-resize: true
+
+  Label
+    id: reward
+    anchors.top: prev.bottom
+    anchors.horizontalCenter: parent.horizontalCenter
+    margin-top: 2
+    color: #FFD700
+    font: verdana-11px-rounded
+    text-align: center
+    text-auto-resize: true
+
+  Panel
+    id: progressBg
+    anchors.bottom: parent.bottom
+    anchors.horizontalCenter: parent.horizontalCenter
+    width: 130
+    height: 16
+    margin-bottom: 4
+    image-source: /images/ui/panel_flat
+    image-border: 1
+    image-color: #666666
+
+  Panel
+    id: progressFill
+    anchors.left: progressBg.left
+    anchors.top: progressBg.top
+    anchors.bottom: progressBg.bottom
+    width: 0
+    background-color: #BF0A0A
+
+  Label
+    id: progressText
+    anchors.top: progressBg.top
+    anchors.bottom: progressBg.bottom
+    anchors.left: progressBg.left
+    anchors.right: progressBg.right
+    text-align: center
+    font: verdana-11px-rounded
+    text: 0/0
+
+  Label
+    id: completedTag
+    anchors.top: parent.top
+    anchors.right: parent.right
+    color: #00BC00
+    font: verdana-11px-rounded
+    text: DONE
+    visible: false
+
+  Button
+    id: trackButton
+    anchors.top: parent.top
+    anchors.left: parent.left
+    width: 20
+    height: 16
+    font: verdana-11px-rounded
+    text: +
+    tooltip: Add to Tracker
+
+ShopCharmCard < Panel
+  size: 155 195
+  image-source: /images/ui/panel_flat
+  image-border: 1
+  image-color: #999999
+  padding: 6
+  focusable: false
+  phantom: false
+
+  Label
+    id: name
+    anchors.top: parent.top
+    anchors.left: parent.left
+    anchors.right: parent.right
+    text-align: center
+    font: verdana-11px-rounded
+    text-auto-resize: true
+
+  Panel
+    id: icon
+    anchors.top: prev.bottom
+    anchors.horizontalCenter: parent.horizontalCenter
+    margin-top: 4
+    size: 36 36
+    phantom: true
+
+  Label
+    id: desc
+    anchors.top: icon.bottom
+    anchors.left: parent.left
+    anchors.right: parent.right
+    anchors.bottom: cost.top
+    margin-top: 4
+    margin-bottom: 4
+    text-align: center
+    text-wrap: true
+
+  Label
+    id: cost
+    anchors.bottom: buyButton.top
+    anchors.horizontalCenter: parent.horizontalCenter
+    margin-bottom: 4
+    color: #FFD700
+
+  Button
+    id: buyButton
+    anchors.bottom: parent.bottom
+    anchors.horizontalCenter: parent.horizontalCenter
+    width: 100
+    text: Buy
+
+MyCharmSlot < Panel
+  size: 150 160
+  image-source: /images/ui/panel_flat
+  image-border: 1
+  image-color: #999999
+  padding: 6
+  focusable: false
+  phantom: false
+  clipping: false
+
+  // Card compacto de propósito. Descobrimos (via debug real na tela) que
+  // o problema NUNCA foi falta de espaço dentro do card - era a JANELA
+  // PRINCIPAL grande demais jogando o botão pra fora da área visível da
+  // tela (actionButton reportou visible=false + explicitlyVisible=true,
+  // ou seja: configurado certo, só que fora da tela de verdade). Por
+  // isso agora o card é pequeno nesse tamanho E a MainWindow também
+  // voltou a ser modesta - NÃO aumente nenhum dos dois sem entender que
+  // isso pode empurrar conteúdo pra fora da tela de novo.
+
+  Panel
+    id: icon
+    anchors.top: parent.top
+    anchors.horizontalCenter: parent.horizontalCenter
+    width: 22
+    height: 20
+    phantom: true
+    visible: false
+
+  Label
+    id: title
+    anchors.top: parent.top
+    anchors.left: parent.left
+    anchors.right: parent.right
+    height: 20
+    text-align: center
+    text: Slot
+
+  Label
+    id: charmName
+    anchors.top: parent.top
+    anchors.left: parent.left
+    width: 138
+    height: 26
+    margin-top: 24
+    text-align: center
+    font: verdana-11px-rounded
+    text-wrap: true
+    text: Empty slot
+
+  Label
+    id: targets
+    anchors.top: parent.top
+    anchors.left: parent.left
+    width: 138
+    height: 20
+    margin-top: 54
+    font: verdana-11px-rounded
+    color: #66CCFF
+    text-align: center
+    text-wrap: true
+    visible: false
+
+  Label
+    id: cooldown
+    anchors.bottom: parent.bottom
+    anchors.left: parent.left
+    width: 138
+    height: 14
+    margin-bottom: 52
+    color: #FF6B00
+    font: verdana-11px-rounded
+    text-align: center
+    visible: false
+
+  Button
+    id: unlockTargetButton
+    anchors.bottom: parent.bottom
+    anchors.left: parent.left
+    width: 138
+    height: 22
+    margin-bottom: 26
+    font: verdana-11px-rounded
+    text: +2nd target
+    visible: false
+
+  Button
+    id: actionButton
+    anchors.bottom: parent.bottom
+    anchors.left: parent.left
+    width: 138
+    height: 22
+    text: Equip
+
+CharmPickerCard < Panel
+  size: 150 56
+  image-source: /images/ui/panel_flat
+  image-border: 1
+  image-color: #999999
+  padding: 6
+  focusable: false
+  phantom: false
+  $hover:
+    image-color: #FFFFFF
+
+  Panel
+    id: icon
+    anchors.left: parent.left
+    anchors.verticalCenter: parent.verticalCenter
+    size: 36 36
+    phantom: true
+
+  Label
+    id: name
+    anchors.left: icon.right
+    anchors.right: parent.right
+    anchors.verticalCenter: parent.verticalCenter
+    margin-left: 8
+    text-wrap: true
+
+TargetPickerCard < Panel
+  size: 115 130
+  image-source: /images/ui/panel_flat
+  image-border: 1
+  image-color: #999999
+  padding: 6
+  focusable: false
+  phantom: false
+  $hover:
+    image-color: #FFFFFF
+
+  UICreature
+    id: preview
+    anchors.top: parent.top
+    anchors.horizontalCenter: parent.horizontalCenter
+    size: 40 40
+    animate: true
+
+  Label
+    id: name
+    anchors.top: prev.bottom
+    anchors.left: parent.left
+    anchors.right: parent.right
+    margin-top: 6
+    text-align: center
+    text-wrap: true
+
+CharmPickerWindow < MainWindow
+  !text: tr('Select a Charm')
+  size: 340 460
+  @onEscape: self:hide()
+
+  TextEdit
+    id: searchInput
+    anchors.top: parent.top
+    anchors.left: parent.left
+    anchors.right: parent.right
+    placeholder: Search by charm name
+
+  ScrollablePanel
+    id: list
+    anchors.top: prev.bottom
+    anchors.left: parent.left
+    anchors.right: parent.right
+    anchors.bottom: closeButton.top
+    margin-top: 8
+    margin-bottom: 8
+    vertical-scrollbar: listScrollBar
+    image-source: /images/ui/panel_flat
+    image-border: 1
+    image-color: #999999
+    padding: 6
+    layout:
+      type: verticalBox
+      spacing: 6
+
+  VerticalScrollBar
+    id: listScrollBar
+    anchors.top: list.top
+    anchors.bottom: list.bottom
+    anchors.right: list.right
+    step: 30
+    pixels-scroll: true
+
+  Button
+    id: closeButton
+    !text: tr('Cancel')
+    width: 64
+    anchors.right: parent.right
+    anchors.bottom: parent.bottom
+
+TargetPickerWindow < MainWindow
+  !text: tr('Select Target Creature')
+  size: 480 520
+  @onEscape: self:hide()
+
+  Label
+    id: infoLabel
+    anchors.top: parent.top
+    anchors.left: parent.left
+    anchors.right: parent.right
+    text-wrap: true
+    text-auto-resize: true
+    text: Only creatures already completed in the Bestiary can be selected.
+
+  Button
+    id: skipButton
+    anchors.top: infoLabel.bottom
+    anchors.left: parent.left
+    anchors.right: parent.right
+    margin-top: 6
+    height: 24
+    text: Finish with just this target
+    visible: false
+
+  TextEdit
+    id: searchInput
+    anchors.top: skipButton.bottom
+    anchors.left: parent.left
+    anchors.right: parent.right
+    margin-top: 6
+    placeholder: Search by creature name
+
+  ScrollablePanel
+    id: list
+    anchors.top: prev.bottom
+    anchors.left: parent.left
+    anchors.right: parent.right
+    anchors.bottom: closeButton.top
+    margin-top: 8
+    margin-bottom: 8
+    vertical-scrollbar: listScrollBar
+    image-source: /images/ui/panel_flat
+    image-border: 1
+    image-color: #999999
+    padding: 6
+    layout:
+      type: grid
+      cell-size: 120 135
+      cell-spacing: 5
+      flow: true
+
+  VerticalScrollBar
+    id: listScrollBar
+    anchors.top: list.top
+    anchors.bottom: list.bottom
+    anchors.right: list.right
+    step: 30
+    pixels-scroll: true
+
+  Button
+    id: closeButton
+    !text: tr('Cancel')
+    width: 64
+    anchors.right: parent.right
+    anchors.bottom: parent.bottom
+
+TabButton < Button
+  height: 26
+  text-align: center
+  text-offset: 12 0
+
+  Panel
+    id: icon
+    anchors.left: parent.left
+    anchors.top: parent.top
+    margin-left: 8
+    margin-top: 5
+    size: 16 16
+    phantom: true
+
+MainWindow
+  !text: tr('Bestiary')
+  id: bestiaryMainWindow
+  // Janela modesta de propósito. Já causou um bug sério de o actionButton
+  // do charm (Equip/Remove) ficar fora da área visível da tela quando essa
+  // janela ficou grande demais (chegamos a testar 950 de altura) - o widget
+  // existia (explicitlyVisible=true) mas o motor não desenhava
+  // (visible=false) porque a posição real caía fora do que cabe na tela.
+  // A causa raiz foi corrigida DE VERDADE dentro de charmsPanel (o painel
+  // "slots" agora é ancorado no FUNDO do painel, não mais encadeado a
+  // partir do topo - ver comentário lá), então esse tamanho de janela não
+  // é mais o que garante os botões visíveis. Ainda assim, evite aumentar
+  // essa altura sem necessidade - painéis MainWindow desse client não
+  // ficam garantidamente dentro da tela em resoluções menores.
+  size: 680 620
+  @onEscape: modules.game_bestiary.toggle()
+
+  Panel
+    id: tabs
+    anchors.top: parent.top
+    anchors.left: parent.left
+    height: 26
+    layout:
+      type: horizontalBox
+      spacing: 4
+      fit-children: true
+
+    TabButton
+      id: creaturesTab
+      text: Creatures
+      width: 130
+      text-align: center
+
+    TabButton
+      id: charmsTab
+      text: Charms
+      width: 130
+      text-align: center
+
+  Label
+    id: pointsLabel
+    anchors.verticalCenter: tabs.verticalCenter
+    anchors.right: parent.right
+    text: Charm Points: 0
+    text-auto-resize: true
+
+  Panel
+    id: creaturesPanel
+    anchors.top: tabs.bottom
+    anchors.left: parent.left
+    anchors.right: parent.right
+    anchors.bottom: closeButton.top
+    margin-top: 8
+    margin-bottom: 8
+
+    TextEdit
+      id: searchInput
+      anchors.top: parent.top
+      anchors.left: parent.left
+      anchors.right: parent.right
+      placeholder: Search by monster name
+
+    ScrollablePanel
+      id: list
+      anchors.top: prev.bottom
+      anchors.left: parent.left
+      anchors.right: parent.right
+      height: 365
+      margin-top: 8
+      vertical-scrollbar: listScrollBar
+      image-source: /images/ui/panel_flat
+      image-border: 1
+      image-color: #999999
+      padding: 6
+      layout:
+        type: grid
+        cell-size: 155 175
+        cell-spacing: 5
+        flow: true
+
+    VerticalScrollBar
+      id: listScrollBar
+      anchors.top: list.top
+      anchors.bottom: list.bottom
+      anchors.right: list.right
+      step: 30
+      pixels-scroll: true
+
+  Panel
+    id: charmsPanel
+    anchors.top: tabs.bottom
+    anchors.left: parent.left
+    anchors.right: parent.right
+    anchors.bottom: closeButton.top
+    margin-top: 8
+    margin-bottom: 8
+    clipping: false
+    visible: false
+
+    Label
+      id: shopLabel
+      anchors.top: parent.top
+      anchors.left: parent.left
+      text: Available Charms
+
+    // FIX (buttons Equip/Remove sumindo): "slots" (que contém o
+    // actionButton de cada card) agora é ANCORADO NO FUNDO do painel
+    // (anchors.bottom: parent.bottom, que por sua vez é closeButton.top -
+    // sempre visível, senão o player nem conseguiria fechar a janela).
+    // Antes ele vinha encadeado de CIMA pra baixo (shopLabel -> shopList
+    // -> separator -> mySlotsHeader -> slots): qualquer overflow acumulado
+    // nesses elementos (fonte um pouco maior, resolução diferente, etc)
+    // empurrava "slots" pra baixo e, com isso, o actionButton saía da
+    // área visível da tela (exatamente o bug já registrado acima:
+    // explicitlyVisible=true, visible=false). Ancorando de baixo pra cima,
+    // "slots" e seu actionButton NUNCA mais podem ser empurrados pra fora
+    // da tela, não importa o tamanho da janela/fonte/escala de UI. Quem
+    // agora absorve a folga é o shopList (ele já tem scroll interno).
+    // NÃO volte isso pra um anchors.top encadeado sem entender que é isso
+    // que reintroduz o bug.
+    Panel
+      id: slots
+      anchors.left: parent.left
+      anchors.right: parent.right
+      anchors.bottom: parent.bottom
+      height: 160
+      clipping: false
+      layout:
+        type: horizontalBox
+        spacing: 8
+
+      MyCharmSlot
+        id: slot1
+
+      MyCharmSlot
+        id: slot2
+
+      MyCharmSlot
+        id: slot3
+
+      MyCharmSlot
+        id: slot4
+        visible: false
+
+    Panel
+      id: mySlotsHeader
+      anchors.left: parent.left
+      anchors.right: parent.right
+      anchors.bottom: slots.top
+      margin-bottom: 8
+      height: 20
+
+      Label
+        id: mySlotsLabel
+        anchors.left: parent.left
+        anchors.verticalCenter: parent.verticalCenter
+        text-auto-resize: true
+        text: My Charms
+
+      Label
+        id: removalCostLabel
+        anchors.left: mySlotsLabel.right
+        anchors.verticalCenter: parent.verticalCenter
+        margin-left: 8
+        color: #999999
+        font: verdana-11px-rounded
+        text-auto-resize: true
+        text: (removing costs 20000 gold)
+
+      Button
+        id: buyExtraSlotButton
+        anchors.right: parent.right
+        anchors.verticalCenter: parent.verticalCenter
+        width: 150
+        text: +1 Slot (300 pts)
+
+    HorizontalSeparator
+      id: separator
+      anchors.left: parent.left
+      anchors.right: parent.right
+      anchors.bottom: mySlotsHeader.top
+      margin-bottom: 8
+
+    ScrollablePanel
+      id: shopList
+      anchors.top: shopLabel.bottom
+      anchors.left: parent.left
+      anchors.right: parent.right
+      anchors.bottom: separator.top
+      margin-top: 4
+      margin-bottom: 10
+      vertical-scrollbar: shopListScrollBar
+      image-source: /images/ui/panel_flat
+      image-border: 1
+      image-color: #999999
+      padding: 6
+      layout:
+        type: grid
+        cell-size: 165 200
+        cell-spacing: 5
+        flow: true
+
+    VerticalScrollBar
+      id: shopListScrollBar
+      anchors.top: shopList.top
+      anchors.bottom: shopList.bottom
+      anchors.right: shopList.right
+      step: 30
+      pixels-scroll: true
+
+  Button
+    id: closeButton
+    !text: tr('Close')
+    width: 64
+    anchors.right: parent.right
+    anchors.bottom: parent.bottom
+    @onClick: modules.game_bestiary.toggle()

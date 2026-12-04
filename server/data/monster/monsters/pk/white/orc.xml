@@ -1,0 +1,59 @@
+<monster name="Blightburn Orc" nameDescription="a blightburn orc" race="blood" skull="white" experience="37" speed="190">
+	<health now="105" max="105" />
+	<look type="5" corpse="5966" />
+	<targetchange interval="2000" chance="0" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="1" />
+		<flag convinceable="0" />
+		<flag pushable="1" />
+		<flag canpushitems="0" />
+		<flag canpushcreatures="0" />
+		<flag targetdistance="1" />
+		<flag staticattack="90" />
+		<flag runonhealth="15" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" skill="28" attack="15" />
+	</attacks>
+	<defenses armor="4" defense="8" />
+	<immunities>
+		<immunity physical="0" />
+		<immunity energy="0" />
+		<immunity fire="0" />
+		<immunity poison="0" />
+		<immunity lifedrain="0" />
+		<immunity paralyze="0" />
+		<immunity outfit="0" />
+		<immunity drunk="0" />
+		<immunity invisible="0" />
+	</immunities>
+	<voices interval="5000" chance="10">
+		<voice sentence="Grak brrretz!" />
+		<voice sentence="Grow truk grrrrr." />
+		<voice sentence="Prek tars, dekklep zurk." />
+	</voices>
+	<loot>
+		<item id="1987" chance="100000">
+			<inside>
+				<item id="2482" chance="9450" />
+				<item id="2526" chance="9450" />
+				<item id="2386" chance="8400" />
+				<item id="2526" chance="10500" />
+				<item id="2385" chance="6300" />
+			</inside>
+		</item>
+		<item id="2484" chance="12600" />
+		<item id="2666" chance="21000" />
+		<item id="2148" countmax="7" chance="95625" />	
+			<item id="28377" countmax="1" chance="500" /> <!-- BAU COMUM -->
+      <item id="28379" countmax="1" chance="300" /> <!-- CHAVE COMUM -->
+      <item id="26430" countmax="1" chance="3000" /> <!-- CRAFT GEM -->
+      <item id="2152" countmax="2" chance="100000" /> <!-- ATÉ 1K DE GOLD -->
+	</loot>
+	<script>
+        <event name="BossAutoRemove"/>
+    </script>
+</monster>

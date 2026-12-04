@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<monster name="The Hungry Abyss" nameDescription="the hungry abyss" race="blood" experience="120000" speed="250">
+	<health now="30000" max="30000"/>
+	<look type="693" corpse="0"/>
+	<targetchange interval="4000" chance="10"/>
+	<flags>
+		<flag summonable="0"/>
+		<flag attackable="1"/>
+		<flag hostile="1"/>
+		<flag illusionable="0"/>
+		<flag convinceable="0"/>
+		<flag pushable="0"/>
+		<flag canpushitems="1"/>
+		<flag canpushcreatures="1"/>
+		<flag targetdistance="1"/>
+		<flag staticattack="80"/>
+		<flag runonhealth="0"/>
+		<flag canwalkonenergy="0"/>
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" skill="170" attack="380"/>
+		<attack name="physical" interval="3000" chance="17" range="7" min="0" max="-2700">
+			<attribute key="shootEffect" value="throwingknife"/>
+		</attack>
+		<!-- wave de fisico, mesmo elemento do Hungry Dark Torturer, escala de boss -->
+		<attack name="physical" interval="3000" chance="20" length="8" spread="0" min="-700" max="-1300">
+			<attribute key="areaEffect" value="purplenote"/>
+		</attack>
+		<!-- wave de morte, mesmo elemento do Hungry Dark Torturer, escala de boss -->
+		<attack name="death" interval="3000" chance="18" length="8" spread="0" min="-700" max="-1300">
+			<attribute key="areaEffect" value="blackspark"/>
+		</attack>
+		<!-- burst em area pra punir o grupo inteiro, nao so o tank -->
+		<attack name="death" interval="4000" chance="12" radius="3" target="0" min="-500" max="-900">
+			<attribute key="areaEffect" value="redspark"/>
+		</attack>
+	</attacks>
+	<defenses armor="70" defense="150">
+		<defense name="healing" interval="5000" chance="15" min="300" max="600">
+			<attribute key="areaEffect" value="blueshimmer"/>
+		</defense>
+	</defenses>
+	<elements>
+		<element earthPercent="90"/>
+		<element energyPercent="30"/>
+		<element deathPercent="10"/>
+		<element icePercent="-10"/>
+		<element holyPercent="-10"/>
+	</elements>
+	<immunities>
+		<immunity invisible="1"/>
+		<immunity fire="1"/>
+		<immunity paralyze="1"/>
+		<immunity outfit="1"/>
+		<immunity drunk="1"/>
+	</immunities>
+	<voices interval="5000" chance="10">
+		<voice sentence="I HUNGER FOR YOUR FLESH!"/>
+		<voice sentence="THE ABYSS DEVOURS ALL!"/>
+		<voice sentence="Feed me, mortals!"/>
+	</voices>
+</monster>

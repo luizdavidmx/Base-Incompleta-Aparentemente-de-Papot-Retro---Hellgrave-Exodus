@@ -1,0 +1,382 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<outfits>
+
+
+
+	<outfit type="0" looktype="697" name="Mana Seraph" premium="no" unlocked="no" enabled="yes" />
+	<outfit type="1" looktype="697" name="Mana Seraph" premium="no" unlocked="no" enabled="yes" />
+
+
+
+
+
+
+
+	
+
+	<!--OUTFITS LEGACY SETEMBRO-->
+
+
+	<outfit type="0" looktype="687" name="The Holy Hunter" premium="no" unlocked="no" enabled="yes" />
+	<outfit type="1" looktype="687" name="The Holy Hunter" premium="no" unlocked="no" enabled="yes" />
+
+	<outfit type="0" looktype="688" name="Nature's Chosen" premium="no" unlocked="no" enabled="yes" />
+	<outfit type="1" looktype="688" name="Nature's Chosen" premium="no" unlocked="no" enabled="yes" />
+
+	<outfit type="0" looktype="689" name="God's Champion" premium="no" unlocked="no" enabled="yes" />
+	<outfit type="1" looktype="689" name="God's Champion" premium="no" unlocked="no" enabled="yes" />
+
+	<outfit type="0" looktype="690" name="Divine Ascendant" premium="no" unlocked="no" enabled="yes" />
+	<outfit type="1" looktype="690" name="Divine Ascendant" premium="no" unlocked="no" enabled="yes" />
+
+	<outfit type="0" looktype="691" name="The Arcane God" premium="no" unlocked="no" enabled="yes" />
+	<outfit type="1" looktype="691" name="The Arcane God" premium="no" unlocked="no" enabled="yes" />
+
+
+	<!--OUTFITS LEGACY SETEMBRO-->
+
+
+	<!--OUTFITS SENHOR DOS ANEIS-->
+
+	<outfit type="0" looktype="680" name="Galadriel" premium="no" unlocked="no" enabled="yes" />
+	<outfit type="1" looktype="680" name="Galadriel" premium="no" unlocked="no" enabled="yes" />
+
+	<outfit type="0" looktype="681" name="Hobit" premium="no" unlocked="no" enabled="yes" />
+	<outfit type="1" looktype="681" name="Hobit" premium="no" unlocked="no" enabled="yes" />
+
+	<outfit type="0" looktype="682" name="Legolas" premium="no" unlocked="no" enabled="yes" />
+	<outfit type="1" looktype="682" name="Legolas" premium="no" unlocked="no" enabled="yes" />
+
+	<outfit type="0" looktype="683" name="Saruman" premium="no" unlocked="no" enabled="yes" />
+	<outfit type="1" looktype="683" name="Saruman" premium="no" unlocked="no" enabled="yes" />
+
+	<!--OUTFITS SENHOR DOS ANEIS-->
+
+
+	<!--OUTFITS NOVAS TESTE-->
+
+
+	<outfit type="0" looktype="666" name="Bladeborn" premium="no" unlocked="no" enabled="yes" />
+	<outfit type="1" looktype="667" name="Bladeborn" premium="no" unlocked="no" enabled="yes" />
+
+	<outfit type="0" looktype="668" name="Berserker Minotaur" premium="no" unlocked="no" enabled="yes" />
+	<outfit type="1" looktype="668" name="Berserker Minotaur" premium="no" unlocked="no" enabled="yes" />
+
+	<outfit type="0" looktype="669" name="Great Knight" premium="no" unlocked="no" enabled="yes" />
+	<outfit type="1" looktype="669" name="Great Knight" premium="no" unlocked="no" enabled="yes" />
+
+	
+	<outfit type="0" looktype="670" name="Archer" premium="no" unlocked="no" enabled="yes" />
+	<outfit type="1" looktype="670" name="Archer" premium="no" unlocked="no" enabled="yes" />
+
+	<outfit type="0" looktype="671" name="Celestial One" premium="no" unlocked="no" enabled="yes" />
+	<outfit type="1" looktype="671" name="Celestial One" premium="no" unlocked="no" enabled="yes" />
+
+	<outfit type="0" looktype="672" name="Panic" premium="no" unlocked="no" enabled="yes" />
+	<outfit type="1" looktype="672" name="Panic" premium="no" unlocked="no" enabled="yes" />
+
+	<outfit type="1" looktype="673" name="Ceifeiro" premium="no" unlocked="no" enabled="yes" />
+
+	<outfit type="0" looktype="674" name="Doomcaster" premium="no" unlocked="no" enabled="yes" />
+	<outfit type="1" looktype="674" name="Doomcaster" premium="no" unlocked="no" enabled="yes" />
+
+	<outfit type="0" looktype="675" name="Guts" premium="no" unlocked="no" enabled="yes" />
+	<outfit type="1" looktype="675" name="Guts" premium="no" unlocked="no" enabled="yes" />
+
+
+
+	<!--OUTFITS NOVAS TESTE-->
+
+	<!-- SKIN NOVA ACOLITO -->
+	<outfit type="0" looktype="594" name="Acolyte" premium="no" unlocked="no" enabled="yes" />
+	<outfit type="1" looktype="593" name="Acolyte" premium="no" unlocked="no" enabled="yes" />
+
+	<!-- SKIN NOVA DOG -->
+	<outfit type="0" looktype="595" name="Dog" premium="no" unlocked="no" enabled="yes" />
+	<outfit type="1" looktype="596" name="Dog" premium="no" unlocked="no" enabled="yes" />
+
+	<!-- SKIN NOVA SACRED MAGE -->
+	<outfit type="0" looktype="597" name="Sacred Mage" premium="no" unlocked="no" enabled="yes" />
+	<outfit type="1" looktype="598" name="Sacred Mage" premium="no" unlocked="no" enabled="yes" />
+
+	<!-- SKIN NOVA SOLDIER -->
+	<outfit type="0" looktype="600" name="Soldier" premium="no" unlocked="no" enabled="yes" />
+	<outfit type="1" looktype="601" name="Soldier" premium="no" unlocked="no" enabled="yes" />
+
+	<!-- SKIN NOVA ANCIENT MAGE -->
+	<outfit type="0" looktype="603" name="Ancient Mage" premium="no" unlocked="no" enabled="yes" />
+	<outfit type="1" looktype="604" name="Ancient Mage" premium="no" unlocked="no" enabled="yes" />
+
+
+	<!-- SKIN NOVA SHADOW -->
+	<outfit type="0" looktype="606" name="Shadow" premium="no" unlocked="no" enabled="yes" />
+	<outfit type="1" looktype="607" name="Shadow" premium="no" unlocked="no" enabled="yes" />
+
+	<!-- SKIN NOVA ARCHER -->
+	<outfit type="0" looktype="609" name="Archer" premium="no" unlocked="no" enabled="yes" />
+	<outfit type="1" looktype="610" name="Archer" premium="no" unlocked="no" enabled="yes" />
+
+
+	<!-- SKIN NOVA Demon -->
+	<outfit type="0" looktype="615" name="Demon Queen" premium="no" unlocked="no" enabled="yes" />
+	<outfit type="1" looktype="615" name="Demon King" premium="no" unlocked="no" enabled="yes" />
+
+
+	<!-- SKIN NOVA Golden -->
+	<outfit type="0" looktype="616" name="Golden Queen" premium="no" unlocked="no" enabled="yes" />
+	<outfit type="1" looktype="616" name="Golden King" premium="no" unlocked="no" enabled="yes" />
+
+
+	<!-- SKIN NOVA Royal -->
+	<outfit type="0" looktype="617" name="Royal Paladin" premium="no" unlocked="no" enabled="yes" />
+	<outfit type="1" looktype="617" name="Royal Paladin" premium="no" unlocked="no" enabled="yes" />
+
+
+
+	<!-- SKIN NOVA MONK -->
+	<outfit type="0" looktype="627" name="Exalted Monk" premium="no" unlocked="no" enabled="yes" />
+	<outfit type="1" looktype="626" name="Exalted Monk" premium="no" unlocked="no" enabled="yes" />
+
+
+	<!-- SKIN NOVA Blood -->
+	<outfit type="0" looktype="629" name="Blood Queen" premium="no" unlocked="no" enabled="yes" />
+	<outfit type="1" looktype="630" name="Blood King" premium="no" unlocked="no" enabled="yes" />
+
+	<!-- SKIN NOVA 1000 REAIS -->
+	<outfit type="0" looktype="633" name="Frozen King" premium="no" unlocked="no" enabled="yes" />
+	<outfit type="1" looktype="633" name="Frozen King" premium="no" unlocked="no" enabled="yes" />
+
+	<!-- SKIN NOVA 5000 REAIS -->
+	<outfit type="0" looktype="634" name="King of Flames" premium="no" unlocked="no" enabled="yes" />
+	<outfit type="1" looktype="634" name="King of Flames" premium="no" unlocked="no" enabled="yes" />
+
+
+	<!--OUTFITS CUSTOM-->
+
+
+	<outfit type="0" looktype="534" name="Shelby" premium="no" unlocked="no" enabled="yes" />
+	<outfit type="1" looktype="533" name="Shelby" premium="no" unlocked="no" enabled="yes" />
+
+	<outfit type="1" looktype="538" name="Alquimista" premium="no" unlocked="no" enabled="yes" />
+
+	<outfit type="0" looktype="543" name="Cavaleira do Sol" premium="no" unlocked="no" enabled="yes" />
+	<outfit type="1" looktype="546" name="Cavaleiro do Sol" premium="no" unlocked="no" enabled="yes" />
+
+	<outfit type="0" looktype="555" name="Sentinela" premium="no" unlocked="no" enabled="yes" />
+	<outfit type="1" looktype="556" name="Sentinela" premium="no" unlocked="no" enabled="yes" />
+
+	<outfit type="1" looktype="563" name="Arcanista" premium="no" unlocked="no" enabled="yes" />
+
+	<outfit type="0" looktype="568" name="Aura Ignea" premium="no" unlocked="no" enabled="yes" />
+	<outfit type="1" looktype="568" name="Aura Ignea" premium="no" unlocked="no" enabled="yes" />
+
+	<outfit type="0" looktype="571" name="Aurora Sagrada" premium="no" unlocked="no" enabled="yes" />
+	<outfit type="1" looktype="572" name="Aurora Sagrada" premium="no" unlocked="no" enabled="yes" />
+
+	<outfit type="1" looktype="573" name="Arcanjo Caido" premium="no" unlocked="no" enabled="yes" />
+
+	<outfit type="1" looktype="551" name="Portador do Tronco" premium="no" unlocked="no" enabled="yes" />
+
+	<outfit type="1" looktype="552" name="Guardiao das Mares" premium="no" unlocked="no" enabled="yes" />
+	
+
+	<!--OUTFITS CUSTOM-->
+
+
+	<outfit type="0" looktype="324" name="Yalaharian" premium="no" unlocked="no" enabled="yes" />
+	<outfit type="1" looktype="325" name="Yalaharian" premium="no" unlocked="no" enabled="yes" />
+
+
+
+
+	<!-- A outfits -->
+	<outfit type="1" looktype="527" name="Saco de pao" premium="no" unlocked="no" enabled="yes" />
+
+	<!-- A outfits -->
+	<outfit type="0" looktype="184" name="Assassin" premium="no" unlocked="no" enabled="yes" />
+	<outfit type="1" looktype="183" name="Assassin" premium="no" unlocked="no" enabled="yes" />
+
+
+	<!-- Demon outifit-->
+	<outfit type="1" looktype="487" name="Demon" premium="no" unlocked="no" enabled="yes" />
+
+	<!-- Crazy outifit-->
+	<outfit type="1" looktype="470" name="Crazy Mage" premium="no" unlocked="no" enabled="yes" />
+
+	<!-- Crown outifit-->
+	<outfit type="0" looktype="485" name="Crown" premium="no" unlocked="no" enabled="yes" />
+	<outfit type="1" looktype="486" name="Crown" premium="no" unlocked="no" enabled="yes" />
+	
+		
+	<!-- B outfits -->
+	<outfit type="0" looktype="147" name="Barbarian" premium="no" unlocked="no" enabled="yes" />
+	<outfit type="1" looktype="143" name="Barbarian" premium="no" unlocked="no" enabled="yes" />
+
+	<outfit type="0" looktype="415" name="Barbarian Brutetamer" premium="no" unlocked="no" enabled="yes" />
+	
+	<outfit type="0" looktype="188" name="Beggar" premium="no" unlocked="no" enabled="yes" />
+	<outfit type="1" looktype="187" name="Beggar" premium="no" unlocked="no" enabled="yes" />
+	
+	<outfit type="0" looktype="279" name="Sisterhood" premium="no" unlocked="no" enabled="yes" />
+	<outfit type="1" looktype="278" name="Brotherhood" premium="no" unlocked="no" enabled="yes" />
+	<!-- B outfits -->
+	
+		
+	<!-- C outfits -->	
+	<outfit type="0" looktype="136" name="Citizen" premium="no" unlocked="yes" enabled="yes" />
+	<outfit type="1" looktype="128" name="Citizen" premium="no" unlocked="yes" enabled="yes" />
+
+		
+	<!-- D outfits -->	
+	
+	<outfit type="0" looktype="288" name="Demon Hunter" premium="no" unlocked="no" enabled="yes" />	
+	<outfit type="1" looktype="289" name="Demon Hunter" premium="no" unlocked="no" enabled="yes" />
+	
+	<!-- G outfits -->
+	<outfit type="0" looktype="75" name="Game master" premium="no" unlocked="no" enabled="yes" />
+	<outfit type="1" looktype="75" name="Game master" premium="no" unlocked="no" enabled="yes" />
+		
+	
+	<!-- H outfits -->
+	<outfit type="0" looktype="137" name="Hunter" premium="no" unlocked="yes" enabled="yes" />
+	<outfit type="1" looktype="129" name="Hunter" premium="no" unlocked="yes" enabled="yes" />
+		
+	<!-- J outfits -->	
+	<outfit type="0" looktype="273" name="Jester" premium="no" unlocked="no" enabled="yes" />
+	<outfit type="1" looktype="270" name="Jester" premium="no" unlocked="no" enabled="yes" />
+	<!-- J outfits -->
+	
+		
+	<!-- K outfits -->
+	<outfit type="0" looktype="139" name="Knight" premium="no" unlocked="yes" enabled="yes" />
+	<outfit type="1" looktype="131" name="Knight" premium="no" unlocked="yes" enabled="yes" />
+	<!-- K outfits -->
+	
+	
+	<!-- M outfits -->
+	<outfit type="0" looktype="138" name="Mage" premium="no" unlocked="yes" enabled="yes" />
+	<outfit type="1" looktype="130" name="Mage" premium="no" unlocked="yes" enabled="yes" />
+	<!-- M outfits -->
+		
+
+	<!-- N outfits -->
+
+	<outfit type="0" looktype="163" name="New Citizen" premium="no" unlocked="no" enabled="yes" />
+	<outfit type="1" looktype="162" name="New Citizen" premium="no" unlocked="no" enabled="yes" />
+
+	<outfit type="0" looktype="175" name="New Druid" premium="no" unlocked="no" enabled="yes" />
+	<outfit type="1" looktype="174" name="New Druid" premium="no" unlocked="no" enabled="yes" />
+	
+	<outfit type="0" looktype="165" name="New Hunter" premium="no" unlocked="no" enabled="yes" />
+	<outfit type="1" looktype="164" name="New Hunter" premium="no" unlocked="no" enabled="yes" />	
+	
+	<outfit type="0" looktype="138" name="New Mage" premium="no" unlocked="no" enabled="yes" />
+	<outfit type="1" looktype="176" name="New Mage" premium="no" unlocked="no" enabled="yes" />
+	
+	<outfit type="0" looktype="327" name="New Noblewoman" premium="no" unlocked="no" enabled="yes" />
+	<outfit type="1" looktype="328" name="New Nobleman" premium="no" unlocked="no" enabled="yes" />
+	
+	<outfit type="0" looktype="182" name="New Knight" premium="no" unlocked="no" enabled="yes" />
+	<outfit type="1" looktype="181" name="New Knight" premium="no" unlocked="no" enabled="yes" />
+	
+	<outfit type="0" looktype="167" name="New Warrior" premium="no" unlocked="no" enabled="yes" />
+	<outfit type="1" looktype="166" name="New Warrior" premium="no" unlocked="no" enabled="yes" />
+	
+	<outfit type="0" looktype="179" name="New Wizard" premium="no" unlocked="no" enabled="yes" />
+	<outfit type="1" looktype="178" name="New Wizard" premium="no" unlocked="no" enabled="yes" />
+	
+	<outfit type="0" looktype="269" name="Nightmare" premium="no" unlocked="no" enabled="yes" />
+	<outfit type="1" looktype="268" name="Nightmare" premium="no" unlocked="no" enabled="yes" />
+	
+	<outfit type="0" looktype="186" name="Norsewoman" premium="no" unlocked="no" enabled="yes" />
+	<outfit type="1" looktype="185" name="Norseman" premium="no" unlocked="no" enabled="yes" />
+	<!-- N outfits -->
+	
+
+	<!-- O outfits -->	
+	<outfit type="0" looktype="172" name="Old Mage" premium="no" unlocked="no" enabled="yes" />
+	<outfit type="1" looktype="172" name="Old Mage" premium="no" unlocked="no" enabled="yes" />
+	
+	<outfit type="1" looktype="180" name="Old Man" premium="no" unlocked="no" enabled="yes" />
+	
+	<outfit type="0" looktype="150" name="Oriental" premium="no" unlocked="no" enabled="yes" />
+	<outfit type="1" looktype="146" name="Oriental" premium="no" unlocked="no" enabled="yes" />
+	<!-- O outfits -->
+
+
+	<!-- P outfits -->
+	<outfit type="0" looktype="155" name="Pirate" premium="no" unlocked="no" enabled="yes" />
+	<outfit type="1" looktype="151" name="Pirate" premium="no" unlocked="no" enabled="yes" />
+		
+	
+	<!-- R outfits -->
+	<outfit type="0" looktype="140" name="Noblewoman" premium="yes" unlocked="yes" enabled="yes" />
+	<outfit type="1" looktype="132" name="Nobleman" premium="yes" unlocked="yes" enabled="yes" />
+	<!-- R outfits -->
+		
+		
+	<!-- S outfits -->
+	<outfit type="0" looktype="190" name="Shaman" premium="no" unlocked="no" enabled="yes" />
+	<outfit type="1" looktype="189" name="Shaman" premium="no" unlocked="no" enabled="yes" />
+	
+	<outfit type="0" looktype="141" name="Summoner" premium="yes" unlocked="yes" enabled="yes" />
+	<outfit type="1" looktype="133" name="Summoner" premium="yes" unlocked="yes" enabled="yes" />
+
+	<outfit type="0" looktype="469" name="New Summoner" premium="no" unlocked="no" enabled="yes" />
+	<outfit type="1" looktype="468" name="New Summoner" premium="no" unlocked="no" enabled="yes" />
+	<!-- S outfits -->
+
+
+	<!-- W outfits -->
+	<outfit type="0" looktype="142" name="Warrior" premium="yes" unlocked="yes" enabled="yes" />
+	<outfit type="1" looktype="134" name="Warrior" premium="yes" unlocked="yes" enabled="yes" />
+	<!-- W outfits -->		
+
+	<!-- MONSTROS -->	
+	<outfit type="0" looktype="471" name="Orc Warlord" premium="no" unlocked="no" enabled="yes" />
+	<outfit type="1" looktype="471" name="Orc Warlord" premium="no" unlocked="no" enabled="yes" />
+
+	<outfit type="0" looktype="495" name="Orc Leader" premium="no" unlocked="no" enabled="yes" />
+	<outfit type="1" looktype="495" name="Orc Leader" premium="no" unlocked="no" enabled="yes" />
+
+	<outfit type="0" looktype="491" name="Orc Shaman" premium="no" unlocked="no" enabled="yes" />
+	<outfit type="1" looktype="491" name="Orc Shaman" premium="no" unlocked="no" enabled="yes" />
+
+	<outfit type="0" looktype="492" name="Orc Berserker" premium="no" unlocked="no" enabled="yes" />
+	<outfit type="1" looktype="492" name="Orc Berserker" premium="no" unlocked="no" enabled="yes" />
+
+	<outfit type="0" looktype="493" name="Orc Berserker" premium="no" unlocked="no" enabled="yes" />
+	<outfit type="1" looktype="493" name="Orc Berserker" premium="no" unlocked="no" enabled="yes" />
+
+	<outfit type="0" looktype="498" name="Banshee" premium="no" unlocked="no" enabled="yes" />
+
+	<outfit type="0" looktype="494" name="Priestess" premium="no" unlocked="no" enabled="yes" />
+
+	<outfit type="1" looktype="255" name="Barbarian Bloodwalker" premium="no" unlocked="no" enabled="yes" />
+
+	<outfit type="1" looktype="254" name="Barbarian Skullhunter" premium="no" unlocked="no" enabled="yes" />
+
+	<outfit type="1" looktype="253" name="Barbarian Headsplitter" premium="no" unlocked="no" enabled="yes" />
+
+	<outfit type="1" looktype="194" name="Cult Master" premium="no" unlocked="no" enabled="yes" />
+
+	<outfit type="1" looktype="499" name="Cult" premium="no" unlocked="no" enabled="yes" />
+
+	<outfit type="0" looktype="505" name="Elf" premium="no" unlocked="no" enabled="yes" />
+
+	<outfit type="1" looktype="506" name="Dwarf" premium="no" unlocked="no" enabled="yes" />
+
+	<outfit type="1" looktype="497" name="Dwarf Guard" premium="no" unlocked="no" enabled="yes" />
+
+	<outfit type="0" looktype="507" name="Witch" premium="no" unlocked="no" enabled="yes" />
+
+	<outfit type="1" looktype="508" name="Monk" premium="no" unlocked="no" enabled="yes" />
+
+	<outfit type="1" looktype="480" name="Ancient Sorcerer" premium="no" unlocked="no" enabled="yes" />
+
+	<outfit type="1" looktype="474" name="King Dwarf" premium="no" unlocked="no" enabled="yes" />
+
+	<outfit type="0" looktype="475" name="Paladin" premium="no" unlocked="no" enabled="yes" />	
+	<outfit type="1" looktype="475" name="Paladin" premium="no" unlocked="no" enabled="yes" />		
+
+</outfits>

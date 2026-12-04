@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<npc name="Comerciante Ambulante" script="runemaker.lua" walkinterval="10000" floorchange="0">
+	<health now="100" max="100" />
+	<look type="130" head="23" body="89" legs="83" feet="97" addons="3" />
+	<parameters>
+		<parameter key="module_shop" value="1" />
+		<parameter key="shop_buyable" value="
+
+			helmet of the deep,5461,5000;
+
+			exp boost 1h,28408,60000;
+			exp boost 2h,28409,100000;
+			skill boost 1h,28410,60000;
+			exp boost 2h,28411,100000;
+
+			rune slot plus,28904,100000;
+			jo staff,28452,1000;
+			begginer quiver,27676,1000;
+			snakebite rod,2182,1000;
+			wand of vortex,2190,1000;
+			animate dead rune,2316,1125;
+			disintegrate rune,2310,240;
+			paralyze rune,2278,2100;
+			chameleon rune,2291,630;
+			convince creature rune,2290,240;
+			cure poison rune,2266,200;
+			destroy field rune,2261,200;
+			energy field rune,2277,345;
+			energy wall rune,2279,1020;
+			explosion rune,2313,780;
+			fire bomb rune,2305,705;
+			fire field rune,2301,255;
+			fire wall rune,2303,735;
+			great fireball rune,2304,585;
+			heavy magic missile rune,2311,375;
+			intense healing rune,2265,285;
+			light magic missile rune,2287,200;
+			poison field rune,2285,200;
+			poison wall rune,2289,630;
+			sudden death rune,2268,1020;
+			ultimate healing rune,2273,525" />
+	</parameters>
+</npc>

@@ -1,0 +1,461 @@
+SideGridButton < UIButton
+  size: 22 22
+  image-source: /images/ui/button_top
+  image-clip: 0 0 26 26
+  image-color: #ffffffff
+  image-border: 3
+  icon-clip: 0 0 20 20
+  icon-color: #ffffffff
+
+  $on:
+    icon-clip: 0 20 20 20
+
+  $hover !disabled:
+    image-color: #ffffff99
+    image-clip: 26 0 26 26
+
+  $pressed:
+    image-clip: 52 0 26 26
+    icon-clip: 0 20 20 20
+
+  UIWidget
+    id: highlight
+    anchors.centerIn: parent
+    image-source: /images/topbuttons/highlight
+    visible: false
+    phantom: true
+
+  UIWidget
+    id: brightButton
+    size: 20 20
+    anchors.centerIn: parent
+    image-source: /images/ui/bright-x20
+    visible: false
+    phantom: true
+
+  $disabled:
+    image-color: #ffffff44
+    icon-color: #ffffff44
+
+HeadlessMiniWindow
+  id: sizeButtonsMiniWindow
+  height: 205
+  image-source: /images/ui/panel_side4
+  image-border: 2
+  image-clip: 0 2 100 96
+  &forceOpen: true
+  &autoOpen: true
+  &save: true
+  $firstextended:
+    image-clip: 0 0 100 98
+  $lastextended:
+    image-clip: 0 2 100 96
+  $firstextended lastextended:
+    image-clip: 0 0 100 98
+
+  Panel
+    id: contentsPanel
+    anchors.fill: parent
+    margin-top: 3
+    margin-left: 10
+    margin-right: 10
+
+    Panel
+      id: buttonsContainer
+      anchors.top: parent.top
+      anchors.bottom: parent.bottom
+      anchors.left: parent.left
+      anchors.right: parent.right
+
+      Button
+        id: storeButtonTab
+        font: cipsoftFont
+        size: 108 20
+        anchors.left: parent.left
+        anchors.top: parent.top
+        margin-top: 1
+        margin-left:-2
+        image-source: /images/topbuttons/store_large
+        image-clip: 0 0 108 20
+        tooltip: Store
+        image-border: 2
+        @onClick: modules.game_store.toggle()
+
+        $pressed:
+          image-clip: 0 20 108 20
+
+        $on:
+          image-clip: 0 20 108 20
+
+        $hover !disabled !pressed !on:
+          image-clip: 0 0 108 20
+
+      Button
+        id: resizeButtonTab
+        size: 44 20
+        image-source: /images/topbuttons/button_shrink
+        image-clip: 0 0 44 20
+        anchors.left: storeButtonTab.right
+        anchors.verticalCenter: storeButtonTab.verticalCenter
+        tooltip: Minimizar
+        margin-left: 7
+        @onClick: toggleResize()
+
+        $pressed !disabled:
+          image-clip: 0 20 44 20
+
+        $hover !disabled !pressed:
+          image-clip: 0 0 44 20
+
+      Button
+        id: passeButtonTab
+        font: cipsoftFont
+        height: 20
+        anchors.left: parent.left
+        anchors.right: parent.right
+        anchors.top: storeButtonTab.bottom
+        margin-top: 4
+        margin-left: -2
+        margin-right: 0
+        image-source: /images/topbuttons/battlepass
+        image-clip: 0 0 155 20
+        tooltip: Battlepass
+        image-border: 2
+        @onClick: modules.game_battlepass.m_BattlepassFunctions.toggle()
+
+        $pressed:
+          image-clip: 0 20 155 20
+
+        $on:
+          image-clip: 0 20 155 20
+
+        $hover !disabled !pressed !on:
+          image-clip: 0 0 155 20
+
+      Button
+        id: buyButtonTab
+        font: cipsoftFont
+        height: 20
+        anchors.left: parent.left
+        anchors.right: parent.right
+        anchors.top: passeButtonTab.bottom
+        margin-top: 4
+        margin-left: -2
+        margin-right: 0
+        image-source: /images/topbuttons/buypoints
+        image-clip: 0 0 155 20
+        tooltip: Buy Points
+        image-border: 2
+        @onClick: modules.game_payment.toggle()
+
+        $pressed:
+          image-clip: 0 20 155 20
+
+        $on:
+          image-clip: 0 20 155 20
+
+        $hover !disabled !pressed !on:
+          image-clip: 0 0 155 20
+
+      Panel
+        id: buttons
+        size: 115 96
+        anchors.top: buyButtonTab.bottom
+        anchors.left: parent.left
+        margin-top: 6
+        margin-left: -2
+        padding-left: -1
+        layout:
+          type: grid
+          num-columns: 5
+          cell-size: 22 22
+          fit-children: true
+
+        SideGridButton
+          id: skillsButtonTab
+          icon-source: /images/topbuttons/skills
+          tooltip: Skills
+          @onClick: modules.game_skills.toggle()
+
+        SideGridButton
+          id: battleButtonTab
+          icon-source: /images/topbuttons/battle
+          tooltip: Battle
+          @onClick: modules.game_battle.toggle()
+
+        SideGridButton
+          id: vipButtonTab
+          icon-source: /images/topbuttons/viplist
+          tooltip: Viplist
+          @onClick: modules.game_viplist.toggle()
+
+        SideGridButton
+          id: trainerButtonTab
+          icon-source: /images/topbuttons/inventoryy
+          tooltip: Trainer
+          @onClick: modules.game_trainer.toggleWindow()
+
+          $on:
+            icon-clip: 20 0 20 20
+
+          $pressed:
+            icon-clip: 20 0 20 20
+
+        SideGridButton
+          id: taskButtonTab
+          icon-source: /images/topbuttons/task
+          tooltip: Task
+          @onClick: modules.game_tasks.toggleTasksPanel()
+
+        SideGridButton
+          id: guildButtonTab
+          icon-source: /images/topbuttons/guild_icon
+          icon-clip: 0 0 20 20
+          tooltip: Guild manager
+          @onClick: modules.game_guildmanagement.toggle()
+
+          $on:
+            icon-clip: 20 0 20 20
+
+          $pressed:
+            icon-clip: 20 0 20 20
+
+        SideGridButton
+          id: dailyButtonTab
+          icon-source: /images/topbuttons/dailyreward
+          tooltip: Daily Rewards
+          @onClick: modules.game_daily_rewards.toggle()
+
+        SideGridButton
+          id: expanalyzerButtonTab
+          icon-source: /images/topbuttons/analyzers
+          tooltip: Analyzers
+          @onClick: modules.game_huntanalyzer.toggle()
+
+          $on:
+            icon-clip: 0 20 20 20
+
+          $pressed:
+            icon-clip: 0 20 20 20
+
+        SideGridButton
+          id: huntButtonTab
+          icon-source: /images/topbuttons/huntfinder-mini
+          icon-clip: 0 0 20 20
+          tooltip: Hunting Guide
+          @onClick: modules.game_huntingareas.toggle()
+
+          $on:
+            icon-clip: 0 20 20 20
+
+          $pressed:
+            icon-clip: 0 20 20 20
+
+        SideGridButton
+          id: achievementsButtonTab
+          icon-source: /images/topbuttons/playerGuide
+          icon-clip: 0 0 20 20
+          tooltip: Achievements
+          @onClick: modules.game_achievements.toggle()
+
+          $on:
+            icon-clip: 0 20 20 20
+
+          $pressed:
+            icon-clip: 0 20 20 20
+
+        SideGridButton
+          id: raritymarketButtonTab
+          icon-source: /images/topbuttons/exaltationForgeDialog
+          icon-clip: 0 0 20 20
+          tooltip: Rarity Market
+          @onClick: modules.game_raritymarket.toggle()
+
+          $on:
+            icon-clip: 0 20 20 20
+
+          $pressed:
+            icon-clip: 0 20 20 20
+
+        SideGridButton
+          id: dungeonsButtonTab
+          icon-source: /images/topbuttons/bosstiaryDialog
+          icon-clip: 0 0 20 20
+          tooltip: Dungeons
+          @onClick: modules.game_dungeons.Dungeons.toggle()
+
+          $on:
+            icon-clip: 0 20 20 20
+
+          $pressed:
+            icon-clip: 0 20 20 20
+
+        SideGridButton
+          id: wikiButtonTab
+          icon-source: /images/topbuttons/wiki
+          tooltip: My Project Wiki
+          @onClick: modules.game_sidebuttons.wiki()
+
+          $on:
+            icon-clip: 20 0 20 20
+
+          $pressed:
+            icon-clip: 20 0 20 20
+
+        SideGridButton
+          id: bestiaryButtonTab
+          icon-source: /images/topbuttons/bestiaryTracker
+          tooltip: Bestiary
+          @onClick: modules.game_bestiary.toggle()
+
+        SideGridButton
+          id: bestiaryTrackerButtonTab
+          icon-source: /images/topbuttons/prey_window
+          tooltip: Kill Tracker
+          @onClick: modules.game_bestiarytracker.toggle()
+
+        SideGridButton
+          id: tvButtonTab
+          icon-source: /images/topbuttons/tv
+          icon-clip: 0 0 20 20
+          tooltip: Live Casts
+          @onClick: modules.game_tv.toggle()
+
+          $on:
+            icon-clip: 0 20 20 20
+
+          $pressed:
+            icon-clip: 0 20 20 20
+
+        SideGridButton
+          id: unjustifiedButtonTab
+          icon-source: /images/topbuttons/unjustifiedpoints
+          tooltip: Frags
+          @onClick: modules.game_unjustifiedpoints.toggle()
+
+        SideGridButton
+          id: charstatsButtonTab
+          icon-source: /images/topbuttons/guild_icon
+          tooltip: Character Stats
+          @onClick: modules.game_charstats.toggle()
+
+      VerticalSeparator
+        id: sep
+        anchors.top: buttons.top
+        anchors.bottom: buttons.bottom
+        anchors.left: buttons.right
+        margin-left: -2
+
+      UIWidget
+        id: rightButtons
+        width: 42
+        anchors.top: buttons.top
+        anchors.bottom: parent.bottom
+        anchors.right: parent.right
+        margin-right: 0
+
+        UIWidget
+          id: exitButtonTab
+          size: 20 20
+          image-source: /images/ui/button-logout-up
+          anchors.top: parent.top
+          anchors.right: parent.right
+          tooltip: Exit
+          @onClick: modules.game_interface.tryLogout()
+
+          $pressed:
+            image-source: /images/ui/button-logout-down
+
+        UIWidget
+          id: optionsButtonTab
+          size: 20 20
+          image-source: /images/ui/button-options-up
+          anchors.top: parent.top
+          anchors.right: exitButtonTab.left
+          margin-right: 3
+          tooltip: Options
+          @onClick: modules.client_options.toggle()
+
+          $pressed:
+            image-source: /images/ui/button-options-down
+
+        InventoryButton
+          !text: tr('Hotkeys')
+          anchors.top: exitButtonTab.bottom
+          anchors.right: parent.right
+          margin-top: 5
+          @onClick: modules.game_hotkeys.toggle()
+
+        InventoryButton
+          id: myprojectHallButton
+          !text: tr('Hall')
+          color: white
+          anchors.top: prev.bottom
+          anchors.right: parent.right
+          margin-top: 2
+          image-source: /images/topbuttons/yellow
+          image-clip: 0 0 43 20
+          @onClick: modules.game_myproject_hall.confirmTeleport()
+
+          $pressed:
+            image-clip: 0 20 43 20
+
+          $on:
+            image-clip: 0 20 43 20
+
+          $hover !disabled !pressed !on:
+            image-clip: 0 0 43 20
+
+        InventoryButton
+          id: prizesButton
+          anchors.top: prev.bottom
+          anchors.right: parent.right
+          margin-top: 2
+          size: 43 20
+          image-source: /images/topbuttons/red
+          image-clip: 0 0 43 20
+          tooltip: Prizes
+          @onClick: modules.game_prizes.toggle()
+
+          UIWidget
+            size: 18 18
+            anchors.horizontalCenter: parent.horizontalCenter
+            anchors.verticalCenter: parent.verticalCenter
+            image-source: /images/ui/icons_atlas
+            image-clip: 36 72 18 18
+            image-color: #ffffff
+            phantom: true
+
+          $pressed:
+            image-clip: 0 20 43 20
+
+          $on:
+            image-clip: 0 20 43 20
+
+          $hover !disabled !pressed !on:
+            image-clip: 0 0 43 20
+
+      Button
+        id: pix_marketButtonTab
+        font: cipsoftFont
+        height: 20
+        anchors.left: parent.left
+        anchors.right: parent.right
+        anchors.top: buttons.bottom
+        margin-top: 9
+        margin-left: -2
+        margin-right: 0
+        image-source: /images/topbuttons/pix_market
+        image-clip: 0 0 155 20
+        tooltip: PIX Market
+        image-border: 2
+        @onClick: modules.game_pix_market.toggle()
+
+        $pressed:
+          image-clip: 0 20 155 20
+
+        $on:
+          image-clip: 0 20 155 20
+
+        $hover !disabled !pressed !on:
+          image-clip: 0 0 155 20

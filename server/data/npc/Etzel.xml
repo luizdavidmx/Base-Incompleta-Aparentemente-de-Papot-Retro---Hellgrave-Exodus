@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<npc name="Etzel" script="Etzel.lua" walkinterval="2000" floorchange="0">
+	<health now="100" max="100" />
+	<look type="66" head="0" body="0" legs="0" feet="0" addons="0" />
+	<parameters>
+		<parameter key="message_greet" value="Hello |PLAYERNAME|. Im selling a lot of potions but also buy a vial ask me for a {trade}." />
+		<parameter key="module_shop" value="1" />
+		<parameter key="message_farewell" value="Take care of you, young one. coughs" />
+		<parameter key="message_walkaway" value="Take care of you, young one. coughs" />
+		<parameter key="shop_buyable" value="
+			blank rune,2260,10;
+			vial of lifefluid,28328,60;
+			vial of manafluid,28327,100;" />
+		<parameter key="shop_sellable" value="
+			vial,2006,5;" />
+	</parameters>
+</npc>

@@ -1,0 +1,41 @@
+UIWidget
+  id: game_stats
+  anchors.top: parent.top
+  anchors.left: parent.left
+  margin-left: 3
+  size: 220 130
+  visible: false
+  layout:
+    type: verticalBox  
+  
+  Label
+    id: fps
+    font: verdana-11px-rounded
+
+  Label
+    id: ping
+    font: verdana-11px-rounded
+
+  Label
+    id: players
+    font: verdana-11px-rounded
+
+  Panel
+    id: tvBonus
+    height: 24
+    visible: false
+    UIWidget
+      id: tvIcon
+      size: 24 24
+      anchors.left: parent.left
+      anchors.verticalCenter: parent.verticalCenter
+      image-source: /images/game/tv/hud-pc
+    Label
+      id: tvBonusText
+      anchors.left: tvIcon.right
+      anchors.verticalCenter: parent.verticalCenter
+      margin-left: 4
+      font: verdana-11px-rounded
+      color: #7dff7d
+      text-auto-resize: true
+      !text: tr(': 2% XP Bonus')

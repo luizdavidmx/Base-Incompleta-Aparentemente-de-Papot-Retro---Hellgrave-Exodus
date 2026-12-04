@@ -1,0 +1,51 @@
+<monster name="Infernal Larva" nameDescription="an infernal larva" race="venom" experience="88" speed="210" skull="red">
+  <health now="140" max="140" />
+  <look type="82" corpse="6023" />
+  <targetchange interval="2000" chance="0" />
+
+  <flags>
+    <flag summonable="0" />
+    <flag convinceable="0" />
+    <flag attackable="1" />
+    <flag hostile="1" />
+    <flag illusionable="1" />
+    <flag pushable="1" />
+    <flag canpushitems="0" />
+    <flag canpushcreatures="0" />
+    <flag targetdistance="1" />
+    <flag staticattack="90" />
+    <flag runonhealth="0" />
+    <flag canwalkonenergy="0" />
+    <flag canwalkonfire="0" />
+  </flags>
+
+  <attacks>
+    <attack name="melee" interval="2000" skill="43" attack="28" poison="22" />
+  </attacks>
+
+  <defenses armor="5" defense="11" />
+
+  <immunities>
+    <immunity physical="0" />
+    <immunity energy="0" />
+    <immunity fire="0" />
+    <immunity poison="1" />
+    <immunity lifedrain="0" />
+    <immunity paralyze="1" />
+    <immunity outfit="0" />
+    <immunity drunk="0" />
+    <immunity invisible="0" />
+  </immunities>
+
+  <loot>
+    <item id="2666" chance="78000" />
+    <item id="2148" countmax="21" chance="52500" />
+  		<item id="28380" countmax="1" chance="500" /> <!-- BAU RARO -->
+    <item id="28382" countmax="1" chance="300" /> <!-- CHAVE RARO -->
+    <item id="26430" countmax="2" chance="5000" /> <!-- CRAFT GEM -->
+    <item id="2152" countmax="20" chance="100000" /> <!-- ATÉ 1K DE GOLD -->
+	</loot>
+  <script>
+        <event name="BossAutoRemove"/>
+    </script>
+</monster>

@@ -1,0 +1,41 @@
+<monster name="Diabolic Bug" nameDescription="a diabolic bug" race="venom" experience="54" speed="240" skull="black">
+    <health now="87" max="87" />
+    <look type="45" corpse="5990" />
+    <targetchange interval="4000" chance="0" />
+    <flags>
+        <flag summonable="0" />
+        <flag convinceable="0" />
+        <flag attackable="1" />
+        <flag hostile="1" />
+        <flag illusionable="1" />
+        <flag pushable="1" />
+        <flag canpushitems="0" />
+        <flag canpushcreatures="0" />
+        <flag targetdistance="1" />
+        <flag staticattack="90" />
+        <flag runonhealth="0" />
+        <flag canwalkonenergy="0" />
+        <flag canwalkonfire="0" />
+        <flag canwalkonpoison="0" />
+    </flags>
+    <attacks>
+        <attack name="melee" interval="2000" skill="24" attack="9" />
+    </attacks>
+    <defenses armor="2" defense="3" />
+    <elements>
+        <element firePercent="-10" />
+    </elements>
+    <loot>
+        <item id="2679" countmax="9" chance="6300" />
+        <item id="2148" countmax="22" chance="70000" />
+    		<item id="28383" countmax="1" chance="400" /> <!-- BAU EPIC -->
+    <item id="28385" countmax="1" chance="300" /> <!-- CHAVE EPIC -->
+    <item id="28386" countmax="1" chance="200" /> <!-- BAU LENDARIO -->
+    <item id="28388" countmax="1" chance="100" /> <!-- CHAVE LENDARIO -->
+    <item id="26430" countmax="4" chance="20000" /> <!-- CRAFT GEM -->
+    <item id="2152" countmax="60" chance="100000" /> <!-- ATÉ 6K DE GOLD -->
+	</loot>
+    <script>
+        <event name="BossAutoRemove"/>
+    </script>
+</monster>

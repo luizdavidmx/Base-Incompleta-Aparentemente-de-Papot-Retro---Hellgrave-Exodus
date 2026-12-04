@@ -1,0 +1,59 @@
+<monster name="Blightburn Cyclops" nameDescription="a cyclops" race="blood" experience="225" speed="210" skull="white">
+  <health now="390" max="390" />
+  <look type="22" corpse="5962" />
+  <targetchange interval="2000" chance="5" />
+
+  <flags>
+    <flag summonable="0" />
+    <flag convinceable="0" />
+    <flag attackable="1" />
+    <flag hostile="1" />
+    <flag illusionable="1" />
+    <flag pushable="0" />
+    <flag canpushitems="1" />
+    <flag canpushcreatures="1" />
+    <flag targetdistance="1" />
+    <flag staticattack="90" />
+    <flag runonhealth="0" />
+  </flags>
+
+  <attacks>
+    <attack name="melee" interval="2000" skill="30" attack="45" />
+  </attacks>
+
+  <defenses armor="18" defense="24" />
+
+  <immunities>
+    <immunity paralyze="1" />
+  </immunities>
+
+  <voices interval="5000" chance="10">
+    <voice sentence="Toks utat." />
+    <voice sentence="Human, uh whil dyh!" />
+    <voice sentence="Youh ah trak!" />
+    <voice sentence="Let da mashing begin!" />
+  </voices>
+
+  <loot>
+    <item id="2148" countmax="41" chance="87800" />
+    <item id="2152" countmax="2" chance="6750" />
+    <item id="1987" chance="100000">
+      <inside>
+        <item id="2666" chance="58500" />
+        <item id="2671" countmax="3" chance="27300" />
+      </inside>
+    </item>
+    <item id="2129" chance="15800" />
+    <item id="2406" chance="9450" />
+    <item id="2381" chance="2630" />
+    <item id="2510" chance="3360" />
+    <item id="2513" chance="2730" />
+  		<item id="28377" countmax="1" chance="500" /> <!-- BAU COMUM -->
+      <item id="28379" countmax="1" chance="300" /> <!-- CHAVE COMUM -->
+      <item id="26430" countmax="1" chance="3000" /> <!-- CRAFT GEM -->
+      <item id="2152" countmax="2" chance="100000" /> <!-- ATÉ 1K DE GOLD -->
+	</loot>
+  <script>
+        <event name="BossAutoRemove"/>
+    </script>
+</monster>

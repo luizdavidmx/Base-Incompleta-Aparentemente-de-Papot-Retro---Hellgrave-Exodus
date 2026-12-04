@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<monster name="Soulless Priestess" nameDescription="a soulless priestess" race="undead" experience="0" speed="200">
+	<health now="1500" max="1500"/>
+	<look type="58" corpse="0"/>
+	<!-- AJUSTAR: coloca um outfit/look real, esse "0" e so placeholder -->
+	<targetchange interval="2000" chance="10"/>
+	<flags>
+		<flag summonable="0"/>
+		<flag attackable="1"/>
+		<flag hostile="1"/>
+		<flag illusionable="0"/>
+		<flag convinceable="0"/>
+		<flag pushable="0"/>
+		<flag canpushitems="0"/>
+		<flag canpushcreatures="0"/>
+		<flag targetdistance="5"/>
+		<flag staticattack="90"/>
+		<flag runonhealth="0"/>
+		<flag canwalkonenergy="1"/>
+		<flag canwalkonfire="1"/>
+		<flag canwalkonpoison="1"/>
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" skill="65" attack="20" poison="250"/>
+		<attack name="physical" interval="2000" chance="25" range="7" min="-55" max="-95">
+			<attribute key="shootEffect" value="death"/>
+		</attack>
+		<attack name="death" interval="2000" chance="14" length="8" spread="0" min="-60" max="-142">
+			<attribute key="areaEffect" value="blackspark"/>
+		</attack>
+		<attack name="manadrain" interval="1000" chance="25" range="7" min="-60" max="-120">
+			<attribute key="areaEffect" value="redshimmer"/>
+		</attack>
+	</attacks>
+	<defenses armor="15" defense="20"/>
+	<immunities>
+		<immunity physical="0"/>
+		<immunity energy="0"/>
+		<immunity fire="0"/>
+		<immunity poison="0"/>
+		<immunity lifedrain="0"/>
+		<immunity paralyze="0"/>
+		<immunity outfit="1"/>
+		<immunity drunk="1"/>
+		<immunity invisible="1"/>
+	</immunities>
+</monster>

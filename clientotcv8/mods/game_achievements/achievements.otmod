@@ -1,0 +1,10 @@
+Module
+  name: game_achievements
+  description: Game Achievements
+  author: My Project
+  website: https://myproject.com.br/
+  sandboxed: true
+  autoload: true
+  scripts: [ achievements ]
+  @onLoad: init()
+  @onUnload: terminate()

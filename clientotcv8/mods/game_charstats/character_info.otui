@@ -1,0 +1,338 @@
+// =====================================================
+// Janela de Character Info. Segue a MESMA pegada visual do
+// char_bazar_detail.otui / pix_market.otui ja usados no projeto
+// (cores, fontes, image-source de painel/janela, padrao
+// ScrollablePanel + VerticalScrollBar).
+//
+// ADAPTAR: cores/fontes/imagens abaixo sao copiadas 1:1 do que ja
+// existe no projeto - se o tema mudou, ajustar aqui tambem.
+// =====================================================
+
+// Uma linha de texto pros cards de status (Ataque/Defesa/Skills) - COM
+// icone, mesmo padrao do AttrIconRow ja usado no pix_market.otui.
+CharInfoStatRow < UIWidget
+  font: verdana-11px-rounded
+  color: #cccccc
+  phantom: true
+  height: 19
+  text-offset: 24 0
+  text-horizontal-auto-resize: true
+  text-align: left
+  margin-top: 2
+
+  UIWidget
+    id: icon
+    anchors.left: parent.left
+    anchors.verticalCenter: parent.verticalCenter
+    size: 19 19
+    image-source: icons
+    phantom: true
+
+// Titulo de sub-secao dentro de um card (ex: "Resistencias").
+CharInfoSectionLabel < Label
+  height: 14
+  text-align: center
+  font: verdana-11px-rounded
+  color: #ffd700
+  text: ""
+
+// Um botao da lista de outfits desbloqueadas no seletor da direita.
+OutfitSelectRow < Button
+  height: 24
+  font: verdana-11px-rounded
+  text-align: left
+  text-offset: 8 0
+
+MainWindow
+  id: characterInfoWindow
+  size: 860 600
+  text: Character Info
+  image-source: /images/ui/window
+  image-border: 6
+  image-border-top: 27
+  text-offset: 0 3
+  draggable: true
+
+  Button
+    id: closeButton
+    anchors.top: parent.top
+    anchors.right: parent.right
+    size: 14 14
+    margin: 3
+    image-source: /images/ui/miniwindow_buttons
+    image-clip: 28 0 14 14
+
+  Button
+    id: refreshButton
+    anchors.top: parent.top
+    anchors.left: parent.left
+    margin: 3
+    width: 78
+    height: 18
+    font: verdana-11px-rounded
+    text: Atualizar
+
+  // Auto-refresh: mostra a que horas foi a ultima atualizacao, so pra
+  // feedback visual - opcional, nao afeta a logica.
+  Label
+    id: lastUpdateLabel
+    anchors.top: parent.top
+    anchors.left: refreshButton.right
+    anchors.verticalCenter: refreshButton.verticalCenter
+    margin-left: 8
+    height: 14
+    font: verdana-11px-rounded
+    color: #888888
+    text: ""
+
+  // ───────────────────────── COLUNA ESQUERDA ─────────────────────────
+  Panel
+    id: leftColumn
+    anchors.top: parent.top
+    anchors.left: parent.left
+    anchors.bottom: parent.bottom
+    margin-top: 34
+    margin-left: 14
+    margin-bottom: 14
+    width: 250
+    phantom: true
+
+    Panel
+      id: outfitFrame
+      anchors.top: parent.top
+      anchors.horizontalCenter: parent.horizontalCenter
+      size: 84 84
+      image-source: /images/ui/item-blessed
+      image-border: 6
+      phantom: false
+
+      UICreature
+        id: outfit
+        anchors.centerIn: parent
+        size: 64 64
+        phantom: true
+
+    Label
+      id: nameLabel
+      anchors.top: outfitFrame.bottom
+      anchors.horizontalCenter: parent.horizontalCenter
+      margin-top: 6
+      width: 250
+      height: 16
+      text-align: center
+      font: terminus-14px-bold
+      color: #ffd700
+      text: ""
+
+    CharInfoSectionLabel
+      id: offensiveTitle
+      anchors.top: nameLabel.bottom
+      anchors.left: parent.left
+      anchors.right: parent.right
+      margin-top: 12
+      text: "ATAQUE (EXTRA)"
+
+    ScrollablePanel
+      id: offensiveScroll
+      anchors.top: offensiveTitle.bottom
+      anchors.left: parent.left
+      anchors.right: parent.right
+      anchors.bottom: parent.bottom
+      margin-top: 6
+      padding-right: 16
+      vertical-scrollbar: offensiveScrollBar
+      layout:
+        type: verticalBox
+        spacing: 3
+
+    VerticalScrollBar
+      id: offensiveScrollBar
+      anchors.top: offensiveScroll.top
+      anchors.bottom: offensiveScroll.bottom
+      anchors.right: offensiveScroll.right
+      margin-right: 2
+      step: 16
+      pixels-scroll: true
+
+  // ───────────────────────── COLUNA CENTRO ─────────────────────────
+  Panel
+    id: centerColumn
+    anchors.top: parent.top
+    anchors.left: leftColumn.right
+    anchors.bottom: parent.bottom
+    margin-top: 34
+    margin-left: 12
+    margin-bottom: 14
+    width: 300
+    phantom: true
+
+    CharInfoSectionLabel
+      id: skillsTitle
+      anchors.top: parent.top
+      anchors.left: parent.left
+      anchors.right: parent.right
+      text: "SKILLS (EXTRA)"
+
+    ScrollablePanel
+      id: skillsScroll
+      anchors.top: skillsTitle.bottom
+      anchors.left: parent.left
+      anchors.right: parent.right
+      margin-top: 6
+      height: 250
+      padding-right: 16
+      vertical-scrollbar: skillsScrollBar
+      layout:
+        type: verticalBox
+        spacing: 3
+
+    VerticalScrollBar
+      id: skillsScrollBar
+      anchors.top: skillsScroll.top
+      anchors.bottom: skillsScroll.bottom
+      anchors.right: skillsScroll.right
+      margin-right: 2
+      step: 16
+      pixels-scroll: true
+
+    CharInfoSectionLabel
+      id: defensiveTitle
+      anchors.top: skillsScroll.bottom
+      anchors.left: parent.left
+      anchors.right: parent.right
+      margin-top: 12
+      text: "DEFESAS (EXTRA)"
+
+    ScrollablePanel
+      id: defensiveScroll
+      anchors.top: defensiveTitle.bottom
+      anchors.left: parent.left
+      anchors.right: parent.right
+      anchors.bottom: parent.bottom
+      margin-top: 6
+      padding-right: 16
+      vertical-scrollbar: defensiveScrollBar
+      layout:
+        type: verticalBox
+        spacing: 3
+
+    VerticalScrollBar
+      id: defensiveScrollBar
+      anchors.top: defensiveScroll.top
+      anchors.bottom: defensiveScroll.bottom
+      anchors.right: defensiveScroll.right
+      margin-right: 2
+      step: 16
+      pixels-scroll: true
+
+  // ───────────────────────── COLUNA DIREITA ─────────────────────────
+  Panel
+    id: rightColumn
+    anchors.top: parent.top
+    anchors.left: centerColumn.right
+    anchors.right: parent.right
+    anchors.bottom: parent.bottom
+    margin-top: 34
+    margin-left: 12
+    margin-right: 14
+    margin-bottom: 14
+    phantom: true
+
+    Panel
+      id: previewOutfitFrame
+      anchors.top: parent.top
+      anchors.horizontalCenter: parent.horizontalCenter
+      size: 84 84
+      image-source: /images/ui/item-blessed
+      image-border: 6
+      phantom: false
+
+      UICreature
+        id: previewOutfit
+        anchors.centerIn: parent
+        size: 64 64
+        phantom: true
+
+    Label
+      id: previewNameLabel
+      anchors.top: previewOutfitFrame.bottom
+      anchors.horizontalCenter: parent.horizontalCenter
+      margin-top: 6
+      width: 220
+      height: 16
+      text-align: center
+      font: terminus-14px-bold
+      color: #55ccff
+      text: "Nenhuma outfit ativa"
+
+    CharInfoSectionLabel
+      id: selectorTitle
+      anchors.top: previewNameLabel.bottom
+      anchors.left: parent.left
+      anchors.right: parent.right
+      margin-top: 10
+      text: "SUAS OUTFITS"
+
+    ScrollablePanel
+      id: selectorScroll
+      anchors.top: selectorTitle.bottom
+      anchors.left: parent.left
+      anchors.right: parent.right
+      margin-top: 6
+      height: 130
+      padding-right: 16
+      vertical-scrollbar: selectorScrollBar
+      layout:
+        type: verticalBox
+        spacing: 3
+
+    VerticalScrollBar
+      id: selectorScrollBar
+      anchors.top: selectorScroll.top
+      anchors.bottom: selectorScroll.bottom
+      anchors.right: selectorScroll.right
+      margin-right: 2
+      step: 16
+      pixels-scroll: true
+
+    CharInfoSectionLabel
+      id: attributesTitle
+      anchors.top: selectorScroll.bottom
+      anchors.left: parent.left
+      anchors.right: parent.right
+      margin-top: 10
+      text: "ATRIBUTOS DESSA OUTFIT"
+
+    ScrollablePanel
+      id: attributesScroll
+      anchors.top: attributesTitle.bottom
+      anchors.left: parent.left
+      anchors.right: parent.right
+      anchors.bottom: saveButton.top
+      margin-top: 6
+      margin-bottom: 8
+      padding-right: 16
+      vertical-scrollbar: attributesScrollBar
+      layout:
+        type: verticalBox
+        spacing: 3
+
+    VerticalScrollBar
+      id: attributesScrollBar
+      anchors.top: attributesScroll.top
+      anchors.bottom: attributesScroll.bottom
+      anchors.right: attributesScroll.right
+      margin-right: 2
+      step: 16
+      pixels-scroll: true
+
+    Button
+      id: saveButton
+      anchors.left: parent.left
+      anchors.right: parent.right
+      anchors.bottom: parent.bottom
+      height: 26
+      font: almendra-14px
+      color: #55ff88
+      text: Salvar
+      enabled: false

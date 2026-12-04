@@ -1,0 +1,74 @@
+<monster name="Blightburn Ghoul" nameDescription="a blightburn ghoul" race="blood" experience="85" speed="160" skull="white">
+<health now="150" max="150" />
+<look type="18" corpse="5976" />
+<targetchange interval="4000" chance="0" />
+<flags>
+<flag summonable="0" />
+<flag attackable="1" />
+<flag hostile="1" />
+<flag illusionable="1" />
+<flag convinceable="0" />
+<flag pushable="0" />
+<flag canpushitems="1" />
+<flag canpushcreatures="0" />
+<flag targetdistance="1" />
+<flag staticattack="90" />
+<flag runonhealth="0" />
+<flag canwalkonenergy="0" />
+<flag canwalkonfire="0" />
+<flag canwalkonpoison="0" />
+</flags>
+<attacks>
+<attack name="melee" interval="2000" skill="30" attack="28" />
+<attack name="lifedrain" interval="2000" chance="12" range="1" min="-22" max="-37" />
+</attacks>
+<defenses armor="5" defense="12">
+<defense name="healing" interval="2000" chance="13" min="9" max="15">
+<attribute key="areaEffect" value="blueshimmer" />
+</defense>
+</defenses>
+<immunities>
+<immunity physical="0" />
+<immunity energy="0" />
+<immunity fire="0" />
+<immunity poison="1" />
+<immunity lifedrain="1" />
+<immunity paralyze="1" />
+<immunity outfit="1" />
+<immunity drunk="1" />
+<immunity invisible="1" />
+</immunities>
+<loot>
+    <item id="1987" chance="100000">
+
+        <inside>
+            <item id="2403" chance="5250" />
+
+            <item id="2473" chance="2800" />
+
+            <item id="2168" chance="140" />
+
+            <item id="2460" chance="14000" />
+
+        </inside>
+    </item>
+    <item id="2483" chance="1260" />
+
+    <item id="2050" chance="58500" />
+
+    <item id="2229" chance="105" />
+
+    <item id="2148" countmax="27" chance="45000" />
+
+    
+
+		<item id="28377" countmax="1" chance="500" /> <!-- BAU COMUM -->
+      <item id="28379" countmax="1" chance="300" /> <!-- CHAVE COMUM -->
+      <item id="26430" countmax="1" chance="3000" /> <!-- CRAFT GEM -->
+      <item id="2152" countmax="2" chance="100000" /> <!-- ATÉ 1K DE GOLD -->
+	</loot>
+
+<script>
+        <event name="BossAutoRemove"/>
+    </script>
+</monster>

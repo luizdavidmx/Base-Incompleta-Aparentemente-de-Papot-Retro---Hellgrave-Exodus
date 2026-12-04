@@ -1,0 +1,801 @@
+SimpleForgeSmallSlot < Panel
+  virtual: true
+  size: 52 52
+  image-source: /images/ui/item-blessed
+  image-border: 6
+  phantom: false
+  focusable: false
+
+MainWindow
+  id: simpleForgeWindow
+  text: Craft System
+  font: almendra-14px
+  size: 400 730
+  image-source: /images/ui/window
+  image-border-left: 100
+  image-border-right: 100
+  image-border-top: 50
+  image-border-bottom: 50
+  draggable: true
+
+  Label
+    id: forgeTitleLabel
+    anchors.top: parent.top
+    anchors.horizontalCenter: parent.horizontalCenter
+    margin-top: 8
+    width: 340
+    height: 18
+    text-align: center
+    font: terminus-14px-bold
+    color: #ffd700
+    text: "The Forge"
+
+  // ── Botao pra abrir a janela de Transferir Raridade (canto superior
+  // direito, nao disputa espaco com o resto do layout) ──────────────────
+  Button
+    id: openTransferButton
+    anchors.top: parent.top
+    anchors.right: parent.right
+    margin-top: 8
+    margin-right: 10
+    width: 92
+    height: 20
+    font: almendra-14px
+    text: Transferir
+
+  Label
+    id: upgradeInfoLabel
+    anchors.top: forgeTitleLabel.bottom
+    anchors.horizontalCenter: parent.horizontalCenter
+    margin-top: 4
+    width: 340
+    height: 16
+    text-align: center
+    font: almendra-14px
+    color: #aaaaaa
+    text: "Coloque um item no slot para comecar."
+
+  Panel
+    id: mainSlotWrapper
+    anchors.top: prev.bottom
+    anchors.horizontalCenter: parent.horizontalCenter
+    margin-top: 14
+    width: 88
+    height: 88
+    phantom: false
+    clipping: false
+    focusable: false
+
+    Panel
+      id: mainSlot
+      anchors.fill: parent
+      image-source: /images/ui/item-blessed
+      image-border: 6
+      phantom: false
+      focusable: false
+
+      UIItem
+        id: mainItem
+        anchors.centerIn: parent
+        size: 60 60
+        focusable: false
+        phantom: false
+        visible: true
+
+    Button
+      id: removeItemButton
+      anchors.top: mainSlot.top
+      anchors.left: mainSlot.left
+      margin-top: -6
+      margin-left: -6
+      width: 16
+      height: 16
+      text: X
+      always-on-top: true
+      phantom: false
+      focusable: false
+      visible: false
+
+  // ── Seletor de modo ──────────────────────────────────────────────────────
+  Panel
+    id: modePanel
+    anchors.top: mainSlotWrapper.bottom
+    anchors.horizontalCenter: parent.horizontalCenter
+    margin-top: 10
+    width: 360
+    height: 26
+    phantom: true
+    focusable: false
+
+    Button
+      id: modeRarityBtn
+      anchors.top: parent.top
+      anchors.left: parent.left
+      width: 115
+      height: 26
+      font: almendra-14px
+      text: Upar Raridade
+      focusable: false
+
+    Button
+      id: modeAttrBtn
+      anchors.top: parent.top
+      anchors.horizontalCenter: parent.horizontalCenter
+      width: 115
+      height: 26
+      font: almendra-14px
+      text: Upar Atributos
+      focusable: false
+
+    Button
+      id: modeRerollBtn
+      anchors.top: parent.top
+      anchors.right: parent.right
+      width: 115
+      height: 26
+      font: almendra-14px
+      text: Rerolar
+      focusable: false
+
+  Label
+    id: materialsTitle
+    anchors.top: modePanel.bottom
+    anchors.horizontalCenter: parent.horizontalCenter
+    margin-top: 10
+    width: 340
+    height: 16
+    text-align: center
+    font: terminus-14px-bold
+    color: #cccccc
+    text: "Materiais necessarios"
+
+  Panel
+    id: stoneWrapper
+    anchors.top: materialsTitle.bottom
+    anchors.horizontalCenter: parent.horizontalCenter
+    margin-top: 10
+    margin-right: 70
+    width: 130
+    height: 86
+    phantom: false
+    clipping: false
+    focusable: false
+
+    Label
+      id: stoneCaptionLabel
+      anchors.top: parent.top
+      anchors.horizontalCenter: parent.horizontalCenter
+      width: 120
+      height: 14
+      text-align: center
+      font: almendra-14px
+      color: #999999
+      text: ""
+
+    SimpleForgeSmallSlot
+      id: stoneSlot
+      anchors.top: stoneCaptionLabel.bottom
+      anchors.horizontalCenter: parent.horizontalCenter
+      margin-top: 2
+      focusable: false
+
+      UIItem
+        id: stoneItem
+        anchors.centerIn: parent
+        size: 38 38
+        focusable: false
+        phantom: false
+        visible: false
+
+    Label
+      id: stoneLabel
+      anchors.top: stoneSlot.bottom
+      anchors.horizontalCenter: parent.horizontalCenter
+      margin-top: 2
+      width: 130
+      height: 16
+      text-align: center
+      font: almendra-14px
+      color: #88ccff
+      text: ""
+
+  Panel
+    id: goldWrapper
+    anchors.top: materialsTitle.bottom
+    anchors.horizontalCenter: parent.horizontalCenter
+    margin-top: 10
+    margin-left: 70
+    width: 130
+    height: 86
+    phantom: false
+    clipping: false
+    focusable: false
+
+    Label
+      id: goldCaptionLabel
+      anchors.top: parent.top
+      anchors.horizontalCenter: parent.horizontalCenter
+      width: 120
+      height: 14
+      text-align: center
+      font: almendra-14px
+      color: #999999
+      text: ""
+
+    SimpleForgeSmallSlot
+      id: goldSlot
+      anchors.top: goldCaptionLabel.bottom
+      anchors.horizontalCenter: parent.horizontalCenter
+      margin-top: 2
+      focusable: false
+
+      UIItem
+        id: goldItem
+        anchors.centerIn: parent
+        size: 38 38
+        focusable: false
+        phantom: false
+        visible: false
+
+    Label
+      id: goldLabel
+      anchors.top: goldSlot.bottom
+      anchors.horizontalCenter: parent.horizontalCenter
+      margin-top: 2
+      width: 130
+      height: 16
+      text-align: center
+      font: almendra-14px
+      color: #ffee55
+      text: ""
+
+  // ── Card de atributos: fundo transparente, sempre visivel (3 abas),
+  // conteudo centralizado via text-horizontal-auto-resize.
+  Panel
+    id: attrsPanel
+    anchors.top: stoneWrapper.bottom
+    anchors.horizontalCenter: parent.horizontalCenter
+    margin-top: 8
+    width: 320
+    height: 142
+    phantom: true
+    focusable: false
+
+    UIWidget
+      id: attr0Label
+      anchors.top: parent.top
+      anchors.horizontalCenter: parent.horizontalCenter
+      margin-top: 10
+      height: 19
+      font: almendra-14px
+      color: #aaaaaa
+      phantom: false
+      text-offset: 26 0
+      text-horizontal-auto-resize: true
+      text-align: left
+      text: ""
+
+      UIWidget
+        id: attr0Icon
+        anchors.left: parent.left
+        anchors.verticalCenter: parent.verticalCenter
+        image-source: icons
+        phantom: true
+        size: 19 19
+        visible: false
+
+      Label
+        id: attr0MaxLabel
+        anchors.left: parent.right
+        anchors.verticalCenter: parent.verticalCenter
+        margin-left: 6
+        height: 19
+        font: almendra-14px
+        color: #ff6666
+        text: ""
+
+    UIWidget
+      id: attr1Label
+      anchors.top: attr0Label.bottom
+      anchors.horizontalCenter: parent.horizontalCenter
+      margin-top: 6
+      height: 19
+      font: almendra-14px
+      color: #aaaaaa
+      phantom: false
+      text-offset: 26 0
+      text-horizontal-auto-resize: true
+      text-align: left
+      text: ""
+
+      UIWidget
+        id: attr1Icon
+        anchors.left: parent.left
+        anchors.verticalCenter: parent.verticalCenter
+        image-source: icons
+        phantom: true
+        size: 19 19
+        visible: false
+
+      Label
+        id: attr1MaxLabel
+        anchors.left: parent.right
+        anchors.verticalCenter: parent.verticalCenter
+        margin-left: 6
+        height: 19
+        font: almendra-14px
+        color: #ff6666
+        text: ""
+
+    UIWidget
+      id: attr2Label
+      anchors.top: attr1Label.bottom
+      anchors.horizontalCenter: parent.horizontalCenter
+      margin-top: 6
+      height: 19
+      font: almendra-14px
+      color: #aaaaaa
+      phantom: false
+      text-offset: 26 0
+      text-horizontal-auto-resize: true
+      text-align: left
+      text: ""
+
+      UIWidget
+        id: attr2Icon
+        anchors.left: parent.left
+        anchors.verticalCenter: parent.verticalCenter
+        image-source: icons
+        phantom: true
+        size: 19 19
+        visible: false
+
+      Label
+        id: attr2MaxLabel
+        anchors.left: parent.right
+        anchors.verticalCenter: parent.verticalCenter
+        margin-left: 6
+        height: 19
+        font: almendra-14px
+        color: #ff6666
+        text: ""
+
+    UIWidget
+      id: attr3Label
+      anchors.top: attr2Label.bottom
+      anchors.horizontalCenter: parent.horizontalCenter
+      margin-top: 6
+      height: 19
+      font: almendra-14px
+      color: #aaaaaa
+      phantom: false
+      text-offset: 26 0
+      text-horizontal-auto-resize: true
+      text-align: left
+      text: ""
+
+      UIWidget
+        id: attr3Icon
+        anchors.left: parent.left
+        anchors.verticalCenter: parent.verticalCenter
+        image-source: icons
+        phantom: true
+        size: 19 19
+        visible: false
+
+      Label
+        id: attr3MaxLabel
+        anchors.left: parent.right
+        anchors.verticalCenter: parent.verticalCenter
+        margin-left: 6
+        height: 19
+        font: almendra-14px
+        color: #ff6666
+        text: ""
+
+    UIWidget
+      id: attr4Label
+      anchors.top: attr3Label.bottom
+      anchors.horizontalCenter: parent.horizontalCenter
+      margin-top: 6
+      height: 19
+      font: almendra-14px
+      color: #aaaaaa
+      phantom: false
+      text-offset: 26 0
+      text-horizontal-auto-resize: true
+      text-align: left
+      text: ""
+
+      UIWidget
+        id: attr4Icon
+        anchors.left: parent.left
+        anchors.verticalCenter: parent.verticalCenter
+        image-source: icons
+        phantom: true
+        size: 19 19
+        visible: false
+
+      Label
+        id: attr4MaxLabel
+        anchors.left: parent.right
+        anchors.verticalCenter: parent.verticalCenter
+        margin-left: 6
+        height: 19
+        font: almendra-14px
+        color: #ff6666
+        text: ""
+
+  // ── Slot Extra / Gema: sempre visivel (3 abas), mostra status + os dois
+  // botoes (Comprar Slot / Remover Gema - nunca os dois ao mesmo tempo).
+  Panel
+    id: gemSlotPanel
+    anchors.top: attrsPanel.bottom
+    anchors.horizontalCenter: parent.horizontalCenter
+    margin-top: 8
+    width: 340
+    height: 50
+    image-source: /images/ui/panel_side
+    image-border: 8
+    phantom: false
+    focusable: false
+
+    UIItem
+      id: gemSlotItem
+      anchors.left: parent.left
+      anchors.verticalCenter: parent.verticalCenter
+      margin-left: 10
+      size: 36 36
+      focusable: false
+      phantom: false
+      visible: true
+
+    Label
+      id: gemSlotStatusLabel
+      anchors.left: parent.left
+      anchors.verticalCenter: parent.verticalCenter
+      margin-left: 54
+      width: 145
+      height: 40
+      text-wrap: true
+      font: almendra-14px
+      color: #aaaaaa
+      text: ""
+
+    Button
+      id: buySlotButton
+      anchors.right: parent.right
+      anchors.verticalCenter: parent.verticalCenter
+      margin-right: 10
+      width: 110
+      height: 30
+      font: almendra-14px
+      text: Comprar Slot
+      enabled: false
+      visible: false
+
+    Button
+      id: removeGemButton
+      anchors.right: parent.right
+      anchors.verticalCenter: parent.verticalCenter
+      margin-right: 10
+      width: 110
+      height: 30
+      font: almendra-14px
+      text: Remover Gema
+      enabled: false
+      visible: false
+
+  // ── Aba Reroll: Trocar Ordem mostra Crystal Coin + quantidade (o gold ja
+  // aparece em cima, em Materiais Necessarios). Rerolar so tem o botao (nem
+  // gold nem crystal aqui, o gold dele tambem ja esta em Materiais). Ambos
+  // ancorados no MESMO ponto que chanceLabel de proposito - nunca aparecem
+  // ao mesmo tempo, entao dividir a ancoragem evita espaco vazio reservado.
+  Panel
+    id: swapCard
+    anchors.top: gemSlotPanel.bottom
+    anchors.horizontalCenter: parent.horizontalCenter
+    margin-top: 10
+    width: 340
+    height: 50
+    image-source: /images/ui/panel_side
+    image-border: 8
+    phantom: false
+    visible: false
+    focusable: false
+
+    Panel
+      id: swapContentRow
+      anchors.centerIn: parent
+      width: 282
+      height: 32
+      phantom: true
+      focusable: false
+
+      UIItem
+        id: swapCrystalItem
+        anchors.left: parent.left
+        anchors.verticalCenter: parent.verticalCenter
+        size: 24 24
+        focusable: false
+        phantom: false
+        visible: false
+
+      Label
+        id: swapCostLabel
+        anchors.left: swapCrystalItem.right
+        anchors.verticalCenter: parent.verticalCenter
+        margin-left: 6
+        width: 50
+        height: 16
+        font: almendra-14px
+        color: #88ccff
+        text: ""
+
+      Button
+        id: swapOrderButton
+        anchors.left: swapCostLabel.right
+        anchors.verticalCenter: parent.verticalCenter
+        margin-left: 14
+        width: 150
+        height: 30
+        font: almendra-14px
+        text: Trocar Ordem
+        enabled: false
+
+      Label
+        id: swapHelpLabel
+        anchors.left: swapOrderButton.right
+        anchors.verticalCenter: parent.verticalCenter
+        margin-left: 8
+        width: 20
+        height: 20
+        text-align: center
+        font: terminus-14px-bold
+        color: #88ccff
+        phantom: false
+        text: "?"
+
+  Panel
+    id: rerollCard
+    anchors.top: swapCard.bottom
+    anchors.horizontalCenter: parent.horizontalCenter
+    margin-top: 8
+    width: 340
+    height: 50
+    image-source: /images/ui/panel_side
+    image-border: 8
+    phantom: false
+    visible: false
+    focusable: false
+
+    Panel
+      id: rerollContentRow
+      anchors.centerIn: parent
+      width: 282
+      height: 32
+      phantom: true
+      focusable: false
+
+      UIItem
+        id: rerollCrystalItem
+        anchors.left: parent.left
+        anchors.verticalCenter: parent.verticalCenter
+        size: 24 24
+        focusable: false
+        phantom: false
+        visible: false
+
+      Label
+        id: rerollCostLabel
+        anchors.left: rerollCrystalItem.right
+        anchors.verticalCenter: parent.verticalCenter
+        margin-left: 6
+        width: 50
+        height: 16
+        font: almendra-14px
+        color: #88ccff
+        text: ""
+
+      Button
+        id: rerollButton
+        anchors.left: rerollCostLabel.right
+        anchors.verticalCenter: parent.verticalCenter
+        margin-left: 14
+        width: 150
+        height: 30
+        font: almendra-14px
+        text: Rerolar Atributo
+        enabled: false
+
+      Label
+        id: rerollHelpLabel
+        anchors.left: rerollButton.right
+        anchors.verticalCenter: parent.verticalCenter
+        margin-left: 8
+        width: 20
+        height: 20
+        text-align: center
+        font: terminus-14px-bold
+        color: #88ccff
+        phantom: false
+        text: "?"
+
+  // ── Chance/Tentativas: mesmo ponto de ancoragem do swapCard de proposito
+  // (ver comentario acima) ──────────────────────────────────────────────────
+  Label
+    id: chanceLabel
+    anchors.top: gemSlotPanel.bottom
+    anchors.horizontalCenter: parent.horizontalCenter
+    margin-top: 10
+    width: 300
+    height: 18
+    text-align: center
+    font: terminus-14px-bold
+    color: #aaaaaa
+    text: "Chance: -"
+
+  Label
+    id: triesLabel
+    anchors.top: chanceLabel.bottom
+    anchors.horizontalCenter: parent.horizontalCenter
+    margin-top: 10
+    margin-right: 74
+    width: 90
+    height: 22
+    font: almendra-14px
+    color: #cccccc
+    text: "Tentativas:"
+
+  TextEdit
+    id: triesEdit
+    anchors.top: chanceLabel.bottom
+    anchors.horizontalCenter: parent.horizontalCenter
+    margin-top: 8
+    margin-left: 100
+    width: 60
+    height: 24
+    font: terminus-14px-bold
+    color: #ffffff
+    text: "1"
+    max-length: 3
+    focusable: true
+
+  // ── Rodape: Fechar sempre dead-center, no fundo da janela. Forge! agora
+  // fica ACIMA dele (nao mais do lado), maior e com icone, ocupando o
+  // espaco livre que sobrava entre o card de gema/tentativas e o rodape.
+  Button
+    id: closeButton
+    anchors.bottom: parent.bottom
+    anchors.horizontalCenter: parent.horizontalCenter
+    margin-bottom: 18
+    width: 110
+    height: 26
+    font: almendra-14px
+    text: Fechar
+
+  Button
+    id: craftButton
+    anchors.bottom: closeButton.top
+    anchors.horizontalCenter: parent.horizontalCenter
+    margin-bottom: 14
+    width: 200
+    height: 42
+    font: almendra-14px
+    text-offset: 16 0
+    text: Forge!
+    enabled: false
+
+    UIWidget
+      id: craftButtonIcon
+      anchors.left: parent.left
+      anchors.verticalCenter: parent.verticalCenter
+      margin-left: 16
+      image-source: /images/craft.png
+      phantom: true
+      size: 26 26
+
+  Label
+    id: resultLabel
+    anchors.bottom: craftButton.top
+    anchors.horizontalCenter: parent.horizontalCenter
+    margin-bottom: 8
+    width: 340
+    height: 18
+    text-align: center
+    font: terminus-14px-bold
+    color: #ffffff
+    text: ""
+
+  // ── Popup de confirmacao pra comprar o slot extra ───────────────────────
+  Panel
+    id: buySlotConfirmPopup
+    anchors.centerIn: parent
+    size: 320 150
+    image-source: /images/ui/window
+    image-border: 6
+    image-border-top: 27
+    visible: false
+    padding: 14
+    always-on-top: true
+
+    Label
+      id: buySlotConfirmText
+      anchors.top: parent.top
+      anchors.left: parent.left
+      anchors.right: parent.right
+      margin-top: 20
+      height: 60
+      text-align: center
+      text-wrap: true
+      font: almendra-14px
+      color: #ffffff
+      text: ""
+
+    Button
+      id: buySlotConfirmYesButton
+      anchors.bottom: parent.bottom
+      anchors.right: parent.horizontalCenter
+      margin-bottom: 16
+      margin-right: 8
+      width: 100
+      height: 26
+      text: Yes
+
+    Button
+      id: buySlotConfirmNoButton
+      anchors.bottom: parent.bottom
+      anchors.left: parent.horizontalCenter
+      margin-bottom: 16
+      margin-left: 8
+      width: 100
+      height: 26
+      text: No
+
+  // ── Overlay de forjar: escurece a tela, mostra o item sendo forjado com
+  // o martelo (crafting.png) batendo em cima, depois troca pra success.png
+  // ou failed.png. Todas as 3 imagens assumidas como APNG animando nativo -
+  // se o client nao tocar APNG nativo, essa e a parte que precisa trocar
+  // pra clip-cycling manual (mesmo esquema usado nos icones de atributo).
+  Panel
+    id: craftOverlay
+    anchors.fill: parent
+    background-color: #000000cc
+    phantom: false
+    focusable: false
+    visible: false
+    always-on-top: true
+
+    UIItem
+      id: craftAnimItem
+      anchors.centerIn: parent
+      size: 64 64
+      focusable: false
+      phantom: true
+      visible: true
+
+    UIWidget
+      id: craftAnimImage
+      anchors.centerIn: parent
+      size: 160 160
+      image-source: /images/crafting.png
+      margin-top: -25
+      margin-right: 28
+      phantom: true
+      visible: false
+
+    UIWidget
+      id: craftSuccessImage
+      anchors.centerIn: parent
+      size: 220 220
+      image-source: /images/success.png
+      phantom: true
+      visible: false
+
+    UIWidget
+      id: craftFailedImage
+      anchors.centerIn: parent
+      size: 220 220
+      image-source: /images/failed.png
+      phantom: true
+      visible: false

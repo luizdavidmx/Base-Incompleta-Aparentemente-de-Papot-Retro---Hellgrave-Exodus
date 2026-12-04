@@ -1,0 +1,9 @@
+Module
+  name: game_prizes
+  description: Donation and Referral Prizes
+  author: My Project
+  sandboxed: true
+  autoload: true
+  scripts: [ game_prizes ]
+  @onLoad: init()
+  @onUnload: terminate()

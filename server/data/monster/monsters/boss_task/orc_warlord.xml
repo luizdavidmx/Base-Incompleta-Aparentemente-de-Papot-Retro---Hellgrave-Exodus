@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<monster name="Alfa Orc Warlord" nameDescription="an alfa orc warlord" race="blood" experience="3350" speed="250">
+	<health now="1663" max="1663"/>
+	<look type="648" corpse="6008"/>
+	<targetchange interval="2000" chance="5"/>
+	<flags>
+		<flag summonable="0"/>
+		<flag attackable="1"/>
+		<flag hostile="1"/>
+		<flag illusionable="0"/>
+		<flag convinceable="0"/>
+		<flag pushable="0"/>
+		<flag canpushitems="1"/>
+		<flag canpushcreatures="1"/>
+		<flag targetdistance="1"/>
+		<flag staticattack="90"/>
+		<flag runonhealth="0"/>
+		<flag canwalkonenergy="0"/>
+		<flag canwalkonpoison="0"/>
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" skill="72" attack="92"/>
+		<attack name="physical" interval="2000" chance="25" range="7" min="-1" max="-162">
+			<attribute key="shootEffect" value="throwingstar"/>
+		</attack>
+	</attacks>
+	<defenses armor="20" defense="39">
+  </defenses>
+	<immunities>
+		<immunity physical="0"/>
+		<immunity energy="0"/>
+		<immunity fire="1"/>
+		<immunity poison="0"/>
+		<immunity lifedrain="0"/>
+		<immunity paralyze="0"/>
+		<immunity outfit="1"/>
+		<immunity drunk="1"/>
+		<immunity invisible="1"/>
+	</immunities>
+	<voices interval="5000" chance="10">
+		<voice sentence="Ranat Ulderek!"/>
+		<voice sentence="Orc buta bana!"/>
+		<voice sentence="Ikem rambo zambo!"/>
+		<voice sentence="Futchi maruk buta!"/>
+	</voices>
+	<loot>
+		<item id="1987" chance="100000">
+			<!-- bag -->
+			<inside>
+				<item id="2419" chance="60000"/>
+				<!-- scimitar :: Def 13 :: Atk 19 -->
+				<item id="2399" countmax="40" chance="100000"/>
+				<!-- throwing star :: Atk 30 (era 30000, x5 estourou 150000, cap 100000) -->
+				<item id="2428" chance="75000"/>
+				<!-- orcish axe :: Def 12 :: Atk 23 -->
+				<item id="2377" chance="10000"/>
+				<!-- two handed sword :: Def 25 :: Atk 30 -->
+				<item id="2490" chance="7500"/>
+				<!-- dark helmet :: Arm 6 -->
+				<item id="2497" chance="80000"/>
+				<!-- crusader helmet :: Arm 6 -->
+				<item id="2200" chance="10000"/>
+				<!-- protection amulet -->
+				<item id="2434" chance="80000"/>
+				<!-- dragon hammer -->
+				<item id="2165" chance="50000"/>
+				<!-- stealth ring -->
+			</inside>
+		</item>
+		<item id="2463" chance="30000"/>
+		<!-- plate armor :: Arm 10 -->
+		<item id="2465" chance="5000"/>
+		<!-- brass armor :: Arm 8 -->
+		<item id="2478" chance="50000"/>
+		<!-- brass legs :: Arm 8 -->
+		<item id="2647" chance="20000"/>
+		<!-- plate legs :: Arm 7 -->
+		<item id="2667" countmax="2" chance="50000"/>
+		<!-- fish -->
+		<item id="2666" countmax="2" chance="50000"/>
+		<!-- meat -->
+		<item id="2148" countmax="45" chance="95000"/>
+		<!-- gold coin -->
+	</loot>
+</monster>

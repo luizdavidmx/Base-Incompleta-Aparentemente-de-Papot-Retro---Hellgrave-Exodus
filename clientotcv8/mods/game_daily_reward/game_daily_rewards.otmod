@@ -1,0 +1,10 @@
+Module
+  name: game_daily_rewards
+  description: Daily Reward System
+  author: My Project
+  website: https://myproject.com.br/
+  sandboxed: true
+  autoload: true
+  scripts: [ game_daily_rewards ]
+  @onLoad: init()
+  @onUnload: terminate()

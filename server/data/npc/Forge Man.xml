@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<npc name="Craft Master" script="simple_forge_npc.lua" walkinterval="0" floorchange="0">
+	<health now="100" max="100" />
+	<look type="631" head="81" body="21" legs="54" feet="94" addons="0" />
+	<parameters>
+		<parameter key="module_shop" value="1" />
+		<parameter key="shop_buyable" value="
+			fragile craft hammer,28917,5000;" />
+		<parameter key="shop_sellable" value="" />
+	</parameters>
+</npc>

@@ -1,0 +1,91 @@
+<monster name="Infernal Lich" nameDescription="an infernal lich" race="undead" experience="1800" speed="270" skull="red">
+	<health now="1760" max="1760" />
+	<look type="99" corpse="6028" />
+	<targetchange interval="2000" chance="3" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="1" />
+		<flag targetdistance="1" />
+		<flag staticattack="80" />
+		<flag runonhealth="0" />
+		<flag canwalkonfire="0" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" skill="30" attack="50" poison="250" />
+		<attack name="lifedrain" interval="2000" chance="4" range="1" min="-100" max="-500">
+			<attribute key="areaEffect" value="blueshimmer" />
+		</attack>
+		<attack name="speed" interval="2000" chance="15" range="7" speedchange="-500" duration="30000">
+			<attribute key="areaEffect" value="redshimmer" />
+		</attack>
+		<attack name="lifedrain" interval="2000" chance="17" radius="3" target="0" min="-240" max="-400">
+			<attribute key="areaEffect" value="redshimmer" />
+		</attack>
+		<attack name="lifedrain" interval="2000" chance="9" length="8" spread="0" min="-200" max="-400">
+			<attribute key="areaEffect" value="redshimmer" />
+		</attack>
+		<attack name="poisoncondition" interval="2000" chance="9" length="8" spread="0" min="-600" max="-800">
+			<attribute key="areaEffect" value="greenspark" />
+		</attack>
+	</attacks>
+	<defenses armor="50" defense="60">
+		<defense name="healing" interval="2000" chance="17" min="100" max="300">
+			<attribute key="areaEffect" value="redshimmer" />
+		</defense>
+	</defenses>
+	<immunities>
+		<immunity physical="0" />
+		<immunity energy="0" />
+		<immunity fire="1" />
+		<immunity poison="1" />
+		<immunity lifedrain="1" />
+		<immunity paralyze="1" />
+		<immunity outfit="1" />
+		<immunity drunk="1" />
+		<immunity invisible="1" />
+	</immunities>
+	<summons maxSummons="4">
+		<summon name="bonebeast" interval="2000" chance="17" max="4" />
+	</summons>
+	<voices interval="5000" chance="10">
+		<voice sentence="Doomed be the living!" />
+		<voice sentence="Death awaits all!" />
+		<voice sentence="Thy living flesh offends me!" />
+		<voice sentence="Death and Decay!" />
+		<voice sentence="You will endure agony beyond thy death!" />
+		<voice sentence="Pain sweet pain!" />
+		<voice sentence="Come to me my children!" />
+	</voices>
+	<loot>
+		<item id="1987" chance="100000">
+			<inside>
+				<item id="2401" chance="100000" />
+				<item id="2214" chance="1400" />
+				<item id="2178" chance="700" />
+				<item id="2535" chance="280" />
+				<item id="2171" chance="140" />
+				<item id="2479" chance="700" />
+			</inside>
+		</item>
+		<item id="2656" chance="140" />
+		<item id="2144" chance="7000" />
+		<item id="2175" chance="14000" />
+		<item id="2237" chance="28000" />
+		<item id="2143" chance="3500" />
+		<item id="2148" countmax="72" chance="45000" />
+		<item id="2148" countmax="36" chance="60000" />
+			<item id="28380" countmax="1" chance="500" /> <!-- BAU RARO -->
+    <item id="28382" countmax="1" chance="300" /> <!-- CHAVE RARO -->
+    <item id="26430" countmax="2" chance="5000" /> <!-- CRAFT GEM -->
+    <item id="2152" countmax="20" chance="100000" /> <!-- ATÉ 1K DE GOLD -->
+	</loot>
+	<script>
+        <event name="BossAutoRemove"/>
+    </script>
+</monster>

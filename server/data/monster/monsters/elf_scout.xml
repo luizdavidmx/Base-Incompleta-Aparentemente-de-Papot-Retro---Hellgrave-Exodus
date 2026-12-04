@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<monster name="Elf Scout" nameDescription="an elf scout" race="blood" experience="75" speed="240" manacost="360">
+	<health now="160" max="160"/>
+	<look type="64" corpse="6012"/>
+	<targetchange interval="2000" chance="50"/>
+	<flags>
+		<flag summonable="0"/>
+		<flag attackable="1"/>
+		<flag hostile="1"/>
+		<flag illusionable="1"/>
+		<flag convinceable="1"/>
+		<flag pushable="0"/>
+		<flag canpushitems="1"/>
+		<flag canpushcreatures="0"/>
+		<flag targetdistance="4"/>
+		<flag staticattack="90"/>
+		<flag runonhealth="0"/>
+		<flag canwalkonenergy="0"/>
+		<flag canwalkonfire="0"/>
+		<flag canwalkonpoison="0"/>
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" skill="25" attack="18"/>
+		<attack name="physical" interval="2000" chance="25" range="7" min="-1" max="-60">
+			<attribute key="shootEffect" value="arrow"/>
+		</attack>
+	</attacks>
+	<defenses armor="7" defense="18"/>
+	<immunities>
+		<immunity physical="0"/>
+		<immunity energy="0"/>
+		<immunity fire="0"/>
+		<immunity poison="0"/>
+		<immunity lifedrain="0"/>
+		<immunity paralyze="0"/>
+		<immunity outfit="1"/>
+		<immunity drunk="1"/>
+		<immunity invisible="1"/>
+	</immunities>
+	<voices interval="5000" chance="10">
+		<voice sentence="Tha'shi Ab'Dendriel!"/>
+		<voice sentence="Feel the sting of my arrows!"/>
+		<voice sentence="Thy blood will quench the soil's thirst!"/>
+		<voice sentence="Evicor guide my arrow."/>
+		<voice sentence="Your existence will end here!"/>
+	</voices>
+	<loot>
+		<item id="1987" chance="100000">
+			<!-- bag -->
+			<inside>
+				<item id="2456" chance="4000"/>
+				<!-- bow -->
+				<item id="2031" chance="14000"/>
+				<!-- waterskin -->
+				<item id="2397" chance="6000"/>
+				<!-- longsword -->
+			</inside>
+		</item>
+		<item id="2642" chance="10000"/>
+		<!-- sandals -->
+		<item id="2545" countmax="3" chance="15000"/>
+		<!-- poison arrow :: Atk 20 -->
+		<item id="2544" countmax="12" chance="30000"/>
+		<!-- arrow :: Atk 25 -->
+		<item id="2681" chance="18000"/>
+		<!-- grapes -->
+		<item id="2148" countmax="5" chance="30000"/>
+		<!-- gold coin -->
+		<item id="2484" chance="12000"/>
+		<!-- studded armor -->
+		<item id="2482" chance="8000"/>
+		<!-- studded helmet -->
+	</loot>
+</monster>

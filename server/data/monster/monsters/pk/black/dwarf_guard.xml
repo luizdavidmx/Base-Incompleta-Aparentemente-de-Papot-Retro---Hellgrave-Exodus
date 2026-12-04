@@ -1,0 +1,65 @@
+<monster name="Diabolic Dwarf Guard" nameDescription="a diabolic dwarf guard" race="blood" experience="495" speed="280" skull="black">
+    <health now="735" max="735" />
+    <look type="70" corpse="6013" />
+    <targetchange interval="2000" chance="5" />
+    <flags>
+        <flag summonable="0" />
+        <flag convinceable="0" />
+        <flag attackable="1" />
+        <flag hostile="1" />
+        <flag illusionable="1" />
+        <flag pushable="0" />
+        <flag canpushitems="1" />
+        <flag canpushcreatures="1" />
+        <flag targetdistance="1" />
+        <flag staticattack="90" />
+        <flag runonhealth="0" />
+        <flag canwalkonenergy="1" />
+        <flag canwalkonfire="1" />
+        <flag canwalkonpoison="1" />
+    </flags>
+    <attacks>
+        <attack name="melee" interval="2000" skill="80" attack="55" />
+    </attacks>
+    <defenses armor="15" defense="33" />
+    <immunities>
+        <immunity physical="0" />
+        <immunity energy="0" />
+        <immunity fire="0" />
+        <immunity poison="1" />
+        <immunity lifedrain="0" />
+        <immunity paralyze="0" />
+        <immunity outfit="1" />
+        <immunity drunk="1" />
+        <immunity invisible="1" />
+    </immunities>
+    <voices interval="5000" chance="10">
+        <voice sentence="Hail Durin!" />
+    </voices>
+    <loot>
+        <item id="1987" chance="100000">
+            <inside>
+                <item id="2457" chance="4200" />
+                <item id="2208" chance="420" />
+                <item id="2150" chance="210" />
+                <item id="2513" chance="14700" />
+                <item id="2417" chance="6300" />
+                <item id="2387" chance="1050" />
+                <item id="2483" chance="16800" />
+            </inside>
+        </item>
+        <item id="2238" chance="4200" />
+        <item id="2787" countmax="6" chance="100000" />
+        <item id="2643" chance="1400" />
+        <item id="2148" countmax="97" chance="100000" />
+    		<item id="28383" countmax="1" chance="400" /> <!-- BAU EPIC -->
+    <item id="28385" countmax="1" chance="300" /> <!-- CHAVE EPIC -->
+    <item id="28386" countmax="1" chance="200" /> <!-- BAU LENDARIO -->
+    <item id="28388" countmax="1" chance="100" /> <!-- CHAVE LENDARIO -->
+    <item id="26430" countmax="4" chance="20000" /> <!-- CRAFT GEM -->
+    <item id="2152" countmax="60" chance="100000" /> <!-- ATÉ 6K DE GOLD -->
+	</loot>
+    <script>
+        <event name="BossAutoRemove"/>
+    </script>
+</monster>

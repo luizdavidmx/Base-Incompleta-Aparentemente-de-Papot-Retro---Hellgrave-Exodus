@@ -1,0 +1,9 @@
+Module
+  name: game_sidebuttons
+  description: side buttons
+  author: Nekiro
+  website: https://myproject.com.br/
+  sandboxed: true
+  scripts: [ sidebuttons ]
+  @onLoad: init()
+  @onUnload: terminate()

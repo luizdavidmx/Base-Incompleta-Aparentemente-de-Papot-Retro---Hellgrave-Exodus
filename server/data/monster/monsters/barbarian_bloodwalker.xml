@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<monster name="Barbarian Bloodwalker" nameDescription="a barbarian bloodwalker" race="blood" experience="195" speed="250" manacost="590">
+	<health now="305" max="305"/>
+	<look type="255" head="114" body="113" legs="132" feet="94" corpse="20335"/>
+	<targetchange interval="2000" chance="5"/>
+	<flags>
+		<flag summonable="0"/>
+		<flag attackable="1"/>
+		<flag hostile="1"/>
+		<flag illusionable="1"/>
+		<flag convinceable="1"/>
+		<flag pushable="0"/>
+		<flag canpushitems="1"/>
+		<flag staticattack="80"/>
+		<flag targetdistance="1"/>
+		<flag runonhealth="0"/>
+		<flag canwalkonenergy="0"/>
+		<flag canwalkonfire="0"/>
+		<flag canwalkonpoison="0"/>
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" skill="45" attack="85"/>
+	</attacks>
+	<defenses armor="19" defense="19">
+		<defense name="speed" interval="2000" chance="25" speedchange="245" duration="40000">
+			<attribute key="areaEffect" value="redshimmer"/>
+		</defense>
+	</defenses>
+	<elements>
+		<element physicalPercent="10"/>
+		<element holyPercent="20"/>
+		<element energyPercent="10"/>
+		<element icePercent="50"/>
+		<element deathPercent="-10"/>
+		<element earthPercent="-5"/>
+	</elements>
+	<voices interval="5000" chance="10">
+		<voice sentence="YAAAHEEE!"/>
+		<voice sentence="SLAUGHTER!"/>
+		<voice sentence="CARNAGE!"/>
+		<voice sentence="You can run but you can't hide"/>
+	</voices>
+	<loot>
+		<item id="2148" countmax="12" chance="30875"/>
+		<!-- gold coin -->
+		<item id="2458" chance="11425"/>
+		<!-- chain helmet -->
+		<item id="2464" chance="10125"/>
+		<!-- chain armor -->
+		<item id="2378" chance="6650"/>
+		<!-- battle axe -->
+		<item id="2671" chance="8200"/>
+		<!-- ham -->
+		<item id="2044" chance="9000"/>
+		<!-- lamp -->
+		<item id="2381" chance="7525"/>
+		<!-- halberd -->
+		<item id="1987" chance="100000">
+			<!-- bag -->
+			<inside>
+				<item id="5911" countmax="3" chance="1300"/>
+				<!-- red piece of cloth -->
+				<item id="3962" chance="750"/>
+				<!-- beastslayer axe -->
+				<item id="7457" chance="675"/>
+				<!-- fur boots -->
+			</inside>
+		</item>
+	</loot>
+</monster>

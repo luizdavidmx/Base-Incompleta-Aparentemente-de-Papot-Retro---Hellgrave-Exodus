@@ -1,0 +1,602 @@
+MainWindow
+  id: storeWindow
+  !text: 'Game Store'
+  size: 840 560
+  @onEscape: modules.game_store.hide()
+
+  FlatPanel
+    id: infoPanel
+    layout:
+      type: anchor
+    anchors.top: parent.top
+    anchors.left: parent.left
+    image-color: #818181
+    width: 100
+    height: 50
+    margin-top: 5
+    margin-left: 40
+
+    Label
+      id: points
+      anchors.top: parent.top
+      &baseText: 'Points: %s'
+      text-auto-resize: true
+      text-offset: 0 5
+      font: verdana-11px-rounded
+      anchors.horizontalCenter: parent.horizontalCenter
+
+    Button
+      id: buyPoints
+      anchors.left: parent.left
+      anchors.right: parent.right
+      anchors.bottom: parent.bottom
+      !text: 'Get Points'
+      image-color: #51a6fc
+      @onClick: modules.game_payment.toggle()
+
+  ScrollablePanel
+    id: categories
+    layout:
+      type: verticalBox
+    anchors.top: infoPanel.bottom
+    anchors.left: parent.left
+    anchors.bottom: search.top
+    width: 180
+    margin-top: 10
+    margin-bottom: 10
+    padding: 5
+    image-source: /images/ui/panel_flat
+    image-border: 1
+    image-color: #4a4a4a
+    focusable: true
+
+  TextEdit
+    id: search
+    anchors.left: infoPanel.left
+    anchors.right: infoPanel.right
+    anchors.bottom: historyButton.top
+    margin-bottom: 10
+    placeholder: Search items...
+    @onTextChange: modules.game_store.onSearch()
+
+  FlatPanel
+    id: topPanel
+    layout:
+      type: anchor
+    anchors.left: categories.right
+    anchors.right: parent.right
+    anchors.top: parent.top
+    anchors.bottom: infoPanel.bottom
+    margin-top: 5
+    margin-left: 10
+    padding: 5
+    visible: false
+
+    Panel
+      id: categoryItemBg
+      layout:
+        type: anchor
+      width: 48
+      anchors.left: parent.left
+      anchors.top: parent.top
+      anchors.bottom: parent.bottom
+      padding: 4
+
+    Label
+      id: selectedCategory
+      anchors.top: parent.top
+      anchors.left: prev.right
+      anchors.right: parent.right
+      margin-left: 5
+      height: 18
+      !text: 'Potions'
+      font: terminus-14px-bold
+      text-offset: 1 -2
+      visible: false
+
+    Label
+      id: categoryDescription
+      anchors.top: prev.bottom
+      anchors.left: prev.left
+      anchors.right: parent.right
+      anchors.bottom: parent.bottom
+      text-auto-resize: true
+      text-wrap: true
+      color: #ffffff
+      visible: false
+
+  Panel
+    id: bannerPanel
+    layout:
+      type: anchor
+    anchors.left: categories.right
+    anchors.right: parent.right
+    anchors.top: infoPanel.bottom
+    height: 100
+    margin-left: 10
+    margin-right: 10
+    margin-top: -55
+    phantom: true
+
+    UIWidget
+      id: rotatingBanner
+      anchors.fill: parent
+      image-source: images/banner1.png
+      image-smooth: true
+      phantom: true
+
+  FlatPanel
+    id: mainContainer
+    layout:
+      type: anchor
+    anchors.top: bannerPanel.bottom
+    anchors.left: categories.right
+    anchors.right: parent.right
+    anchors.bottom: parent.bottom
+    margin-top: 10
+
+    ScrollablePanel
+      id: offers
+      layout:
+        type: verticalBox
+        spacing: 1
+      vertical-scrollbar: offersScrollBar
+      anchors.left: parent.left
+      anchors.top: parent.top
+      anchors.bottom: parent.bottom
+      width: 260
+      image-source: /images/ui/panel_flat
+      image-border: 1
+      margin-left: 10
+      image-color: #818181
+      padding: 5
+
+    VerticalScrollBar
+      id: offersScrollBar
+      layout:
+        type: anchor
+      anchors.top: offers.top
+      anchors.bottom: offers.bottom
+      anchors.right: offers.right
+      step: 50
+      pixels-scroll: true
+
+    FlatPanel
+      id: offerDetails
+      layout:
+        type: anchor
+      anchors.top: parent.top
+      anchors.left: offersScrollBar.right
+      anchors.right: parent.right
+      anchors.bottom: parent.bottom
+      image-source: images/2pixel-up-frame-borderimage
+      image-border: 2
+      padding: 8
+
+      Label
+        id: founderCountdown
+        anchors.top: parent.top
+        anchors.left: parent.left
+        anchors.right: parent.right
+        height: 18
+        font: verdana-11px-rounded
+        color: #ffd966
+        text-align: center
+        visible: false
+
+      Label
+        id: offerTitle
+        font: verdana-11px-rounded
+        text-align: center
+        text-auto-resize: true
+        text-wrap: true
+        anchors.top: founderCountdown.bottom
+        anchors.left: parent.left
+        anchors.right: parent.right
+
+      FlatPanel
+        id: container
+        size: 100 100
+        anchors.horizontalCenter: parent.horizontalCenter
+        anchors.top: offerTitle.bottom
+        margin-top: 5
+
+      Button
+        id: buttonBuy
+        !text: 'Buy Now!'
+        font: verdana-11px-rounded
+        height: 22
+        image-color: #51a6fc
+        anchors.horizontalCenter: parent.horizontalCenter
+        anchors.top: container.bottom
+        margin-top: 10
+
+      FlatPanel
+        id: offerInfo
+        height: 40
+        width: 95
+        image-color: #818181
+        layout:
+          type: anchor
+        anchors.top: buttonBuy.bottom
+        anchors.horizontalCenter: parent.horizontalCenter
+        padding: 5
+        margin-top: 5
+
+        Panel
+          id: pointsContainer
+          anchors.fill: parent
+
+          UIWidget
+            id: pointsWidget
+            image-source: images/store-coin-default
+            anchors.left: parent.right
+            anchors.verticalCenter: parent.verticalCenter
+            margin-left: -88
+            image-offset: -4 0
+            size: 22 22
+
+          Label
+            id: points
+            anchors.fill: parent
+            text-auto-resize: true
+            margin-left: 10
+            font: verdana-11px-rounded
+            text-align: center
+            margin-top: 2
+
+      FlatPanel
+        id: offerDescription
+        anchors.top: points.bottom
+        anchors.left: parent.left
+        anchors.right: parent.right
+        anchors.bottom: parent.bottom
+        padding: 10
+        text-wrap: true
+        font: verdana-11px-rounded
+        margin-top: 10
+        margin-bottom: 60
+        image-border: 1
+        image-color: #818181
+        text-align: top
+        text-offset: 0 10
+
+      Button
+        id: transferButton
+        !text: 'Transfer'
+        width: 72
+        anchors.top: offerDescription.bottom
+        anchors.left: parent.left
+        margin-left: 75
+        margin-top: 10
+        @onClick: modules.game_store.transferPoints()
+
+      Button
+        id: giftButton
+        !text: 'Gift'
+        width: 72
+        anchors.top: offerDescription.bottom
+        anchors.left: transferButton.right
+        margin-left: 5
+        margin-top: 10
+        @onClick: modules.game_store.gift()
+
+      Button
+        id: buttonCancel
+        !text: 'Close'
+        width: 64
+        anchors.top: offerDescription.bottom
+        anchors.left: giftButton.right
+        margin-left: 5
+        margin-top: 10
+        @onClick: modules.game_store.hide()
+
+  FlatPanel
+    id: historyPanel
+    layout:
+      type: anchor
+    anchors.fill: parent
+    visible: false
+    padding: 10
+    margin-top: 10
+
+    ScrollablePanel
+      id: history
+      layout:
+        type: verticalBox
+        spacing: 5
+      anchors.top: parent.top
+      anchors.left: parent.left
+      anchors.right: parent.right
+      anchors.bottom: closeHistoryButton.top
+      image-border: 1
+      image-color: #4a4a4a
+
+      Label
+        id: historyLabelTemplate
+        font: verdana-11px-rounded
+        color: white
+        text-wrap: true
+        text-auto-resize: true
+        padding: 2
+        margin-bottom: 2
+        visible: false
+
+    Button
+      id: closeHistoryButton
+      !text: 'Close'
+      width: 72
+      anchors.bottom: parent.bottom
+      anchors.horizontalCenter: parent.horizontalCenter
+      margin-bottom: 10
+      @onClick: modules.game_store.hideHistory()
+
+  Button
+    id: historyButton
+    !text: 'History'
+    anchors.left: infoPanel.left
+    anchors.right: infoPanel.right
+    anchors.bottom: parent.bottom
+    @onClick: modules.game_store.showHistory()
+
+ShopCategory < UIButton
+  size: 22 26
+  image-border: 2
+  focusable: true
+  image-source: images/button-grey-up
+
+  $on:
+    image-source: images/button-grey-down2
+
+  @onClick: modules.game_store.changeCategory(self, self:getParent():getChildren())
+
+  VerticalSeparator
+    id: sep1
+    anchors.top: parent.top
+    anchors.right: parent.right
+    anchors.bottom: parent.bottom
+
+  VerticalSeparator
+    id: sep2
+    anchors.top: parent.top
+    anchors.left: parent.left
+    anchors.bottom: parent.bottom
+
+  HorizontalSeparator
+    id: sep3
+    anchors.top: parent.top
+    anchors.left: parent.left
+    anchors.right: parent.right
+
+  HorizontalSeparator
+    id: sep4
+    anchors.bottom: parent.bottom
+    anchors.left: parent.left
+    anchors.right: parent.right
+
+  Label
+    id: name
+    font: verdana-11px-rounded
+    color: white
+    anchors.top: parent.top
+    anchors.left: parent.left
+    anchors.right: parent.right
+    anchors.bottom: parent.bottom
+    text-align: left
+    margin-left: 45
+    margin-top: 3
+    phantom: true
+
+CategoryIconSprite < UISprite
+  id: categoryItem
+  anchors.fill: parent
+  visible: false
+
+CategoryIconItem < UIItem
+  id: categoryItem
+  anchors.fill: parent
+  virtual: true
+  visible: false
+
+CategoryIconCreature < UICreature
+  id: categoryItem
+  anchors.fill: parent
+  visible: false
+
+OfferWidget < Panel
+  image-source: images/2pixel-up-frame-borderimage
+  image-border: 2
+  border-width: 1
+  border-color: alpha
+  margin-left: 40
+  margin-top: 6
+  padding: 3
+  height: 80
+  phantom: false
+
+  $focus:
+    border-color: #ffffff
+
+  FlatPanel
+    id: offerTypePanel
+    size: 70 70
+    anchors.top: parent.top
+    anchors.left: parent.left
+    margin-left: 5
+    anchors.bottom: parent.bottom
+
+  Label
+    id: offerNameHidden
+    color: white
+    font: verdana-11px-rounded
+    visible: false
+
+  Label
+    id: offerTitle
+    color: white
+    font: verdana-11px-rounded
+    anchors.top: parent.top
+    anchors.left: parent.left
+    anchors.right: parent.right
+    text-align: center
+    margin-top: 5
+    margin-left: 80
+
+  Label
+    id: offerLimit
+    color: #ffd966
+    font: verdana-11px-rounded
+    anchors.top: offerTitle.bottom
+    anchors.left: offerTypePanel.right
+    anchors.right: parent.right
+    margin-left: 10
+    margin-right: 10
+    margin-top: 5
+    text-align: center
+    visible: false
+
+  FlatPanel
+    id: offerInfo
+    anchors.bottom: parent.bottom
+    anchors.left: offerTypePanel.right
+    anchors.right: parent.right
+    height: 20
+    margin-right: 10
+    margin-left: 10
+    image-color: #818181
+    layout:
+      type: anchor
+    padding: 5
+    margin-top: 5
+
+    Panel
+      id: pointsContainer
+      anchors.fill: parent
+
+      UIWidget
+        id: pointsWidget
+        image-source: images/store-coin-default
+        anchors.left: parent.right
+        anchors.verticalCenter: parent.verticalCenter
+        margin-left: -98
+        image-offset: -4 0
+        size: 22 22
+
+      Label
+        id: offerPrice
+        anchors.bottom: parent.bottom
+        anchors.right: parent.right
+        anchors.left: parent.left
+        image-border: 1
+        margin-left: -14
+        margin-bottom: -4
+        margin-right: -25
+        font: verdana-11px-rounded
+        &baseText: '%s points'
+        text-align: center
+
+OfferIconItem < UIItem
+  id: offerIcon
+  size: 34 34
+  padding: 1
+  anchors.centerIn: parent
+  virtual: true
+  phantom: true
+
+OfferIconCreature < UICreature
+  id: offerIcon
+  size: 60 60
+  anchors.centerIn: parent
+  phantom: true
+  animate: true
+
+CategoryIcon < UIWidget
+  size: 16 16
+  anchors.left: parent.left
+  anchors.verticalCenter: parent.verticalCenter
+  margin-left: 5
+  phantom: true
+
+HouseSubCategoryCard < Panel
+  image-source: images/2pixel-up-frame-borderimage
+  image-border: 2
+  border-width: 1
+  border-color: alpha
+  margin-top: 6
+  margin-left: 0
+  margin-right: 14
+  padding: 6
+  height: 58
+  phantom: false
+  focusable: true
+
+  $hover:
+    border-color: #ffd966
+
+  $focus:
+    border-color: #ffffff
+
+  Label
+    id: title
+    anchors.top: parent.top
+    anchors.left: parent.left
+    anchors.right: parent.right
+    margin-top: 5
+    font: verdana-11px-rounded
+    color: #ffd966
+    text-align: center
+    phantom: true
+
+  Label
+    id: description
+    anchors.top: title.bottom
+    anchors.left: parent.left
+    anchors.right: parent.right
+    margin-top: 4
+    font: verdana-11px-rounded
+    color: white
+    text-align: center
+    phantom: true
+
+BedPreviewPanel < Panel
+  size: 70 70
+  anchors.centerIn: parent
+  phantom: true
+
+  Panel
+    id: topSlot
+    size: 40 34
+    anchors.horizontalCenter: parent.horizontalCenter
+    anchors.top: parent.top
+    margin-top: 1
+    phantom: true
+
+  Panel
+    id: bottomSlot
+    size: 40 34
+    anchors.horizontalCenter: parent.horizontalCenter
+    anchors.top: topSlot.bottom
+    margin-top: -5
+    phantom: true
+
+
+BedPreviewPanelSmall < Panel
+  size: 46 66
+  anchors.centerIn: parent
+  phantom: true
+
+  Panel
+    id: topSlot
+    size: 38 32
+    anchors.horizontalCenter: parent.horizontalCenter
+    anchors.top: parent.top
+    margin-top: 0
+    phantom: true
+
+  Panel
+    id: bottomSlot
+    size: 38 32
+    anchors.horizontalCenter: parent.horizontalCenter
+    anchors.top: topSlot.bottom
+    margin-top: -6
+    phantom: true

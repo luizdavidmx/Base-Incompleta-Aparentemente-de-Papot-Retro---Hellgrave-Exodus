@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<monster name="Minotaur Archer" nameDescription="a minotaur archer" race="blood" experience="65" speed="180" manacost="390">
+	<health now="100" max="100"/>
+	<look type="24" corpse="5982"/>
+	<targetchange interval="2000" chance="50"/>
+	<flags>
+		<flag summonable="1"/>
+		<flag attackable="1"/>
+		<flag hostile="1"/>
+		<flag illusionable="1"/>
+		<flag convinceable="1"/>
+		<flag pushable="0"/>
+		<flag canpushitems="0"/>
+		<flag canpushcreatures="0"/>
+		<flag targetdistance="4"/>
+		<flag staticattack="90"/>
+		<flag runonhealth="29"/>
+		<flag canwalkonenergy="0"/>
+		<flag canwalkonfire="0"/>
+		<flag canwalkonpoison="0"/>
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" skill="23" attack="18"/>
+		<attack name="physical" interval="2000" chance="34" range="7" min="-1" max="-85">
+			<attribute key="shootEffect" value="bolt"/>
+		</attack>
+	</attacks>
+	<defenses armor="9" defense="11"/>
+	<immunities>
+		<immunity physical="0"/>
+		<immunity energy="0"/>
+		<immunity fire="0"/>
+		<immunity poison="0"/>
+		<immunity lifedrain="0"/>
+		<immunity paralyze="0"/>
+		<immunity outfit="0"/>
+		<immunity drunk="0"/>
+		<immunity invisible="0"/>
+	</immunities>
+	<voices interval="5000" chance="10">
+		<voice sentence="Ruan Wihmpy!"/>
+		<voice sentence="Kaplar!"/>
+	</voices>
+	<loot>
+		<item id="1987" chance="100000">
+			<!-- bag -->
+			<inside>
+				<item id="2455" chance="3500"/>
+				<!-- crossbow -->
+				<item id="2481" chance="1500"/>
+				<!-- soldier helmet -->
+				<item id="2461" chance="3500"/>
+				<!-- leather helmet -->
+			</inside>
+		</item>
+		<item id="2666" chance="8000"/>
+		<!-- meat -->
+		<item id="2543" countmax="15" chance="50000"/>
+		<!-- bolt :: Atk 30 -->
+		<item id="2543" countmax="5" chance="80000"/>
+		<!-- bolt :: Atk 30 -->
+		<item id="2148" countmax="10" chance="70000"/>
+		<!-- gold coin -->
+		<item id="2148" countmax="20" chance="15000"/>
+		<!-- gold coin -->
+		<item id="2649" chance="5000"/>
+		<!-- leather legs -->
+		<item id="2483" chance="900"/>
+		<!-- scale armor :: Arm 9 -->
+		<item id="2465" chance="1000"/>
+		<!-- brass armor :: Arm 8 -->
+	</loot>
+</monster>

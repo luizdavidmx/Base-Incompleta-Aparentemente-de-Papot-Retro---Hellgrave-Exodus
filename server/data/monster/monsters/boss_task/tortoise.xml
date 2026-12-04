@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<monster name="Alfa Tortoise" nameDescription="an alfa tortoise" race="blood" experience="450" speed="220" manacost="445">
+	<health now="324" max="324"/>
+	<look type="658" corpse="6073"/>
+	<targetchange interval="5000" chance="0"/>
+	<flags>
+		<flag summonable="0"/>
+		<flag attackable="1"/>
+		<flag hostile="1"/>
+		<flag illusionable="0"/>
+		<flag convinceable="1"/>
+		<flag pushable="1"/>
+		<flag canpushitems="1"/>
+		<flag canpushcreatures="0"/>
+		<flag staticattack="90"/>
+		<flag targetdistance="1"/>
+		<flag runonhealth="0"/>
+		<flag canwalkonenergy="0"/>
+		<flag canwalkonfire="0"/>
+		<flag canwalkonpoison="0"/>
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="0" max="-68"/>
+	</attacks>
+	<defenses armor="21" defense="21"/>
+	<elements>
+		<element physicalPercent="35"/>
+		<element icePercent="20"/>
+		<element earthPercent="20"/>
+		<element firePercent="-10"/>
+	</elements>
+	<loot>
+		<item name="gold coin" countmax="100" chance="100000"/>
+		<item name="gold coin" countmax="100" chance="100000"/>
+		<!-- era 59000, x5 estourou 295000, cap 100000 -->
+		<item name="battle hammer" chance="3650"/>
+		<item name="plate shield" chance="14250"/>
+		<item id="2667" chance="23000"/>
+		<!-- fish -->
+		<item name="tortoise egg" countmax="2" chance="3850"/>
+		<item name="turtle shell" chance="6500"/>
+		<item name="tortoise shield" chance="100000"/>
+		<item id="2149" countmax="2" chance="80000"/>
+		<!-- small emerald -->
+	</loot>
+</monster>

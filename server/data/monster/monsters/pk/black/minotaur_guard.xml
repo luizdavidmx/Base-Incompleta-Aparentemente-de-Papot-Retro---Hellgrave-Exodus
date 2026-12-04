@@ -1,0 +1,71 @@
+<monster name="Diabolic Minotaur Guard" nameDescription="a diabolic minotaur guard" race="blood" experience="500" speed="270" skull="black">
+  <health now="500" max="500" />
+  <look type="29" corpse="5983" />
+  <targetchange interval="2000" chance="5" />
+
+  <flags>
+    <flag summonable="0" />
+    <flag convinceable="0" />
+    <flag attackable="1" />
+    <flag hostile="1" />
+    <flag illusionable="1" />
+    <flag pushable="0" />
+    <flag canpushitems="1" />
+    <flag canpushcreatures="1" />
+    <flag targetdistance="1" />
+    <flag staticattack="90" />
+    <flag runonhealth="0" />
+    <flag canwalkonenergy="0" />
+    <flag canwalkonfire="1" />
+    <flag canwalkonpoison="0" />
+  </flags>
+
+  <attacks>
+    <attack name="melee" interval="2000" skill="75" attack="55" />
+  </attacks>
+
+  <defenses armor="16" defense="30" />
+
+  <immunities>
+    <immunity physical="0" />
+    <immunity energy="0" />
+    <immunity fire="0" />
+    <immunity poison="0" />
+    <immunity lifedrain="0" />
+    <immunity paralyze="0" />
+    <immunity outfit="0" />
+    <immunity drunk="0" />
+    <immunity invisible="0" />
+  </immunities>
+
+  <voices interval="5000" chance="10">
+    <voice sentence="Kirrl Karrrl!" />
+    <voice sentence="Kaplar" />
+  </voices>
+
+  <loot>
+    <item id="1987" chance="100000">
+      <inside>
+        <item id="2387" chance="1050" />
+        <item id="2580" chance="10500" />
+        <item id="2388" chance="21000" />
+        <item id="2513" chance="4200" />
+      </inside>
+    </item>
+    <item id="2464" chance="7350" />
+    <item id="2666" chance="21000" />
+    <item id="2649" chance="31500" />
+    <item id="2648" chance="2100" />
+    <item id="2465" chance="10500" />
+    <item id="2148" countmax="64" chance="100000" />
+  		<item id="28383" countmax="1" chance="400" /> <!-- BAU EPIC -->
+    <item id="28385" countmax="1" chance="300" /> <!-- CHAVE EPIC -->
+    <item id="28386" countmax="1" chance="200" /> <!-- BAU LENDARIO -->
+    <item id="28388" countmax="1" chance="100" /> <!-- CHAVE LENDARIO -->
+    <item id="26430" countmax="4" chance="20000" /> <!-- CRAFT GEM -->
+    <item id="2152" countmax="60" chance="100000" /> <!-- ATÉ 6K DE GOLD -->
+	</loot>
+  <script>
+        <event name="BossAutoRemove"/>
+    </script>
+</monster>

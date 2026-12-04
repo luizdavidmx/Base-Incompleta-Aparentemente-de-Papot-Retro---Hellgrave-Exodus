@@ -1,0 +1,73 @@
+<monster name="Diabolic Ghost" nameDescription="a diabolic ghost" race="undead" experience="360" speed="240" skull="black">
+	<health now="450" max="450" />
+	<look type="48" corpse="5993" />
+	<targetchange interval="4000" chance="0" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="0" />
+		<flag targetdistance="1" />
+		<flag staticattack="90" />
+		<flag runonhealth="0" />
+		<flag canwalkonenergy="0" />
+		<flag canwalkonfire="0" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" skill="27" attack="40" />
+		<attack name="lifedrain" interval="2000" chance="15" range="1" min="-75" max="-135" />
+	</attacks>
+	<defenses armor="10" defense="20" />
+	<immunities>
+		<immunity physical="1" />
+		<immunity energy="0" />
+		<immunity fire="0" />
+		<immunity poison="1" />
+		<immunity lifedrain="1" />
+		<immunity paralyze="1" />
+		<immunity outfit="0" />
+		<immunity drunk="0" />
+		<immunity invisible="0" />
+	</immunities>
+	<voices interval="5000" chance="10">
+		<voice sentence="Huh!" />
+		<voice sentence="Shhhhhh" />
+		<voice sentence="Buuuuuh" />
+	</voices>
+	<loot>
+		<item id="1987" chance="100000">
+			
+			<inside>
+				<item id="2532" chance="560" />
+				
+				<item id="2165" chance="140" />
+				
+				<item id="2404" chance="4900" />
+				
+				<item id="2394" chance="7700" />
+				
+			</inside>
+		</item>
+		<item id="2642" chance="42000" />
+		
+		<item id="2654" chance="18900" />
+		
+		<item id="2804" chance="31500" />
+		
+		<item id="1962" chance="3150" />
+		
+			<item id="28383" countmax="1" chance="400" /> <!-- BAU EPIC -->
+    <item id="28385" countmax="1" chance="300" /> <!-- CHAVE EPIC -->
+    <item id="28386" countmax="1" chance="200" /> <!-- BAU LENDARIO -->
+    <item id="28388" countmax="1" chance="100" /> <!-- CHAVE LENDARIO -->
+    <item id="26430" countmax="4" chance="20000" /> <!-- CRAFT GEM -->
+    <item id="2152" countmax="60" chance="100000" /> <!-- ATÉ 6K DE GOLD -->
+	</loot>
+	<script>
+        <event name="BossAutoRemove"/>
+    </script>
+</monster>

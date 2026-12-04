@@ -1,0 +1,9 @@
+Module
+  name: game_opencontainers
+  description: Open containers
+  author: My Project
+  sandboxed: true
+  autoload: true
+  scripts: [ opencontainers ]
+  @onLoad: init()
+  @onUnload: terminate()

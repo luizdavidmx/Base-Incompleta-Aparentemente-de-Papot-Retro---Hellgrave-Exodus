@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<creaturescripts>
+    <event type="death" name="SummonDeath" script="summon_death.lua"/>
+	<event type="login" name="PlayerLogin" script="login.lua" />
+	<event type="logout" name="PlayerLogout" script="logout.lua" />
+	<event type="login" name="FirstItems" script="firstitems.lua" />
+	<event type="login" name="RegenerateStamina" script="regeneratestamina.lua" />
+	<event type="advance" name="AdvanceRookgaard" script="rookgaard/advance.lua" />
+	<event type="death" name="PlayerDeath" script="playerdeath.lua" />
+	<event type="death" name="DropLoot" script="droploot.lua" />
+	<event type="extendedopcode" name="ExtendedOpcode" script="extendedopcode.lua" />
+	<!--<event type="login" name="Anti-mc" script="anti-mc.lua"/> MELHOR USAR NA SOURCE PROTOCOLGAME.CPP BUSQUE POR "IP"-->
+	<event type="advance" name="AdvanceSave" script="others/advance_save.lua" />
+
+	<event type="login" name="AnnouncementLogin" script="announcementlogin.lua"/>
+
+
+	<!-- Inquisition Quest -->
+	<event type="kill" name="InquisitionBosses" script="quests/inquisition/inquisitionQuestBosses.lua" />
+	<event type="kill" name="InquisitionUngreez" script="quests/inquisition/inquisitionQuestUngreez.lua" />
+	
+
+	<!-- BLOOD BROTHERS Quest -->	
+	<event type="kill" name="BloodBrothersBossKill" script="quests/blood brothers/BloodBrothersBossKill.lua" />
+
+
+	<!-- In Service Of Yalahar Quest -->
+	<event type="kill" name="ServiceOfYalaharAzerus" script="quests/in service of yalahar/AzerusKill.lua" />
+	<event type="kill" name="ServiceOfYalaharDiseasedTrio" script="quests/in service of yalahar/DiseasedTrioKill.lua" />
+	<event type="kill" name="ServiceOfYalaharQuaraLeaders" script="quests/in service of yalahar/QuaraLeadersKill.lua" />
+
+
+	<!-- data/creaturescripts/creaturescripts.xml -->
+	<event type="preparedeath" name="ZombiePrepareDeath" script="zombie_preparedeath.lua"/>
+	
+
+	<!-- MONSTROS PK -->
+	<event type="kill" name="PkMonsters" script="multimonstros.lua" /> 
+	<event type="think" name="BossAutoRemove" script="boss_autoremove.lua"/>
+
+
+	<!-- MONK VOCATION -->
+	<event type="login" name="MonkLogin" script="monk_login.lua"/>
+	<event type="extendedopcode" name="MonkOpcode" script="monk_opcode.lua"/>
+
+	<!-- XP BOOST GLOBAL-->
+	<event type="login" name="GlobalBoost" script="globalboost_login.lua"/>
+
+	<!-- GOLD POUCH Auto Loot -->
+	<event type="kill" name="AutoLootGoldPouch" script="autoloot_goldpouch.lua"/>
+
+	<!-- Dungeons 
+	<event type="modalwindow" name="DungeonSystem_Modal" script="dungeon_mod.lua"/>
+	<event type="modalwindow" name="DungeonSystemType_Modal" script="dungeon_mod2.lua"/>
+	<event type="modalwindow" name="DungeonSystemDetails_Modal" script="dungeon_mod2.lua"/> -->
+
+
+	<!-- Potions Elementais -->
+	<event type="login" name="ElementalPotionLogin" script="elemental_potion_login.lua"/>
+
+
+	<!-- Sistema de HUNTED -->
+	<event type="kill" name="HuntedKill" script="hunted_kill.lua"/>
+	<event type="login" name="HuntedLogin" script="hunted_login.lua"/>
+	<event type="logout" name="HuntedLogout" script="hunted_logout.lua"/>
+
+
+	<event type="death" name="WarCastleDeath" script="war_castle_stats.lua"/>
+	<event type="kill" name="WarCastleStats" script="war_castle_stats.lua"/>
+	<event type="healthchange" name="WarCastleHealth" script="war_castle_stats.lua"/>
+	<event type="preparedeath" name="WarCastlePrepareDeath" script="war_castle_stats.lua"/>
+	<event type="manachange" name="WarCastleMana" script="war_castle_stats.lua"/>
+
+
+	<event type="preparedeath" name="RankedPvPDeath" script="ranked_pvp.lua"/>
+
+	<event type="preparedeath" name="FreeForAllPrepareDeath" script="ffa_preparedeath.lua" />
+
+
+
+	<!-- Svargrond Arena: Killing a boss -->
+	<event type="kill" name="SvargrondArenaKill" script="quests/svargrond arena/arena_kill.lua" />
+	
+</creaturescripts>

@@ -1,0 +1,74 @@
+<monster name="Infernal Vampire" nameDescription="an infernal vampire" race="undead" experience="610" speed="250" skull="red">
+  <health now="900" max="900" />
+  <look type="68" corpse="6006" />
+  <targetchange interval="2000" chance="5" />
+  <flags>
+    <flag summonable="0" />
+    <flag convinceable="0" />
+    <flag attackable="1" />
+    <flag hostile="1" />
+    <flag illusionable="1" />
+    <flag pushable="0" />
+    <flag canpushitems="1" />
+    <flag canpushcreatures="1" />
+    <flag targetdistance="1" />
+    <flag staticattack="90" />
+    <flag runonhealth="0" />
+    <flag canwalkonenergy="0" />
+    <flag canwalkonfire="0" />
+  </flags>
+  <attacks>
+    <attack name="melee" interval="2000" skill="75" attack="50" />
+    <attack name="lifedrain" interval="2000" chance="20" range="1" min="-110" max="-210" />
+    <attack name="speed" interval="2000" chance="12" range="7" speedchange="-350" duration="30000">
+      <attribute key="areaEffect" value="redshimmer" />
+    </attack>
+  </attacks>
+  <defenses armor="27" defense="38">
+    <defense name="outfit" interval="2000" chance="1" monster="bat" duration="6000">
+      <attribute key="areaEffect" value="blueshimmer" />
+    </defense>
+  </defenses>
+  <immunities>
+    <immunity physical="0" />
+    <immunity energy="0" />
+    <immunity fire="0" />
+    <immunity poison="1" />
+    <immunity lifedrain="1" />
+    <immunity paralyze="1" />
+    <immunity outfit="1" />
+    <immunity drunk="1" />
+    <immunity invisible="1" />
+  </immunities>
+  <voices interval="5000" chance="10">
+        <voice sentence="BLOOD!" />
+        <voice sentence="Let me kiss your neck" />
+        <voice sentence="I smell warm blood!" />
+        <voice sentence="I call you, my bats! Come!" />
+    </voices>
+  <loot>
+    <item id="1987" chance="100000">
+      <inside>
+        <item id="2144" chance="11200" />
+        <item id="2127" chance="4200" />
+        <item id="2172" chance="7000" />
+        <item id="2534" chance="280" />
+        <item id="2479" chance="700" />
+        <item id="2383" chance="2100" />
+        <item id="2396" chance="420" />
+        <item id="2412" chance="12600" />
+      </inside>
+    </item>
+    <item id="2148" countmax="72" chance="97500" />
+    <item id="2747" chance="28000" />
+    <item id="2229" chance="25200" />
+    <item id="2649" chance="16800" />
+  		<item id="28380" countmax="1" chance="500" /> <!-- BAU RARO -->
+    <item id="28382" countmax="1" chance="300" /> <!-- CHAVE RARO -->
+    <item id="26430" countmax="2" chance="5000" /> <!-- CRAFT GEM -->
+    <item id="2152" countmax="20" chance="100000" /> <!-- ATÉ 1K DE GOLD -->
+	</loot>
+  <script>
+        <event name="BossAutoRemove"/>
+    </script>
+</monster>

@@ -1,0 +1,211 @@
+CMPanelRow < UIWidget
+  height: 24
+  anchors.left: parent.left
+  anchors.right: parent.right
+
+  Label
+    id: name
+    !text: ''
+    anchors.left: parent.left
+    anchors.verticalCenter: parent.verticalCenter
+    width: 110
+
+  Label
+    id: status
+    !text: ''
+    font: verdana-11px-rounded
+    anchors.left: prev.right
+    anchors.verticalCenter: parent.verticalCenter
+    width: 90
+
+  Button
+    id: gotoButton
+    !text: 'Goto'
+    anchors.right: parent.right
+    anchors.verticalCenter: parent.verticalCenter
+    width: 46
+    height: 20
+
+  CheckBox
+    id: checkbox
+    !text: ''
+    anchors.right: gotoButton.left
+    anchors.verticalCenter: parent.verticalCenter
+    margin-right: 8
+    width: 20
+    height: 20
+
+CMPanelVerifiedRow < UIWidget
+  height: 24
+  anchors.left: parent.left
+  anchors.right: parent.right
+
+  Label
+    id: name
+    !text: ''
+    anchors.left: parent.left
+    anchors.verticalCenter: parent.verticalCenter
+    width: 90
+
+  Button
+    id: removeButton
+    !text: 'Remover'
+    anchors.right: parent.right
+    anchors.verticalCenter: parent.verticalCenter
+    width: 60
+    height: 20
+
+MainWindow
+  id: cmpanel
+  !text: 'CM Panel'
+  size: 560 420
+  @onEscape: self:hide()
+
+  Label
+    id: onlineTitle
+    !text: 'Online'
+    anchors.top: parent.top
+    anchors.left: parent.left
+    margin-top: 10
+    margin-left: 10
+
+  Label
+    id: verifiedTitle
+    !text: 'Verificados'
+    anchors.top: parent.top
+    anchors.right: verifiedScroll.right
+    margin-top: 10
+
+  Panel
+    id: onlineFilters
+    anchors.top: onlineTitle.bottom
+    anchors.left: parent.left
+    anchors.right: verifiedScroll.left
+    height: 22
+    margin-top: 6
+    margin-left: 10
+    margin-right: 8
+
+    Button
+      id: filterAllButton
+      !text: 'Todos'
+      anchors.left: parent.left
+      anchors.top: parent.top
+      width: 55
+      height: 20
+
+    Button
+      id: filterXpButton
+      !text: 'XP'
+      anchors.left: filterAllButton.right
+      anchors.top: parent.top
+      margin-left: 4
+      width: 55
+      height: 20
+
+    Button
+      id: filterIdleButton
+      !text: 'Idle'
+      anchors.left: filterXpButton.right
+      anchors.top: parent.top
+      margin-left: 4
+      width: 55
+      height: 20
+
+    Button
+      id: filterNaButton
+      !text: 'N/A'
+      anchors.left: filterIdleButton.right
+      anchors.top: parent.top
+      margin-left: 4
+      width: 55
+      height: 20
+
+  ScrollablePanel
+    id: onlineScroll
+    anchors.top: onlineFilters.bottom
+    anchors.left: parent.left
+    anchors.right: verifiedScroll.left
+    anchors.bottom: bottomPanel.top
+    margin-top: 4
+    margin-left: 10
+    margin-right: 8
+    margin-bottom: 10
+    vertical-scrollbar: onlineScrollBar
+
+    VerticalScrollBar
+      id: onlineScrollBar
+      anchors.top: parent.top
+      anchors.bottom: parent.bottom
+      anchors.right: parent.right
+      step: 24
+      pixels-scroll: true
+
+    Panel
+      id: onlineList
+      anchors.top: parent.top
+      anchors.left: parent.left
+      anchors.right: onlineScrollBar.left
+      margin-right: 6
+      layout:
+        type: verticalBox
+        fit-children: true
+
+  ScrollablePanel
+    id: verifiedScroll
+    anchors.top: onlineTitle.bottom
+    anchors.right: parent.right
+    anchors.bottom: bottomPanel.top
+    width: 170
+    margin-top: 32
+    margin-right: 10
+    margin-bottom: 10
+    vertical-scrollbar: verifiedScrollBar
+
+    VerticalScrollBar
+      id: verifiedScrollBar
+      anchors.top: parent.top
+      anchors.bottom: parent.bottom
+      anchors.right: parent.right
+      step: 24
+      pixels-scroll: true
+
+    Panel
+      id: verifiedList
+      anchors.top: parent.top
+      anchors.left: parent.left
+      anchors.right: verifiedScrollBar.left
+      margin-right: 6
+      layout:
+        type: verticalBox
+        fit-children: true
+
+  Panel
+    id: bottomPanel
+    anchors.bottom: parent.bottom
+    anchors.left: parent.left
+    anchors.right: parent.right
+    height: 36
+    margin: 6
+
+    Button
+      id: refreshButton
+      !text: 'Atualizar'
+      anchors.left: parent.left
+      anchors.verticalCenter: parent.verticalCenter
+      width: 80
+
+    Button
+      id: clearButton
+      !text: 'Limpar'
+      anchors.left: refreshButton.right
+      anchors.verticalCenter: parent.verticalCenter
+      margin-left: 6
+      width: 80
+
+    Button
+      id: closeButton
+      !text: 'Fechar'
+      anchors.right: parent.right
+      anchors.verticalCenter: parent.verticalCenter
+      width: 80

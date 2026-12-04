@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<monster name="Stalker" nameDescription="a stalker" race="blood" experience="90" speed="230">
+	<health now="120" max="120"/>
+	<look type="128" head="97" body="116" legs="95" feet="95" corpse="20511"/>
+	<targetchange interval="2000" chance="10"/>
+	<flags>
+		<flag summonable="0"/>
+		<flag attackable="1"/>
+		<flag hostile="1"/>
+		<flag illusionable="0"/>
+		<flag convinceable="0"/>
+		<flag pushable="0"/>
+		<flag canpushitems="1"/>
+		<flag canpushcreatures="0"/>
+		<flag targetdistance="1"/>
+		<flag staticattack="90"/>
+		<flag runonhealth="0"/>
+		<flag canwalkonenergy="0"/>
+		<flag canwalkonfire="0"/>
+		<flag canwalkonpoison="0"/>
+	</flags>
+	<attacks>
+		<attack name="melee" skill="40" attack="30"/>
+		<attack name="lifedrain" chance="17" range="1" min="-20" max="-30"/>
+	</attacks>
+	<defenses armor="14" defense="40">
+		<defense name="invisible" chance="25" duration="30000">
+			<attribute key="areaEffect" value="blueshimmer"/>
+		</defense>
+	</defenses>
+	<immunities>
+		<immunity physical="0"/>
+		<immunity energy="0"/>
+		<immunity fire="0"/>
+		<immunity poison="0"/>
+		<immunity lifedrain="1"/>
+		<immunity paralyze="0"/>
+		<immunity outfit="1"/>
+		<immunity drunk="1"/>
+		<immunity invisible="1"/>
+	</immunities>
+	<loot>
+		<item id="1987" chance="100000">
+			<!-- bag -->
+			<inside>
+				<item id="2260" chance="9000"/>
+				<!-- blank rune -->
+				<item id="2410" countmax="2" chance="11000"/>
+				<!-- throwing knife :: Atk 25 -->
+				<item id="2425" chance="1200"/>
+				<!-- obsidian lance :: Def 10 :: Atk 34 -->
+				<item id="2412" chance="600"/>
+				<!-- katana :: Def 12 :: Atk 16 -->
+				<item id="2511" chance="5500"/>
+				<!-- brass shield :: Def 16 -->
+			</inside>
+		</item>
+		<item id="1988" chance="4500"/>
+		<!-- backpack -->
+		<item id="2148" countmax="8" chance="13000"/>
+		<!-- gold coin -->
+		<item id="2649" chance="10000"/>
+		<!-- leather legs -->
+		<item id="2478" chance="3500"/>
+		<!-- brass legs :: Arm 5 -->
+	</loot>
+</monster>

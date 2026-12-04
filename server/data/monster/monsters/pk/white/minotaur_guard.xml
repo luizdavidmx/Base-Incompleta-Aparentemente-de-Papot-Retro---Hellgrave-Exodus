@@ -1,0 +1,69 @@
+<monster name="Blightburn Minotaur Guard" nameDescription="a blightburn minotaur guard" race="blood" experience="220" speed="210" skull="white">
+  <health now="250" max="250" />
+  <look type="29" corpse="5983" />
+  <targetchange interval="2000" chance="5" />
+
+  <flags>
+    <flag summonable="0" />
+    <flag convinceable="0" />
+    <flag attackable="1" />
+    <flag hostile="1" />
+    <flag illusionable="1" />
+    <flag pushable="0" />
+    <flag canpushitems="1" />
+    <flag canpushcreatures="1" />
+    <flag targetdistance="1" />
+    <flag staticattack="90" />
+    <flag runonhealth="0" />
+    <flag canwalkonenergy="0" />
+    <flag canwalkonfire="1" />
+    <flag canwalkonpoison="0" />
+  </flags>
+
+  <attacks>
+    <attack name="melee" interval="2000" skill="45" attack="37" />
+  </attacks>
+
+  <defenses armor="15" defense="30" />
+
+  <immunities>
+    <immunity physical="0" />
+    <immunity energy="0" />
+    <immunity fire="0" />
+    <immunity poison="0" />
+    <immunity lifedrain="0" />
+    <immunity paralyze="0" />
+    <immunity outfit="0" />
+    <immunity drunk="0" />
+    <immunity invisible="0" />
+  </immunities>
+
+  <voices interval="5000" chance="10">
+    <voice sentence="Kirrl Karrrl!" />
+    <voice sentence="Kaplar" />
+  </voices>
+
+  <loot>
+    <item id="1987" chance="100000">
+      <inside>
+        <item id="2387" chance="420" />
+        <item id="2580" chance="5250" />
+        <item id="2388" chance="10500" />
+        <item id="2513" chance="2100" />
+      </inside>
+    </item>
+    <item id="2464" chance="3150" />
+    <item id="2666" chance="10500" />
+    <item id="2649" chance="15750" />
+    <item id="2648" chance="1050" />
+    <item id="2465" chance="4200" />
+    <item id="2148" countmax="32" chance="67500" />    
+  		<item id="28377" countmax="1" chance="500" /> <!-- BAU COMUM -->
+      <item id="28379" countmax="1" chance="300" /> <!-- CHAVE COMUM -->
+      <item id="26430" countmax="1" chance="3000" /> <!-- CRAFT GEM -->
+      <item id="2152" countmax="2" chance="100000" /> <!-- ATÉ 1K DE GOLD -->
+	</loot>
+  <script>
+        <event name="BossAutoRemove"/>
+    </script>
+</monster>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<npc name="Rachel" script="Rachel.lua" walkinterval="2000" floorchange="0">
+	<health now="100" max="100" />
+	<look type="136" head="58" body="84" legs="86" feet="114" addons="0" />
+	<parameters>
+		<parameter key="module_shop" value="1" />
+		<parameter key="shop_buyable" value="
+		    blank rune,2260,10;
+			vial of lifefluid,28328,60;
+			vial of manafluid,28327,100;
+			spellbook,2175,150;" />
+		<parameter key="shop_sellable" value="
+			talon,2151,320;
+			vial,2006,5;" />
+	</parameters>
+</npc>

@@ -1,0 +1,83 @@
+SessionTrackerChildButton < UIButton
+  height: 21
+  margin-bottom: 2
+
+SessionTrackerChildTitleLabel < GameLabel
+  font: verdana-11px-monochrome
+  anchors.left: parent.left
+  anchors.top: parent.top
+  anchors.bottom: parent.bottom
+
+SessionTrackerChild2TitleLabel < GameLabel
+  font: verdana-11px-antialised
+  anchors.left: parent.left
+  anchors.top: parent.top
+  anchors.bottom: parent.bottom
+  color: #f9f9f9
+
+SessionTrackerChildValueLabel < GameLabel
+  id: value
+  font: verdana-11px-monochrome
+  text-align: topright
+  anchors.right: parent.right
+  anchors.top: parent.top
+  anchors.bottom: parent.bottom
+  anchors.left: prev.left
+  
+SessionTrackerChildLootGold < UIWidget
+  id: gold
+  anchors.top: parent.top
+  anchors.right: parent.right
+  anchors.verticalCenter: parent.verticalCenter
+  image-source: /images/game/prey/prey_gold
+    
+SessionTrackerChildLootValueLabel < GameLabel
+  id: value
+  font: verdana-11px-monochrome
+  anchors.top: parent.top
+  anchors.right: prev.left
+  margin-right: 4
+  text-align: topright
+
+MiniWindow
+  id: sessionTrackerWindow
+  !text: tr('Loot Analyzer:')
+  height: 120
+  icon: /images/topbuttons/analyzers
+  @onClose: modules.game_sessiontracker.onMiniWindowClose()
+  @onOpen: modules.game_sessiontracker.onMiniWindowOpen()
+  &save: true
+  &autoOpen: false
+
+  MiniWindowContents
+    layout: verticalBox
+    padding-left: 5
+    padding-right: 5
+
+    SessionTrackerChildButton
+      margin-top: 5
+      id: SessionChildButton
+      height: 15
+      SessionTrackerChildTitleLabel
+        color: #FFFFFF
+        !text: tr('Session:')
+      GameLabel
+        id: value
+        font: verdana-11px-monochrome
+        text-align: topright
+        anchors.right: parent.right
+        anchors.top: parent.top    
+        !text: tr('00:00:00')
+        width: 60
+
+    HorizontalSeparator
+      margin-top: 1
+
+    Button
+      !text: tr('Exp Statistics')
+      margin-top: 10
+      @onClick: modules.game_sessiontracker.toggleExpStatistics()
+    Button
+      !text: tr('Loot Statistics')
+      margin-top: 8
+      @onClick: modules.game_sessiontracker.toggleLootStatistics()

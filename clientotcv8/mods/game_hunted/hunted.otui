@@ -1,0 +1,60 @@
+HuntedContainer < Panel
+  id: huntedContainer
+  width: 110
+  height: 600
+  anchors.top: parent.top
+  anchors.left: parent.left
+  margin-top: 40
+  margin-left: 12
+
+  VerticalScrollBar
+    id: huntedScrollBar
+    width: 12
+    anchors.top: parent.top
+    anchors.right: parent.right
+    anchors.bottom: parent.bottom
+    step: 20
+    visible: false
+
+  UIScrollArea
+    id: huntedScroll
+    anchors.top: parent.top
+    anchors.left: parent.left
+    anchors.right: huntedScrollBar.left
+    anchors.bottom: parent.bottom
+    layout:
+      type: verticalBox
+      spacing: 6
+
+HuntedEntry < Panel
+  width: 64
+  height: 100
+  phantom: false
+  layout:
+    type: verticalBox
+    spacing: 3
+    fit-children: true
+
+  UIWidget
+    id: huntedImage
+    width: 64
+    height: 64
+    image-source: /images/hunted.png
+    image-repeat: false
+
+  Label
+    id: nameLabel
+    width: 64
+    text-align: center
+    text-auto-resize: true
+    text: "Player"
+    color: #ffffff
+
+  Label
+    id: rewardLabel
+    width: 64
+    text-align: center
+    text-wrap: true
+    text-auto-resize: true
+    text: "10000 GOLD COINS"
+    color: #ffff00

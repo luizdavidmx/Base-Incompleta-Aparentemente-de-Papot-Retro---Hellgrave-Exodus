@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<monster name="Corrupted Yalahari" nameDescription="a corrupted yalahari" race="blood" experience="8000" speed="260">
+	<health now="15000" max="15000"/>
+	<look type="309" head="94" body="95" legs="98" feet="0" addons="0" corpse="0"/>
+	<targetchange interval="5000" chance="8"/>
+	<flags>
+		<flag summonable="0"/>
+		<flag attackable="1"/>
+		<flag hostile="1"/>
+		<flag illusionable="0"/>
+		<flag convinceable="0"/>
+		<flag pushable="0"/>
+		<flag canpushitems="1"/>
+		<flag canpushcreatures="0"/>
+		<flag targetdistance="4"/>
+		<flag staticattack="90"/>
+		<flag runonhealth="0"/>
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" skill="70" attack="90"/>
+		<attack name="physical" interval="2000" chance="25" range="7" min="-100" max="-220">
+			<attribute key="shootEffect" value="energy"/>
+		</attack>
+		<attack name="death" interval="2000" chance="18" range="7" radius="2" target="1" min="-120" max="-260">
+			<attribute key="areaEffect" value="blackspark"/>
+		</attack>
+		<!-- wave de holy pedida especificamente pro Yalahari -->
+		<attack name="holy" interval="2000" chance="15" length="8" spread="0" min="-180" max="-320">
+			<attribute key="areaEffect" value="holydamage"/>
+		</attack>
+	</attacks>
+	<defenses armor="30" defense="70">
+		<defense name="healing" interval="2000" chance="15" min="80" max="150">
+			<attribute key="areaEffect" value="blueshimmer"/>
+		</defense>
+	</defenses>
+	<immunities>
+		<immunity physical="0"/>
+		<immunity energy="0"/>
+		<immunity fire="0"/>
+		<immunity poison="0"/>
+		<immunity lifedrain="0"/>
+		<immunity paralyze="1"/>
+		<immunity outfit="1"/>
+		<immunity drunk="1"/>
+		<immunity invisible="1"/>
+	</immunities>
+	<voices interval="5000" chance="10">
+		<voice sentence="The knowledge is SEALED for a reason, fool!"/>
+		<voice sentence="You shall not pass beyond this point!"/>
+		<voice sentence="Corruption consumes all who enter!"/>
+	</voices>
+</monster>

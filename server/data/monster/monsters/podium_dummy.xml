@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<monster name="Top" nameDescription="top" race="blood" experience="0" speed="0" manacost="0">
+    <health now="100000" max="100000"/>
+    <look type="128" head="0" body="0" legs="0" feet="0" corpse="0"/>
+    <targetchange interval="0" chance="0"/>
+    <strategy attack="0" defense="100"/>
+    <flags>
+        <flag summonable="0"/>
+        <flag attackable="0"/>
+        <flag hostile="0"/>
+        <flag illusionable="0"/>
+        <flag convinceable="0"/>
+        <flag pushable="0"/>
+        <flag canpushitems="0"/>
+        <flag canpushcreatures="0"/>
+        <flag staticattack="100"/>
+        <flag runonhealth="0"/>
+    </flags>
+    <attacks></attacks>
+    <defenses armor="100" defense="100"/>
+    <voices interval="0" chance="0"></voices>
+    <loot></loot>
+</monster>

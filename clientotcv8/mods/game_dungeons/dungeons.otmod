@@ -1,0 +1,10 @@
+Module
+  name: game_dungeons
+  description: Game Dungeons
+  author: My Project
+  website: https://myproject.com.br/
+  sandboxed: true
+  autoload: true
+  scripts: [ dungeons ]
+  @onLoad: init()
+  @onUnload: terminate()

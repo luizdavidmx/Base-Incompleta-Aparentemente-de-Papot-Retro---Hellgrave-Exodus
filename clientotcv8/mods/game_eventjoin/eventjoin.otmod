@@ -1,0 +1,9 @@
+Module
+  name: game_eventjoin
+  description: Event Join POPUP
+  author: My Project
+  website: https://myproject.com.br/
+  sandboxed: true
+  scripts: [ eventjoin ]
+  @onLoad: init()
+  @onUnload: terminate()

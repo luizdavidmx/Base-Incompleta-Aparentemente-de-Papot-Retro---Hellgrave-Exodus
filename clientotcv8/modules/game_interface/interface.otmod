@@ -1,0 +1,54 @@
+Module
+  name: game_interface
+  description: Create the game interface, where the ingame stuff starts
+  author: OTClient team
+  website: https://myproject.com.br/
+  sandboxed: true
+  scripts: [ widgets/uigamemap, gameinterface ]
+  load-later:
+    - game_achievements
+    - game_craft
+    - game_eventjoin
+    - game_actionbar
+    - game_hunted
+    - game_globalboost
+    - game_huntanalyzer
+    - game_trainer
+    - game_exph
+    - game_buttons
+    - game_huntingareas
+    - game_hotkeys
+    - game_questlog
+    - game_textmessage
+    - game_console
+    - game_outfit
+    - game_healthinfo
+    - game_skills
+    - game_inventory
+    - game_containers
+    - game_viplist
+    - game_battle
+    - game_minimap
+    - game_trade
+    - game_textwindow
+    - game_playertrade
+    - game_bugreport
+    - game_playerdeath
+    - game_playermount
+    - game_ruleviolation
+    - game_market
+    - game_modaldialog
+    - game_walking
+    - game_itemselector
+    - client_textedit
+    - client_profiles
+    - game_stats
+    - game_shaders
+    - game_buffs
+    - game_sidebuttons
+    - game_bestiary
+    - game_bestiarytracker
+    - game_announcement
+    - game_unjustifiedpoints
+  @onLoad: init()
+  @onUnload: terminate()

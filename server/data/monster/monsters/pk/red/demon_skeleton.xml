@@ -1,0 +1,57 @@
+<monster name="Infernal Demon Skeleton" nameDescription="an infernal demon skeleton" race="undead" experience="480" speed="240" skull="red">
+    <health now="800" max="800" />
+    <look type="37" corpse="5963" />
+    <targetchange interval="2000" chance="5" />
+    <flags>
+        <flag summonable="0" />
+        <flag convinceable="0" />
+        <flag attackable="1" />
+        <flag hostile="1" />
+        <flag illusionable="1" />
+        <flag pushable="0" />
+        <flag canpushitems="1" />
+        <flag canpushcreatures="1" />
+        <flag targetdistance="1" />
+        <flag staticattack="90" />
+        <flag runonhealth="0" />
+        <flag canwalkonenergy="0" />
+    </flags>
+    <attacks>
+        <attack name="melee" interval="2000" skill="90" attack="70" />
+        <attack name="lifedrain" interval="2000" chance="10" range="1" min="-60" max="-100" />
+    </attacks>
+    <defenses armor="40" defense="40" />
+    <immunities>
+        <immunity energy="0" />
+        <immunity fire="1" />
+        <immunity poison="1" />
+        <immunity lifedrain="1" />
+        <immunity paralyze="1" />
+        <immunity outfit="0" />
+        <immunity drunk="0" />
+        <immunity invisible="0" />
+    </immunities>
+    <loot>
+        <item id="1987" chance="100000">
+            <inside>
+                <item id="2194" chance="420" />
+                <item id="2178" chance="280" />
+                <item id="2515" chance="140" />
+                <item id="2459" chance="2800" />
+                <item id="2513" chance="1400" />
+                <item id="2417" chance="4200" />
+            </inside>
+        </item>
+        <item id="2050" chance="100000" />
+        <item id="2399" countmax="6" chance="10000" />
+        <item id="2148" countmax="54" chance="45000" />
+        <item id="2148" countmax="43" chance="60000" />
+    		<item id="28380" countmax="1" chance="500" /> <!-- BAU RARO -->
+    <item id="28382" countmax="1" chance="300" /> <!-- CHAVE RARO -->
+    <item id="26430" countmax="2" chance="5000" /> <!-- CRAFT GEM -->
+    <item id="2152" countmax="20" chance="100000" /> <!-- ATÉ 1K DE GOLD -->
+	</loot>
+    <script>
+        <event name="BossAutoRemove"/>
+    </script>
+</monster>

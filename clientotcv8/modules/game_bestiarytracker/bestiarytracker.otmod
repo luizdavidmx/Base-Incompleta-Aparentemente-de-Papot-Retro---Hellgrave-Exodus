@@ -1,0 +1,9 @@
+Module
+  name: game_bestiarytracker
+  description: Kill Tracker (Bestiary + Tasks)
+  author: My Project
+  sandboxed: true
+  autoload: true
+  scripts: [ bestiarytracker ]
+  @onLoad: BestiaryTracker.Init()
+  @onUnload: BestiaryTracker.Terminate()

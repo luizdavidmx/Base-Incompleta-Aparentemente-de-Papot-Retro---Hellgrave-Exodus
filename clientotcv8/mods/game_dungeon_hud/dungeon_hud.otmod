@@ -1,0 +1,10 @@
+Module
+  name: game_dungeon_hud
+  description: Dungeon HUD - timer regressivo e contador de kills
+  author: My Project
+  website: https://myproject.com.br/
+  sandboxed: true
+  autoload: true
+  scripts: [ dungeon_hud ]
+  @onLoad: init()
+  @onUnload: terminate()

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<npc name="Hanna" script="Hanna.lua" walkinterval="2000" floorchange="0">
+	<health now="100" max="100" />
+	<look type="136" head="96" body="65" legs="0" feet="96" addons="2" />
+	<parameters>
+		<parameter key="module_shop" value="1" />
+		<parameter key="shop_sellable" value="
+			black pearl,2144,280;
+			small amethyst,2150,200;
+			small diamond,2145,300;
+			small emerald,2149,250;
+			small ruby,2147,250;
+			small sapphire,2146,250;
+			white pearl,2143,160;" />
+		<parameter key="shop_buyable" value="
+			black pearl,2144,560;
+			small amethyst,2150,400;
+			small diamond,2145,600;
+			small emerald,2149,500;
+			small ruby,2147,500;
+			small sapphire,2146,500;
+			ruby necklace,2133,6600;
+			wedding ring,2121,990;
+			golden amulet,2130,3560;
+			white pearl,2143,320;" />
+	</parameters>
+</npc>

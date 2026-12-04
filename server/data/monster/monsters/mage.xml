@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<monster name="Mage Bot" nameDescription="a mage bot" race="blood" experience="0" speed="230">
+	<health now="700" max="700"/>
+	<look type="193" corpse="20391"/>
+	<targetchange interval="5000" chance="8"/>
+	<flags>
+		<flag summonable="0"/>
+		<flag attackable="1"/>
+		<flag hostile="1"/>
+		<flag illusionable="0"/>
+		<flag convinceable="0"/>
+		<flag pushable="0"/>
+		<flag canpushitems="1"/>
+		<flag canpushcreatures="1"/>
+		<flag staticattack="50"/>
+		<flag targetdistance="4"/>
+		<flag runonhealth="0"/>
+		<flag canwalkonenergy="0"/>
+		<flag canwalkonfire="0"/>
+		<flag canwalkonpoison="0"/>
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" skill="1" attack="1" poison="1"/>
+		<attack name="lifedrain" interval="2000" chance="10" range="3" target="1" min="-1" max="-1">
+			<attribute key="shootEffect" value="smallholy"/>
+			<attribute key="areaEffect" value="holydamage"/>
+		</attack>
+	</attacks>
+	<defenses armor="15" defense="20">
+		<defense name="invisible" interval="2000" chance="10" duration="6000">
+			<attribute key="areaEffect" value="blueshimmer"/>
+		</defense>
+		<defense name="healing" interval="2000" chance="10" min="30" max="50">
+			<attribute key="areaEffect" value="blueshimmer"/>
+		</defense>
+	</defenses>
+	<elements>
+		<element holyPercent="20"/>
+		<element icePercent="20"/>
+		<element physicalPercent="-5"/>
+		<element energyPercent="-5"/>
+		<element deathPercent="-6"/>
+	</elements>
+	<immunities>
+		<immunity paralyze="1"/>
+		<immunity invisible="1"/>
+	</immunities>
+	<summons maxSummons="2">
+		<summon name="Crypt Shambler" interval="2000" chance="10" max="2"/>
+		<summon name="Ghost" interval="2000" chance="10" max="2"/>
+	</summons>
+	<voices interval="5000" chance="10">
+		<voice sentence="Praise to my master Urgith!"/>
+		<voice sentence="You will rise as my servant!"/>
+		<voice sentence="Praise to my masters! Long live the triangle!"/>
+		<voice sentence="You will die in the name of the triangle!"/>
+	</voices>
+</monster>

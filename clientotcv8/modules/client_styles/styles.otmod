@@ -1,0 +1,9 @@
+Module
+  name: client_styles
+  description: Load client fonts and styles
+  author: edubart
+  website: https://myproject.com.br/
+  scripts: [ styles ]
+  sandboxed: true
+  @onLoad: init()
+  @onUnload: terminate()

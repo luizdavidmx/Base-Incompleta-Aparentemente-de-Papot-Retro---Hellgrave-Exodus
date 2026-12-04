@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<monster name="Alfa Ice Witch" nameDescription="an alfa ice witch" race="blood" experience="2900" speed="220">
+	<health now="1138" max="1138"/>
+	<look type="650" head="0" body="9" legs="86" feet="86" addons="0" corpse="20423"/>
+	<targetchange interval="2000" chance="5"/>
+	<flags>
+		<flag summonable="0"/>
+		<flag attackable="1"/>
+		<flag hostile="1"/>
+		<flag illusionable="1"/>
+		<flag convinceable="0"/>
+		<flag pushable="0"/>
+		<flag canpushitems="1"/>
+		<flag staticattack="70"/>
+		<flag targetdistance="4"/>
+		<flag runonhealth="0"/>
+		<flag canwalkonenergy="0"/>
+		<flag canwalkonfire="0"/>
+		<flag canwalkonpoison="0"/>
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" skill="30" attack="41"/>
+		<attack name="physical" interval="2000" chance="12" range="7" target="1" min="-0" max="-149">
+			<attribute key="shootEffect" value="snowball"/>
+		</attack>
+		<attack name="ice" interval="2000" chance="12" length="8" spread="3" min="-68" max="-169">
+			<attribute key="areaEffect" value="icearea"/>
+		</attack>
+		<attack name="ice" interval="2000" chance="12" length="8" spread="3" min="-0" max="-135">
+			<attribute key="areaEffect" value="poff"/>
+		</attack>
+		<attack name="speed" interval="1000" chance="12" range="7" speedchange="-600">
+			<attribute key="areaEffect" value="redshimmer"/>
+		</attack>
+	</attacks>
+	<defenses armor="11" defense="14">
+		<defense name="healing" interval="2000" chance="12" min="50" max="80">
+			<attribute key="areaEffect" value="blueshimmer"/>
+		</defense>
+	</defenses>
+	<elements>
+		<element firePercent="10"/>
+		<element earthPercent="40"/>
+		<element holyPercent="30"/>
+		<element energyPercent="-10"/>
+		<element deathPercent="-10"/>
+	</elements>
+	<immunities>
+		<immunity paralyze="1"/>
+		<immunity invisible="1"/>
+		<immunity ice="1"/>
+	</immunities>
+	<voices interval="5000" chance="10">
+		<voice sentence="So you think you are cool?"/>
+		<voice sentence="I hope it is not too cold for you! HeHeHe."/>
+		<voice sentence="Freeze!"/>
+	</voices>
+	<loot>
+		<item id="2148" countmax="90" chance="80125"/>
+		<!-- gold coin -->
+		<item id="2796" chance="11625"/>
+		<!-- green mushroom -->
+		<item id="1987" chance="100000">
+			<!-- bag -->
+			<inside>
+				<item id="2656" chance="50000"/>
+				<!-- blue robe :: Arm 11 -->
+				<item id="2423" chance="7500"/>
+				<!-- clerical mace -->
+				<item id="2663" chance="4250"/>
+				<!-- mystic turban -->
+			</inside>
+		</item>
+	</loot>
+</monster>

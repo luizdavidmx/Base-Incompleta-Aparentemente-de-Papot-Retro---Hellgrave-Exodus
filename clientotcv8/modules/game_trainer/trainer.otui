@@ -1,0 +1,465 @@
+TrainerAddSpell < MainWindow
+  id: TrainerAddSpell
+  size: 280 100
+  text: Edit Spell
+
+  TextEdit
+    id: text
+    anchors.top: parent.top
+    anchors.left: parent.left
+    anchors.right: parent.right
+    margin-top: 5
+
+  Button
+    id: buttonClose
+    anchors.right: parent.right
+    anchors.bottom: parent.bottom
+    size: 45 21
+    text: Close
+
+  Button
+    id: buttonOk
+    anchors.right: prev.left
+    margin-right: 5
+    anchors.bottom: parent.bottom
+    size: 45 21
+    text: Save
+
+TrainerCheckBox < CheckBox
+  anchors.left: parent.left
+  anchors.right: parent.right
+  anchors.top: prev.bottom
+  height: 16
+  margin: 10 10 0 5
+  @onCheckChange: modules.game_trainer.setOption(self:getId(), self:isChecked())
+
+TrainerSpellSlot < UIButton
+  size: 34 34
+  image-source: /images/game/actionbar/actionbarslot
+  change-cursor-image: false
+  focusable: false
+  @onClick: modules.game_trainer.openSpellPicker(self:getId())
+
+  UIWidget
+    id: icon
+    anchors.fill: parent
+    margin: 2
+    phantom: true
+
+TrainerSpellPickerRow < UIButton
+  height: 36
+  text: ''
+  image-source: /images/ui/panel_flat
+  image-border: 1
+  change-cursor-image: false
+  focusable: false
+
+  UIWidget
+    id: icon
+    size: 32 32
+    anchors.left: parent.left
+    anchors.verticalCenter: parent.verticalCenter
+    margin-left: 2
+    phantom: true
+
+  Label
+    id: name
+    anchors.left: icon.right
+    anchors.right: parent.right
+    anchors.verticalCenter: parent.verticalCenter
+    margin-left: 8
+    margin-right: 8
+    font: verdana-11px-rounded
+    color: #DDDDDD
+    text-auto-resize: true
+    phantom: true
+
+TrainerSpellPicker < MainWindow
+  id: trainerSpellPicker
+  !text: tr('Choose a Spell')
+  size: 280 420
+  @onEscape: self:destroy()
+
+  ScrollablePanel
+    id: spellList
+    anchors.top: parent.top
+    anchors.left: parent.left
+    anchors.right: pickerScrollBar.left
+    anchors.bottom: manualButton.top
+    margin-bottom: 8
+    margin-right: 2
+    vertical-scrollbar: pickerScrollBar
+    layout:
+      type: verticalBox
+      spacing: 2
+
+  VerticalScrollBar
+    id: pickerScrollBar
+    anchors.top: parent.top
+    anchors.bottom: manualButton.top
+    anchors.right: parent.right
+    margin-bottom: 8
+    step: 14
+    pixels-scroll: true
+
+  Button
+    id: manualButton
+    !text: tr('Type Manually')
+    size: 120 21
+    anchors.left: parent.left
+    anchors.bottom: parent.bottom
+
+  Button
+    id: cancelButton
+    !text: tr('Cancel')
+    size: 70 21
+    anchors.right: parent.right
+    anchors.bottom: parent.bottom
+    @onClick: self:getParent():destroy()
+
+TrainerPercentComboBox < ComboBox
+  size: 78 20
+  font: verdana-11px-rounded
+  @onOptionChange: modules.game_trainer.setOption(self:getId(), tonumber(self:getCurrentOption().text:match('%d+')))
+  @onSetup: |
+    for i = 10, 100, 10 do
+      self:addOption(i .. '%')
+    end
+
+TrainerPercentComboBoxPopupMenu < ComboBoxPopupMenu
+
+TrainerPercentComboBoxPopupMenuButton < ComboBoxPopupMenuButton
+
+TrainerFoodDropBox < Panel
+  anchors.left: parent.left
+  anchors.right: parent.right
+  height: 34
+  margin: 5 5 0 5
+  border-width: 1
+  border-color: #555555
+  background-color: #222222
+  phantom: false
+  focusable: false
+
+  UIItem
+    id: foodDropItem
+    anchors.fill: parent
+    virtual: true
+    phantom: false
+
+  Label
+    id: dropText
+    text: Drag the food here
+    anchors.centerIn: parent
+    color: #AAAAAA
+    font: verdana-11px-rounded
+    phantom: true
+
+TrainerFoodRow < Panel
+  height: 24
+  background-color: #292929
+  border-width: 1
+  border-color: #444444
+  phantom: false
+
+  UIItem
+    id: foodItem
+    size: 22 22
+    anchors.left: parent.left
+    anchors.verticalCenter: parent.verticalCenter
+    margin-left: 2
+    virtual: true
+    phantom: false
+
+  Label
+    id: foodName
+    anchors.left: foodItem.right
+    anchors.verticalCenter: parent.verticalCenter
+    anchors.right: removeFood.left
+    margin-left: 5
+    margin-right: 5
+    color: #DDDDDD
+    font: verdana-11px-rounded
+    text: Food
+
+  Button
+    id: removeFood
+    text: X
+    width: 22
+    height: 20
+    anchors.right: parent.right
+    anchors.verticalCenter: parent.verticalCenter
+    margin-right: 2
+    phantom: false
+    focusable: false
+
+MainWindow
+  id: trainerWindow
+  !text: tr('Trainer')
+  size: 640 560
+  visible: false
+  &save: false
+  @onEscape: modules.game_trainer.hide()
+
+  ScrollablePanel
+    id: contentsPanel
+    anchors.top: parent.top
+    anchors.left: parent.left
+    anchors.right: trainerScrollBar.left
+    anchors.bottom: footerSeparator.top
+    margin-bottom: 8
+    margin-right: 2
+    vertical-scrollbar: trainerScrollBar
+
+    MiniPanel
+      id: manaTrainingPanel
+      !text: tr('Mana Training')
+      anchors.top: parent.top
+      anchors.left: parent.left
+      width: 300
+      height: 140
+
+      TrainerSpellSlot
+        id: spellMT
+        anchors.top: parent.top
+        anchors.left: parent.left
+
+      TrainerCheckBox
+        id: checkMT
+        !text: tr('Enable')
+        anchors.top: parent.top
+        anchors.left: parent.left
+        anchors.right: parent.right
+        margin-left: 44
+        margin-top: 8
+
+      Label
+        id: spellMTLabel
+        anchors.top: spellMT.bottom
+        anchors.left: parent.left
+        anchors.right: parent.right
+        margin-top: 4
+        color: #AAAAAA
+        font: verdana-11px-rounded
+        text-auto-resize: true
+
+      Label
+        text: Cast at
+        anchors.top: spellMTLabel.bottom
+        anchors.left: parent.left
+        margin-top: 6
+        font: verdana-11px-rounded
+
+      TrainerPercentComboBox
+        id: manaMT
+        anchors.top: prev.bottom
+        anchors.left: parent.left
+        margin-top: 3
+
+    MiniPanel
+      id: runeMakerPanel
+      !text: tr('Rune Maker')
+      anchors.top: parent.top
+      anchors.left: manaTrainingPanel.right
+      anchors.right: parent.right
+      height: 140
+      margin-left: 8
+
+      TrainerSpellSlot
+        id: spellRM
+        anchors.top: parent.top
+        anchors.left: parent.left
+
+      TrainerCheckBox
+        id: checkRM
+        !text: tr('Enable')
+        anchors.top: parent.top
+        anchors.left: parent.left
+        anchors.right: parent.right
+        margin-left: 44
+        margin-top: 8
+
+      Label
+        id: spellRMLabel
+        anchors.top: spellRM.bottom
+        anchors.left: parent.left
+        anchors.right: parent.right
+        margin-top: 4
+        color: #AAAAAA
+        font: verdana-11px-rounded
+        text-auto-resize: true
+
+      Label
+        text: Cast at
+        anchors.top: spellRMLabel.bottom
+        anchors.left: parent.left
+        margin-top: 6
+        font: verdana-11px-rounded
+
+      TrainerPercentComboBox
+        id: manaRM
+        anchors.top: prev.bottom
+        anchors.left: parent.left
+        margin-top: 3
+
+    MiniPanel
+      id: othersToolsPanel
+      !text: tr('Others Tools')
+      anchors.top: manaTrainingPanel.bottom
+      anchors.left: parent.left
+      anchors.right: parent.right
+      height: 90
+      margin-top: 8
+
+      VerticalSeparator
+        id: othersToolsVSep
+        anchors.top: parent.top
+        anchors.bottom: parent.bottom
+        anchors.horizontalCenter: parent.horizontalCenter
+
+      TrainerCheckBox
+        id: checkAutoReconnect
+        text: Auto Reconnect
+        anchors.top: parent.top
+        anchors.left: parent.left
+        anchors.right: othersToolsVSep.left
+        margin-top: 4
+        margin-right: 12
+
+      TrainerCheckBox
+        id: checkIdle
+        text: Anti-Idle
+        anchors.left: parent.left
+        anchors.right: othersToolsVSep.left
+        margin-right: 12
+
+      TrainerCheckBox
+        id: checkUseWand
+        !text: tr('Exercise Weapon')
+        anchors.top: checkAutoReconnect.top
+        anchors.left: othersToolsVSep.right
+        anchors.right: parent.right
+        margin-top: 0
+        margin-left: 12
+
+      TrainerCheckBox
+        id: checkLifeRing
+        text: Auto-Equip Regen Ring
+        anchors.top: checkIdle.top
+        anchors.left: othersToolsVSep.right
+        anchors.right: parent.right
+        margin-top: 0
+        margin-left: 12
+
+    MiniPanel
+      id: foodPanel
+      !text: tr('Auto-Eat Food')
+      anchors.top: othersToolsPanel.bottom
+      anchors.left: parent.left
+      anchors.right: parent.right
+      margin-top: 8
+      height: 236
+
+      TrainerCheckBox
+        id: checkFood
+        text: Enable
+        anchors.top: parent.top
+        anchors.left: parent.left
+        anchors.right: parent.right
+        margin-top: 4
+
+      TrainerFoodDropBox
+        id: foodDropBox
+        anchors.top: prev.bottom
+        margin: 6 0 0 0
+
+      Panel
+        id: foodListBox
+        anchors.top: prev.bottom
+        anchors.left: parent.left
+        anchors.right: parent.right
+        height: 105
+        margin: 6 0 0 0
+        border-width: 1
+        border-color: #333333
+        background-color: #191919
+
+        Label
+          id: foodEmptyLabel
+          anchors.centerIn: parent
+          text: No food added
+          color: #777777
+          font: verdana-11px-rounded
+          phantom: true
+
+        ScrollablePanel
+          id: foodList
+          anchors.top: parent.top
+          anchors.left: parent.left
+          anchors.right: foodScrollBar.left
+          anchors.bottom: parent.bottom
+          margin: 2
+          vertical-scrollbar: foodScrollBar
+          layout:
+            type: verticalBox
+            spacing: 2
+
+        VerticalScrollBar
+          id: foodScrollBar
+          anchors.top: parent.top
+          anchors.right: parent.right
+          anchors.bottom: parent.bottom
+          margin-top: 2
+          margin-right: 2
+          margin-bottom: 2
+          step: 14
+          pixels-scroll: true
+
+      Button
+        id: clearFoodButton
+        anchors.top: prev.bottom
+        anchors.left: parent.left
+        anchors.right: parent.right
+        margin: 6 0 0 0
+        height: 21
+        text: Clear Food List
+        @onClick: modules.game_trainer.clearFoodList()
+
+  VerticalScrollBar
+    id: trainerScrollBar
+    anchors.top: parent.top
+    anchors.bottom: footerSeparator.top
+    anchors.right: parent.right
+    margin-bottom: 8
+    step: 14
+    pixels-scroll: true
+
+  HorizontalSeparator
+    id: footerSeparator
+    anchors.left: parent.left
+    anchors.right: parent.right
+    anchors.bottom: closeButton.top
+    margin-bottom: 8
+
+  Button
+    id: enableButton
+    anchors.left: parent.left
+    anchors.bottom: parent.bottom
+    size: 100 21
+    @onClick: modules.game_trainer.toggle()
+
+    $on:
+      text: Trainer ON
+      color: #00AA00
+
+    $!on:
+      text: Trainer OFF
+      color: #FF0000
+
+  Button
+    id: closeButton
+    text: Close
+    size: 60 21
+    anchors.right: parent.right
+    anchors.bottom: parent.bottom
+    @onClick: modules.game_trainer.hide()

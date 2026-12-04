@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<monster name="Alfa Rotworm" nameDescription="an alfa rotworm" race="blood" experience="200" speed="165" manacost="305">
+	<health now="114" max="114"/>
+	<look type="656" corpse="5967"/>
+	<targetchange interval="2000" chance="0"/>
+	<flags>
+		<flag summonable="0"/>
+		<flag attackable="1"/>
+		<flag hostile="1"/>
+		<flag illusionable="0"/>
+		<flag convinceable="1"/>
+		<flag pushable="0"/>
+		<flag canpushitems="0"/>
+		<flag canpushcreatures="0"/>
+		<flag targetdistance="1"/>
+		<flag staticattack="70"/>
+		<flag runonhealth="0"/>
+		<flag canwalkonenergy="0"/>
+		<flag canwalkonfire="0"/>
+		<flag canwalkonpoison="0"/>
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" skill="26" attack="24"/>
+	</attacks>
+	<defenses armor="6" defense="8"/>
+	<immunities>
+		<immunity physical="0"/>
+		<immunity energy="0"/>
+		<immunity fire="0"/>
+		<immunity poison="0"/>
+		<immunity lifedrain="0"/>
+		<immunity paralyze="0"/>
+		<immunity outfit="0"/>
+		<immunity drunk="0"/>
+		<immunity invisible="0"/>
+	</immunities>
+	<loot>
+		<item id="1987" chance="100000">
+			<!-- bag -->
+			<inside>
+				<item id="2376" chance="15000"/>
+				<!-- sword :: Def 12 :: Atk 14 -->
+				<item id="2398" chance="22500"/>
+				<!-- mace :: Def 11 :: Atk 16 -->
+				<item id="2480" chance="7500"/>
+				<!-- LEGION HELMET -->
+				<item id="2412" chance="1500"/>
+				<!-- KATANA -->
+				<item id="2530" chance="5000"/>
+				<!-- COPER SHIELD -->
+			</inside>
+		</item>
+		<item id="2666" countmax="1" chance="100000"/>
+		<!-- meat (era 20000, x5 estourou 100000, cap exato) -->
+		<item id="2671" countmax="1" chance="100000"/>
+		<!-- ham (era 20000, x5 estourou 100000, cap exato) -->
+		<item id="2148" countmax="40" chance="100000"/>
+		<!-- gold coin (era 40000, x5 estourou 200000, cap 100000) -->
+		<item id="2148" countmax="60" chance="100000"/>
+		<!-- gold coin (era 20000, x5 estourou 100000, cap exato) -->
+		<item id="2149" countmax="1" chance="80000"/>
+		<!-- small emerald -->
+	</loot>
+</monster>

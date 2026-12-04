@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<monster name="Alfa Mammoth" nameDescription="an alfa mammoth" race="blood" experience="800" speed="230" manacost="500">
+	<health now="560" max="560"/>
+	<look type="652" corpse="6074"/>
+	<targetchange interval="2000" chance="9"/>
+	<flags>
+		<flag summonable="0"/>
+		<flag attackable="1"/>
+		<flag hostile="1"/>
+		<flag illusionable="0"/>
+		<flag convinceable="1"/>
+		<flag pushable="0"/>
+		<flag canpushitems="1"/>
+		<flag canpushcreatures="0"/>
+		<flag staticattack="90"/>
+		<flag targetdistance="1"/>
+		<flag runonhealth="0"/>
+		<flag canwalkonenergy="0"/>
+		<flag canwalkonfire="0"/>
+		<flag canwalkonpoison="0"/>
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" skill="45" attack="54"/>
+	</attacks>
+	<defenses armor="28" defense="40"/>
+	<elements>
+		<element earthPercent="20"/>
+		<element icePercent="20"/>
+		<element physicalPercent="20"/>
+		<element firePercent="-10"/>
+	</elements>
+	<voices interval="5000" chance="10">
+		<voice sentence="Troooooot!"/>
+		<voice sentence="Hooooot-Toooooot!"/>
+		<voice sentence="Tooooot."/>
+	</voices>
+	<loot>
+		<item id="2671" countmax="3" chance="100000"/>
+		<!-- ham (era 27375, x5 estourou 136875, cap 100000) -->
+		<item id="11224" chance="12125"/>
+		<!-- thick fur -->
+		<item id="2148" countmax="100" chance="81125"/>
+		<!-- gold coin -->
+		<item id="2148" countmax="100" chance="81125"/>
+		<!-- gold coin -->
+		<item id="11238" countmax="2" chance="23125"/>
+		<!-- mammoth tusk -->
+		<item id="1987" chance="100000">
+			<!-- bag -->
+			<inside>
+				<item id="7432" chance="50000"/>
+				<!-- furry club -->
+				<item id="2666" chance="100000"/>
+				<!-- meat (era 26775, x5 estourou 133875, cap 100000) -->
+				<item id="3973" chance="50000"/>
+				<!-- tusk shield -->
+				<item id="2149" countmax="3" chance="80000"/>
+				<!-- small emerald -->
+			</inside>
+		</item>
+	</loot>
+</monster>

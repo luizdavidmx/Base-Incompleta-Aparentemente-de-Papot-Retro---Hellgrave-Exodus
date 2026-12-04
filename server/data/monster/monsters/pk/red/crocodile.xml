@@ -1,0 +1,63 @@
+<monster name="Infernal Crocodile" nameDescription="an infernal crocodile" race="blood" experience="80" speed="210" skull="red">
+    <health now="210" max="210" />
+    <look type="119" corpse="6046" />
+    <targetchange interval="2000" chance="5" />
+    <flags>
+        <flag summonable="0" />
+        <flag attackable="1" />
+        <flag hostile="1" />
+        <flag illusionable="1" />
+        <flag convinceable="0" />
+        <flag pushable="0" />
+        <flag canpushitems="1" />
+        <flag canpushcreatures="1" />
+        <flag targetdistance="1" />
+        <flag staticattack="90" />
+        <flag runonhealth="10" />
+        <flag canwalkonenergy="0" />
+        <flag canwalkonfire="0" />
+        <flag canwalkonpoison="0" />
+    </flags>
+    <attacks>
+        <attack name="melee" interval="2000" skill="15" attack="24" />
+    </attacks>
+    <defenses armor="8" defense="3" />
+    <immunities>
+        <immunity physical="0" />
+        <immunity energy="0" />
+        <immunity fire="0" />
+        <immunity poison="0" />
+        <immunity lifedrain="0" />
+        <immunity paralyze="0" />
+        <immunity outfit="0" />
+        <immunity drunk="0" />
+        <immunity invisible="0" />
+    </immunities>
+    <loot>
+        
+        <item id="1987" chance="100000">
+            
+            <inside>
+                <item id="2671" countmax="2" chance="18200" />
+                
+
+                <item id="2666" countmax="2" chance="39000" />
+                
+
+                <item id="2667" countmax="2" chance="9800" />
+                
+
+                <item id="3982" chance="245" />
+                
+            </inside>
+        </item>
+    <item id="2148" countmax="22" chance="70000" />
+		<item id="28380" countmax="1" chance="500" /> <!-- BAU RARO -->
+    <item id="28382" countmax="1" chance="300" /> <!-- CHAVE RARO -->
+    <item id="26430" countmax="2" chance="5000" /> <!-- CRAFT GEM -->
+    <item id="2152" countmax="20" chance="100000" /> <!-- ATÉ 1K DE GOLD -->
+	</loot>
+<script>
+        <event name="BossAutoRemove"/>
+    </script>
+</monster>

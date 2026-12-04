@@ -1,0 +1,9 @@
+Module
+  name: game_minimap
+  description: Manage minimap
+  author: edubart, BeniS
+  website: https://myproject.com.br/
+  sandboxed: true
+  scripts: [ minimap, party ]
+  @onLoad: init()
+  @onUnload: terminate()

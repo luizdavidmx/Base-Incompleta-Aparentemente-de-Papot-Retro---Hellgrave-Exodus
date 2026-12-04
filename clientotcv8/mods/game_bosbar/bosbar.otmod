@@ -1,0 +1,10 @@
+Module
+  name: game_bosbar
+  description: Boss Bar
+  author: Oen
+  website: https://myproject.com.br/
+  sandboxed: true
+  autoload: true
+  scripts: [ bosbar ]
+  @onLoad: init()
+  @onUnload: terminate()

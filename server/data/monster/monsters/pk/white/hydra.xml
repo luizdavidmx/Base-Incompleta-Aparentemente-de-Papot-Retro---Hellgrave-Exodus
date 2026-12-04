@@ -1,0 +1,86 @@
+<monster name="Blightburn Hydra" nameDescription="a blightburn hydra" race="blood" experience="3150" speed="230" skull="white">
+	<health now="3525" max="3525" />
+	<look type="121" corpse="6048" />
+	<targetchange interval="2000" chance="5" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="1" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="1" />
+		<flag targetdistance="1" />
+		<flag staticattack="90" />
+		<flag runonhealth="300" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" skill="92" attack="73" />
+		<attack name="speed" interval="2000" chance="25" range="7" radius="4" target="1" speedchange="-600" duration="15000">
+			<attribute key="shootEffect" value="poison" />
+			<attribute key="areaEffect" value="greenbubble" />
+		</attack>
+		<attack name="physical" interval="2000" chance="15" length="8" spread="3" min="-150" max="-300">
+			<attribute key="areaEffect" value="bluebubble" />
+		</attack>
+		<attack name="poison" interval="2000" chance="12" length="8" spread="3" min="-90" max="-450">
+			<attribute key="areaEffect" value="poison" />
+		</attack>
+	</attacks>
+	<defenses armor="30" defense="42">
+		<defense name="healing" interval="2000" chance="12" min="150" max="600">
+			<attribute key="areaEffect" value="blueshimmer" />
+		</defense>
+	</defenses>
+	<elements>
+		<element icePercent="50" />
+		<element holyPercent="30" />
+		<element physicalPercent="-5" />
+		<element energyPercent="-10" />
+		<element firePercent="-30" />
+	</elements>
+	<immunities>
+		<immunity physical="0" />
+		<immunity energy="0" />
+		<immunity fire="0" />
+		<immunity poison="1" />
+		<immunity lifedrain="1" />
+		<immunity paralyze="1" />
+		<immunity outfit="1" />
+		<immunity drunk="1" />
+		<immunity invisible="1" />
+	</immunities>
+	<voices interval="5000" chance="10">
+		<voice sentence="FCHHHHH" yell="1" />
+		<voice sentence="HISSSS" yell="1" />
+	</voices>
+	<loot>
+		<item id="1987" chance="100000">
+			<inside>
+				<item id="2475" chance="1575" />
+				<item id="2177" chance="630" />
+				<item id="4850" chance="945" />
+				<item id="2197" chance="840" />
+				<item id="2498" chance="262" />
+				<item id="2195" chance="157" />
+			</inside>
+		</item>
+
+		<item id="2671" countmax="4" chance="100000" />
+		<item id="2146" chance="5250" />
+		<item id="2476" chance="1575" />
+		<item id="2214" chance="1260" />
+		<item id="2536" chance="630" />
+		<item id="2148" countmax="72" chance="90000" />
+		<item id="2148" countmax="90" chance="67500" />
+		<item id="2148" countmax="81" chance="45000" />
+			<item id="28377" countmax="1" chance="500" /> <!-- BAU COMUM -->
+      <item id="28379" countmax="1" chance="300" /> <!-- CHAVE COMUM -->
+      <item id="26430" countmax="1" chance="3000" /> <!-- CRAFT GEM -->
+      <item id="2152" countmax="6" chance="100000" /> <!-- ATÉ 1K DE GOLD -->
+	</loot>
+	<script>
+        <event name="BossAutoRemove"/>
+    </script>
+</monster>

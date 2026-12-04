@@ -1,0 +1,181 @@
+HuntingMinimap < UIHuntingMinimap
+  draggable: true
+  focusable: true
+  mousewheel: true
+  floorchange: true
+  autowalk: true
+  color: black
+
+  MinimapFloorUpButton
+    id: floorUp
+    @onClick: huntingMinimap:floorUp()
+
+  MinimapFloorDownButton
+    id: floorDown
+    @onClick: huntingMinimap:floorDown()
+
+  MinimapZoomInButton
+    id: zoomInWidget
+    @onClick: huntingMinimap:zoomIn()
+
+  MinimapZoomOutButton
+    id: zoomOutWidget
+    @onClick: huntingMinimap:zoomOut()
+
+  MinimapResetButton
+    id: reset
+    @onClick: huntingMinimap:reset()
+
+
+HuntListButton < UICheckBox
+  background-color: #363636
+  border-color: #222222
+  border-width: 1
+  height: 30
+  padding: 1
+  $!first:
+    margin-top: -1
+  $hover:
+    background-color: #aaaaaa
+  $checked:
+    background-color: #d9963f
+  Label
+    id: nameLabel
+    text: nameLabel
+    text-auto-resize: true
+    anchors.left: parent.left
+    anchors.verticalCenter: parent.verticalCenter
+    margin-left: 3
+    color: #FFFFFF
+  Panel
+    id: recommendedLevelPanel
+    width: 60
+    background-color: #00CC00
+    anchors.right: parent.right
+    anchors.top: parent.top
+    anchors.bottom: parent.bottom
+    Label
+      id: recommendedLevelPanelLabel
+      text: 8+
+      text-auto-resize: true
+      font: verdana-11px-rounded
+      color: #FFFFFF
+      anchors.verticalCenter: parent.verticalCenter
+      anchors.horizontalCenter: parent.horizontalCenter
+
+
+MainWindow
+  id: huntingAreasWindow
+  !text: tr("Hunting Guide")
+  width: 700
+  height: 450
+  padding-top: 2
+  @onEscape: toggle()
+
+  Button
+    id: closeButton
+    text: X
+    margin-top: -21
+    margin-right: 4
+    width: 18
+    height: 15
+    anchors.top: parent.top
+    anchors.right: parent.right
+    @onClick: toggle()
+
+  ButtonBox
+    id: buttonSortName
+    !text: tr("Name")
+    width: 190
+    anchors.top: parent.top
+    anchors.left: parent.left
+    margin-top: 25
+    margin-left: -1
+
+  ButtonBox
+    id: buttonSortLevel
+    !text: tr("Level")
+    width: 64
+    anchors.top: prev.top
+    anchors.left: prev.right
+    margin-left: -1
+
+  ScrollableFlatPanel
+    id: huntListPanel
+    width: 250
+    anchors.left: parent.left
+    anchors.top: prev.bottom
+    anchors.bottom: next.top
+    vertical-scrollbar: huntListScrollbar
+    layout: verticalBox
+    margin-top: -1
+    margin-bottom: 5
+
+  CheckBox
+    id: buttonOnlyCustom
+    !text: tr("Only show custom hunts")
+    width: 250
+    anchors.bottom: parent.bottom
+    anchors.left: parent.left
+    @onCheckChange: |
+      function(self, isChecked)
+        onlyCustom = isChecked
+        loadHuntingAreas()
+      end
+
+  VerticalScrollBar
+    id: huntListScrollbar
+    anchors.left: huntListPanel.right
+    anchors.top: huntListPanel.top
+    anchors.bottom: huntListPanel.bottom
+    step: 20
+    pixels-scroll: true
+
+  HuntingMinimap
+    id: huntingMinimap
+    height: 300
+    anchors.left: huntListScrollbar.right
+    anchors.right: parent.right
+    anchors.top: parent.top
+    margin-top: 25
+    margin-left: 10
+    mousewheel: true
+    floorchange: true
+    autowalk: true
+    draggable: true
+    focusable: true
+    color: black
+
+  FlatPanel
+    id: descriptionPanel
+    anchors.top: huntingMinimap.bottom
+    anchors.bottom: parent.bottom
+    anchors.left: huntingMinimap.left
+    anchors.right: huntingMinimap.right
+    margin-top: 10
+    padding: 4
+
+    Label
+      id: recommendedLevelText
+      !text: tr("Recommended Level:")
+      text-auto-resize: true
+      anchors.left: parent.left
+      anchors.top: parent.top
+
+    Label
+      id: recommendedLevelLabel
+      !text: tr("8+")
+      text-align: center
+      text-auto-resize: true
+      anchors.left: recommendedLevelText.right
+      anchors.top: recommendedLevelText.top
+      margin-left: 4
+
+    Label
+      id: descriptionLabel
+      text: Description
+      text-auto-resize: true
+      text-wrap: true
+      anchors.left: recommendedLevelText.left
+      anchors.right: parent.right
+      anchors.top: recommendedLevelText.bottom

@@ -1,0 +1,155 @@
+OrganizerSlotRow < UIWidget
+  height: 76
+  image-source: /images/ui/panel_side
+  image-border: 8
+  margin-top: 4
+  margin-left: 4
+  margin-right: 4
+
+  Label
+    id: slotNumberLabel
+    anchors.left: parent.left
+    anchors.verticalCenter: parent.verticalCenter
+    margin-left: 8
+    width: 18
+    height: 20
+    text-align: center
+    font: terminus-14px-bold
+    color: #888888
+
+  ComboBox
+    id: categoryCombo
+    anchors.left: slotNumberLabel.right
+    anchors.verticalCenter: parent.verticalCenter
+    margin-left: 10
+    width: 150
+    height: 22
+    font: verdana-11px-rounded
+
+  Label
+    id: categoryToBackpackArrow
+    anchors.left: categoryCombo.right
+    anchors.verticalCenter: parent.verticalCenter
+    margin-left: 8
+    width: 30
+    height: 20
+    text-align: center
+    font: terminus-14px-bold
+    color: #ffd700
+    text: "--->"
+
+  Panel
+    id: backpackSlot
+    anchors.left: categoryToBackpackArrow.right
+    anchors.verticalCenter: parent.verticalCenter
+    margin-left: 8
+    size: 44 44
+    image-source: /images/game/slots/back
+    phantom: false
+    focusable: true
+
+    UIItem
+      id: backpackIcon
+      anchors.centerIn: parent
+      size: 34 34
+      focusable: false
+      phantom: true
+      virtual: true
+
+  Label
+    id: backpackNameLabel
+    anchors.left: backpackSlot.right
+    anchors.verticalCenter: parent.verticalCenter
+    anchors.right: saveButton.left
+    margin-left: 10
+    margin-right: 8
+    height: 32
+    text-align: left
+    text-wrap: true
+    font: verdana-11px-rounded
+    color: #aaaaaa
+    text: ""
+
+  Button
+    id: saveButton
+    anchors.right: parent.right
+    anchors.top: parent.top
+    margin-right: 10
+    margin-top: 16
+    width: 58
+    height: 22
+    font: verdana-11px-rounded
+    text: Salvar
+
+  Button
+    id: removeButton
+    anchors.right: parent.right
+    anchors.top: saveButton.bottom
+    margin-right: 10
+    margin-top: 6
+    width: 58
+    height: 22
+    font: verdana-11px-rounded
+    text: Limpar
+
+UIWindow
+  id: organizerBackpackWindow
+  size: 480 560
+  text: Gerenciamento do Organizador de Itens
+  draggable: true
+  moveable: true
+  image-source: /images/ui/window
+  image-border: 6
+  image-border-top: 27
+  text-offset: 0 3
+  font: verdana-11px-rounded
+  color: #ffffff
+  @onEscape: modules.game_organizerbackpack.toggle()
+
+  UIButton
+    id: closeButton
+    anchors.top: parent.top
+    anchors.right: parent.right
+    size: 14 14
+    margin: 3
+    image-source: /images/ui/miniwindow_buttons
+    image-clip: 28 0 14 14
+    @onClick: modules.game_organizerbackpack.toggle()
+
+  Label
+    id: infoLabel
+    anchors.bottom: parent.bottom
+    anchors.horizontalCenter: parent.horizontalCenter
+    margin-bottom: 8
+    width: 440
+    height: 30
+    text-align: center
+    text-wrap: true
+    font: verdana-11px-rounded
+    color: #aaaaaa
+    text: "Escolha uma categoria e arraste a backpack. Itens comprados em NPC ou conjurados vao direto pra la."
+
+  ScrollablePanel
+    id: slotsScroll
+    anchors.top: parent.top
+    anchors.left: parent.left
+    anchors.right: parent.right
+    anchors.bottom: infoLabel.top
+    margin-top: 36
+    margin-left: 6
+    margin-right: 6
+    margin-bottom: 8
+    padding-right: 18
+    vertical-scrollbar: slotsScrollBar
+    layout:
+      type: verticalBox
+      spacing: 0
+
+  VerticalScrollBar
+    id: slotsScrollBar
+    anchors.top: slotsScroll.top
+    anchors.bottom: slotsScroll.bottom
+    anchors.right: slotsScroll.right
+    margin-right: 2
+    step: 64
+    pixels-scroll: true

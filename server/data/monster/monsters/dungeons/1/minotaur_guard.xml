@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<monster name="Dungeon Minotaur Guard" nameDescription="a dungeon minotaur guard" race="blood" experience="120" speed="210">
+	<health now="150" max="150"/>
+	<look type="29" corpse="5983"/>
+	<targetchange interval="2000" chance="5"/>
+	<flags>
+		<flag summonable="0"/>
+		<flag attackable="1"/>
+		<flag hostile="1"/>
+		<flag illusionable="0"/>
+		<flag convinceable="0"/>
+		<flag pushable="0"/>
+		<flag canpushitems="1"/>
+		<flag canpushcreatures="1"/>
+		<flag targetdistance="1"/>
+		<flag staticattack="90"/>
+		<flag runonhealth="0"/>
+		<flag canwalkonenergy="1"/>
+		<flag canwalkonfire="1"/>
+		<flag canwalkonpoison="1"/>
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" skill="50" attack="35"/>
+
+		<attack name="poison" interval="2000" chance="14" length="8" spread="0" min="-30" max="-42">
+			<attribute key="areaEffect" value="greenbubble"/>
+		</attack>
+
+	</attacks>
+	<defenses armor="15" defense="64"/>
+	<immunities>
+		<immunity physical="0"/>
+		<immunity energy="0"/>
+		<immunity fire="0"/>
+		<immunity poison="0"/>
+		<immunity lifedrain="0"/>
+		<immunity paralyze="0"/>
+		<immunity outfit="0"/>
+		<immunity drunk="0"/>
+		<immunity invisible="1"/>
+	</immunities>
+	<voices interval="5000" chance="10">
+		<voice sentence="Kirrl Karrrl!"/>
+		<voice sentence="Kaplar"/>
+	</voices>
+	<loot>
+		<item id="1987" chance="100000">
+			<!-- bag -->
+			<inside>
+				<item id="2387" chance="600"/>
+				<!-- double axe :: Def 12 :: Atk 35 -->
+				<item id="2580" chance="7000"/>
+				<!-- fishing rod -->
+				<item id="2388" chance="16000"/>
+				<!-- hatchet :: Arm 6 -->
+				<item id="2513" chance="3000"/>
+				<!-- battle shield :: Def 23 -->
+			</inside>
+		</item>
+		<item id="2464" chance="4000"/>
+		<!-- chain armor :: Arm 6 -->
+		<item id="2666" chance="20000"/>
+		<!-- 20% meat -->
+		<item id="2649" chance="22000"/>
+		<!-- leather legs -->
+		<item id="2648" chance="1600"/>
+		<!-- chain legs :: Arm 6 -->
+		<item id="2465" chance="6000"/>
+		<!-- brass armor :: Arm 8 -->
+		<item id="2148" countmax="40" chance="100000"/>
+		<!-- gold coin (chance já capada em 100%) -->
+	</loot>
+</monster>

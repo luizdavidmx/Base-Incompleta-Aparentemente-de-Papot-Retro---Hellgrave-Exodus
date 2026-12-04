@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<monster name="Lunatic Infernalist" nameDescription="a lunatic infernalist" race="blood" experience="2400" speed="240">
+	<health now="4745" max="4745"/>
+	<look type="176" head="78" body="76" legs="94" feet="39" addons="2" corpse="20427"/>
+	<targetchange interval="4000" chance="10"/>
+	<flags>
+		<flag summonable="0"/>
+		<flag attackable="1"/>
+		<flag hostile="1"/>
+		<flag illusionable="0"/>
+		<flag convinceable="0"/>
+		<flag pushable="0"/>
+		<flag canpushitems="1"/>
+		<flag canpushcreatures="1"/>
+		<flag targetdistance="4"/>
+		<flag staticattack="95"/>
+		<flag runonhealth="900"/>
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="0" max="-120"/>
+		<attack name="fire" interval="2000" chance="40" range="7" target="1" min="-78" max="-216">
+			<attribute key="shootEffect" value="fire"/>
+			<attribute key="areaEffect" value="fire"/>
+		</attack>
+		<attack name="fire" interval="2000" chance="20" range="7" radius="3" target="1" min="-108" max="-216">
+			<attribute key="shootEffect" value="fire"/>
+			<attribute key="areaEffect" value="firearea"/>
+		</attack>
+		<attack name="manadrain" interval="2000" chance="20" target="1" range="7" radius="3" min="-64" max="-144">
+			<attribute key="areaEffect" value="teleport"/>
+			<attribute key="shootEffect" value="energyball"/>
+		</attack>
+		<attack name="firefield" interval="2000" chance="15" range="7" radius="3" target="1">
+			<attribute key="shootEffect" value="fire"/>
+		</attack>
+		<attack name="fire" interval="2000" chance="10" length="8" spread="0" min="-180" max="-300">
+			<attribute key="areaEffect" value="fireattack"/>
+		</attack>
+		<!-- NOVA wave pedida pro Lunatic Infernalist - mesmo patamar da wave de fire ja bufada -->
+		<attack name="death" interval="2000" chance="10" length="8" spread="0" min="-180" max="-300">
+			<attribute key="areaEffect" value="blackspark"/>
+		</attack>
+		<attack name="physical" interval="2000" chance="5" radius="2" target="0" min="-120" max="-180">
+			<attribute key="areaEffect" value="explosionarea"/>
+		</attack>
+	</attacks>
+	<defenses armor="11" defense="11">
+		<defense name="healing" interval="2000" chance="15" min="60" max="230">
+			<attribute key="areaEffect" value="blueshimmer"/>
+		</defense>
+		<defense name="invisible" interval="2000" chance="15" duration="8000">
+			<attribute key="areaEffect" value="blueshimmer"/>
+		</defense>
+	</defenses>
+	<elements>
+		<element earthPercent="95"/>
+		<element physicalPercent="-5"/>
+		<element icePercent="-5"/>
+		<element holyPercent="20"/>
+		<element deathPercent="5"/>
+	</elements>
+	<immunities>
+		<immunity energy="1"/>
+		<immunity fire="1"/>
+		<immunity paralyze="1"/>
+		<immunity invisible="1"/>
+	</immunities>
+	<summons maxSummons="1">
+		<summon name="fire elemental" interval="2000" chance="20"/>
+	</summons>
+	<voices interval="5000" chance="10">
+		<voice sentence="Nothing will remain but your scorched bones!"/>
+		<voice sentence="The knowledge burns within me!"/>
+		<voice sentence="It's cooking time!"/>
+	</voices>
+	<loot>
+		<item name="red tome" chance="300"/>
+		<item name="gold coin" countmax="100" chance="56500"/>
+		<item name="gold coin" countmax="47" chance="40000"/>
+		<item name="energy ring" chance="1800"/>
+		<item name="skull staff" chance="6500"/>
+		<item name="small enchanted ruby" chance="4250"/>
+		<item name="spellbook of mind control" chance="370"/>
+	</loot>
+</monster>

@@ -1,0 +1,72 @@
+<monster name="Diabolic Mummy" nameDescription="a diabolic mummy" race="undead" experience="450" speed="230" skull="black">
+	<health now="720" max="720" />
+	<look type="65" corpse="6004" />
+	<targetchange interval="2000" chance="0" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="1" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="0" />
+		<flag targetdistance="1" />
+		<flag staticattack="90" />
+		<flag runonhealth="0" />
+		<flag canwalkonenergy="0" />
+		<flag canwalkonfire="0" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" skill="30" attack="50" poison="65" />
+		<attack name="lifedrain" interval="2000" chance="15" range="1" min="-90" max="-120" />
+		<attack name="speed" interval="2000" chance="8" range="7" speedchange="-400" duration="10000">
+			<attribute key="areaEffect" value="redshimmer" />
+		</attack>
+	</attacks>
+	<defenses armor="14" defense="23" />
+	<immunities>
+		<immunity physical="0" />
+		<immunity energy="0" />
+		<immunity fire="0" />
+		<immunity poison="1" />
+		<immunity lifedrain="1" />
+		<immunity paralyze="1" />
+		<immunity outfit="1" />
+		<immunity drunk="1" />
+		<immunity invisible="1" />
+	</immunities>
+	<voices interval="5000" chance="10">
+		<voice sentence="I will ssswallow your sssoul!" />
+		<voice sentence="Mort ulhegh dakh visss." />
+		<voice sentence="Flesssh to dussst!" />
+		<voice sentence="I will tassste life again!" />
+		<voice sentence="Ahkahra exura belil mort!" />
+		<voice sentence="Yohag Sssetham!" />
+	</voices>
+	<loot>
+		<item id="1987" chance="100000">
+			<inside>
+				<item id="2406" chance="16800" />
+				<item id="2411" chance="5250" />
+				<item id="2124" chance="3150" />
+				<item id="2529" chance="420" />
+				<item id="2144" chance="2100" />
+				<item id="2170" chance="210" />
+				<item id="2161" chance="10500" />
+			</inside>
+		</item>
+		<item id="2162" chance="33600" />
+		<item id="2134" chance="8400" />
+		<item id="2148" countmax="72" chance="90000" />
+			<item id="28383" countmax="1" chance="400" /> <!-- BAU EPIC -->
+    <item id="28385" countmax="1" chance="300" /> <!-- CHAVE EPIC -->
+    <item id="28386" countmax="1" chance="200" /> <!-- BAU LENDARIO -->
+    <item id="28388" countmax="1" chance="100" /> <!-- CHAVE LENDARIO -->
+    <item id="26430" countmax="4" chance="20000" /> <!-- CRAFT GEM -->
+    <item id="2152" countmax="60" chance="100000" /> <!-- ATÉ 6K DE GOLD -->
+	</loot>
+	<script>
+        <event name="BossAutoRemove"/>
+    </script>
+</monster>

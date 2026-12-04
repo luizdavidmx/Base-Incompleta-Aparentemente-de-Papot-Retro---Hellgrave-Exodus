@@ -1,0 +1,9 @@
+Module
+  name: game_announcement
+  description: Attention broadcast notifications
+  author: My Project
+  sandboxed: true
+  autoload: true
+  scripts: [ announce ]
+  @onLoad: init()
+  @onUnload: terminate()

@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<monster name="Alfa Elf" nameDescription="an alfa elf" race="blood" experience="210" speed="210" manacost="320">
+	<health now="175" max="175"/>
+	<look type="646" corpse="6003"/>
+	<targetchange interval="4000" chance="0"/>
+	<flags>
+		<flag summonable="0"/>
+		<flag attackable="1"/>
+		<flag hostile="1"/>
+		<flag illusionable="1"/>
+		<flag convinceable="1"/>
+		<flag pushable="1"/>
+		<flag canpushitems="0"/>
+		<flag canpushcreatures="0"/>
+		<flag targetdistance="1"/>
+		<flag staticattack="90"/>
+		<flag runonhealth="0"/>
+		<flag canwalkonenergy="0"/>
+		<flag canwalkonfire="0"/>
+		<flag canwalkonpoison="0"/>
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" skill="20" attack="16"/>
+		<attack name="physical" interval="2000" chance="5" range="7" min="-1" max="-47">
+			<attribute key="shootEffect" value="arrow"/>
+		</attack>
+	</attacks>
+	<defenses armor="4" defense="8"/>
+	<immunities>
+		<immunity physical="0"/>
+		<immunity energy="0"/>
+		<immunity fire="0"/>
+		<immunity poison="0"/>
+		<immunity lifedrain="0"/>
+		<immunity paralyze="0"/>
+		<immunity outfit="1"/>
+		<immunity drunk="1"/>
+		<immunity invisible="1"/>
+	</immunities>
+	<voices interval="5000" chance="10">
+		<voice sentence="Ulathil beia Thratha!"/>
+		<voice sentence="Bahaha aka!"/>
+		<voice sentence="You are not welcome here."/>
+		<voice sentence="Flee as long as you can."/>
+		<voice sentence="Death to the defilers!"/>
+	</voices>
+	<loot>
+		<item id="1987" chance="100000">
+			<!-- bag -->
+			<inside>
+				<item id="2397" chance="40000"/>
+				<!-- longsword :: Def 14 :: Atk 17 -->
+				<item id="2482" chance="75000"/>
+				<!-- studded helmet :: Arm 2 -->
+				<item id="2511" chance="65000"/>
+				<!-- brass shield :: Def 17 -->
+			</inside>
+		</item>
+		<item id="2148" countmax="40" chance="100000"/>
+		<item id="2643" chance="55000"/>
+		<!-- leather boots :: Arm 1 -->
+		<item id="2149" countmax="2" chance="50000"/>
+		<!-- small emerald -->
+		<item id="2544" countmax="3" chance="35000"/>
+		<!-- arrow :: Atk 25 -->
+		<item id="2674" countmax="2" chance="100000"/>
+		<!-- red apple (era 20000, x5 estourou 100000, cap exato) -->
+		<item id="2484" chance="55000"/>
+		<!-- studded armor :: Arm 5 -->
+	</loot>
+</monster>

@@ -1,0 +1,24 @@
+Module
+  name: gamelib
+  description: Contains game related classes
+  author: OTClient team
+  website: https://myproject.com.br/
+
+  @onLoad: |
+    dofile 'const'
+    dofile 'util'
+    dofile 'protocol'
+    dofile 'protocollogin'
+    dofile 'protocolgame'
+    dofile 'position'
+    dofile 'game'
+
+    dofile 'creature'
+    dofile 'player'
+    dofile 'market'
+    dofile 'prices'
+    dofile 'textmessages'
+    dofile 'thing'
+    dofile 'spells'
+
+    dofiles 'ui'

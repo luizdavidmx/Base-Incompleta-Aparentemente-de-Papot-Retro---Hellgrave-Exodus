@@ -1,0 +1,89 @@
+EventJoinWindow < UIWindow
+  id: eventJoinWindow
+  size: 360 150
+  text: Event
+  draggable: true
+  moveable: true
+  image-source: /images/ui/window
+  image-border: 6
+  image-border-top: 27
+  text-offset: 0 3
+  font: verdana-11px-rounded
+  color: #ffffff
+  @onEscape: modules.game_eventjoin.close()
+
+  UIButton
+    id: closeButton
+    anchors.top: parent.top
+    anchors.right: parent.right
+    size: 14 14
+    margin: 3
+    image-source: /images/ui/miniwindow_buttons
+    image-clip: 28 0 14 14
+    @onClick: modules.game_eventjoin.close()
+
+  Label
+    id: timerLabel
+    anchors.top: parent.top
+    anchors.left: parent.left
+    anchors.right: parent.right
+    margin-top: 34
+    height: 18
+    font: verdana-11px-rounded
+    color: #ffd700
+    text-align: center
+    text: Starts in: 05:00
+
+  Label
+    id: messageLabel
+    anchors.top: timerLabel.bottom
+    anchors.left: parent.left
+    anchors.right: parent.right
+    margin-top: 8
+    margin-left: 18
+    margin-right: 18
+    height: 34
+    font: verdana-11px-rounded
+    color: #ffffff
+    text-align: center
+    text-wrap: true
+    text: The Event will start, you want to join?
+
+  Label
+    id: errorLabel
+    anchors.top: messageLabel.bottom
+    anchors.left: parent.left
+    anchors.right: parent.right
+    margin-top: 2
+    margin-left: 12
+    margin-right: 12
+    height: 18
+    font: verdana-11px-rounded
+    color: #ff6666
+    text-align: center
+    text-wrap: true
+    text:
+
+  Button
+    id: joinButton
+    text: Join Now
+    width: 110
+    height: 22
+    anchors.bottom: parent.bottom
+    anchors.right: parent.horizontalcenter
+    margin-right: 8
+    margin-bottom: 10
+    color: #00ff00
+    @onClick: modules.game_eventjoin.join()
+
+  Button
+    id: cancelButton
+    text: Cancel
+    width: 110
+    height: 22
+    anchors.bottom: parent.bottom
+    anchors.left: parent.horizontalcenter
+    margin-left: 8
+    margin-bottom: 10
+    color: #ff5555
+    @onClick: modules.game_eventjoin.close()

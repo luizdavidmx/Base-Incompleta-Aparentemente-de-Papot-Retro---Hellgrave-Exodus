@@ -1,0 +1,86 @@
+<monster name="Diabolic Black Knight" nameDescription="a diabolic black knight" race="blood" experience="4800" speed="330" skull="black">
+    <health now="5400" max="5400" />
+    <look type="131" head="95" body="95" legs="95" feet="95" addons="3" corpse="20355" />
+    <targetchange interval="2000" chance="3" />
+
+    <flags>
+        <flag summonable="0" />
+        <flag attackable="1" />
+        <flag hostile="1" />
+        <flag ignorespawnblock="0" />
+        <flag illusionable="0" />
+        <flag convinceable="0" />
+        <flag pushable="0" />
+        <flag canpushitems="1" />
+        <flag canpushcreatures="1" />
+        <flag targetdistance="1" />
+        <flag staticattack="90" />
+        <flag runonhealth="0" />
+    </flags>
+
+    <attacks>
+        <attack name="melee" interval="2000" skill="90" attack="90" />
+        <attack name="physical" interval="2000" chance="45" range="7" min="-6" max="-555">
+            <attribute key="shootEffect" value="spear" />
+        </attack>
+    </attacks>
+
+    <defenses armor="42" defense="60" />
+
+    <immunities>
+        <immunity physical="0" />
+        <immunity energy="1" />
+        <immunity fire="1" />
+        <immunity poison="1" />
+        <immunity lifedrain="0" />
+        <immunity paralyze="1" />
+        <immunity outfit="1" />
+        <immunity drunk="1" />
+        <immunity invisible="1" />
+    </immunities>
+
+    <voices interval="5000" chance="10">
+        <voice sentence="MINE!" />
+        <voice sentence="NO PRISONERS!" />
+        <voice sentence="NO MERCY!" />
+        <voice sentence="By Bolg's blood!" />
+        <voice sentence="You're no match for me!" />
+    </voices>
+
+    <loot>
+        <item id="1987" chance="100000">
+            <inside>
+                <item id="2389" countmax="9" chance="58800" />
+                <item id="2463" chance="18900" />
+                <item id="2457" chance="18900" />
+                <item id="2377" chance="16800" />
+                <item id="2381" chance="23100" />
+                <item id="2417" chance="13650" />
+                <item id="2478" chance="29400" />
+                <item id="2489" chance="3150" />
+                <item id="2490" chance="3780" />
+                <item id="2475" chance="3780" />
+                <item id="2430" chance="1890" />
+                <item id="2476" chance="735" />
+                <item id="2477" chance="1155" />
+                <item id="2133" chance="1575" />
+                <item id="2414" chance="252" />
+                <item id="2195" chance="168" />
+            </inside>
+        </item>
+
+        <item id="2148" countmax="100" chance="100000" />
+        <item id="2152" countmax="9" chance="45000" />
+        <item id="2120" chance="37800" />
+        <item id="2691" countmax="6" chance="46200" />
+    		<item id="28383" countmax="1" chance="400" /> <!-- BAU EPIC -->
+    <item id="28385" countmax="1" chance="300" /> <!-- CHAVE EPIC -->
+    <item id="28386" countmax="1" chance="200" /> <!-- BAU LENDARIO -->
+    <item id="28388" countmax="1" chance="100" /> <!-- CHAVE LENDARIO -->
+    <item id="26430" countmax="4" chance="20000" /> <!-- CRAFT GEM -->
+    <item id="2152" countmax="60" chance="100000" /> <!-- ATÉ 6K DE GOLD -->
+	</loot>
+    <script>
+        <event name="BossAutoRemove"/>
+    </script>
+</monster>

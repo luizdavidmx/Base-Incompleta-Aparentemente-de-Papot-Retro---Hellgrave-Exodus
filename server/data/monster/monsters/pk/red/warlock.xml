@@ -1,0 +1,101 @@
+<monster name="Infernal Warlock" nameDescription="an infernal warlock" race="blood" experience="8000" speed="290" skull="red">
+	<health now="6400" max="6400" />
+	<look type="130" head="0" body="52" legs="128" feet="95" addons="1" corpse="20527" />
+	<targetchange interval="2000" chance="50" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="1" />
+		<flag targetdistance="4" />
+		<flag staticattack="90" />
+		<flag runonhealth="900" />
+	</flags>
+	<attacks>
+		<attack name="melee" skill="30" attack="50" />
+		<attack name="physical" chance="50" range="7" min="-90" max="-210">
+			<attribute key="shootEffect" value="energy" />
+		</attack>
+		<attack name="manadrain" chance="17" range="7" min="-70" max="-150" />
+		<attack name="speed" interval="2000" chance="8" range="7" speedchange="-800" duration="20000">
+			<attribute key="areaEffect" value="redshimmer" />
+		</attack>
+		<attack name="fire" chance="34" range="7" radius="3" target="1" min="-180" max="-340">
+			<attribute key="shootEffect" value="fire" />
+			<attribute key="areaEffect" value="firearea" />
+		</attack>
+		<attack name="firefield" chance="20" range="7" radius="2" target="1">
+			<attribute key="shootEffect" value="fire" />
+		</attack>
+		<attack name="firefield" chance="15" range="7" radius="1" target="1">
+			<attribute key="shootEffect" value="fire" />
+		</attack>
+		<attack name="energy" chance="13" length="8" spread="0" min="-290" max="-410">
+			<attribute key="areaEffect" value="energy" />
+		</attack>
+	</attacks>
+	<defenses armor="32" defense="120">
+		<defense name="healing" chance="25" min="120" max="200">
+			<attribute key="areaEffect" value="blueshimmer" />
+		</defense>
+		<defense name="invisible" interval="2000" duration="40000" chance="10">
+			<attribute key="areaEffect" value="blueshimmer" />
+		</defense>
+	</defenses>
+	<immunities>
+		<immunity physical="0" />
+		<immunity energy="1" />
+		<immunity fire="1" />
+		<immunity poison="1" />
+		<immunity lifedrain="0" />
+		<immunity paralyze="1" />
+		<immunity outfit="1" />
+		<immunity drunk="1" />
+		<immunity invisible="1" />
+	</immunities>
+	<summons maxSummons="1">
+		<summon name="stone golem" interval="2000" chance="10" max="1" />
+	</summons>
+	<voices interval="5000" chance="10">
+		<voice sentence="Learn the secret of our magic! YOUR death!" />
+		<voice sentence="Even a rat is a better mage than you." />
+		<voice sentence="We don't like intruders!" />
+	</voices>
+	<loot>
+		<item id="1987" chance="100000">
+			<inside>
+				<item id="2411" chance="14000" />
+				<item id="2436" chance="9800" />
+				<item id="2178" chance="3500" />
+				<item id="2679" countmax="8" chance="28000" />
+				<item id="2689" chance="15400" />
+				<item id="2197" chance="700" />
+				<item id="2114" chance="140" />
+				<item id="2146" chance="1960" />
+			</inside>
+		</item>
+
+		<item id="2466" chance="420" />
+		<item id="2656" chance="2800" />
+		<item id="2600" chance="18200" />
+		<item id="2151" chance="1540" />
+		<item id="2167" chance="4200" />
+		<item id="2792" chance="4200" />
+		<item id="2047" chance="21000" />
+		<item id="2123" chance="280" />
+		<item id="2124" chance="1400" />
+		<item id="1986" chance="560" />
+		<item id="2148" countmax="100" chance="45000" />
+			<item id="28380" countmax="1" chance="500" /> <!-- BAU RARO -->
+    <item id="28382" countmax="1" chance="300" /> <!-- CHAVE RARO -->
+    <item id="26430" countmax="2" chance="5000" /> <!-- CRAFT GEM -->
+    <item id="2152" countmax="20" chance="100000" /> <!-- ATÉ 1K DE GOLD -->
+	</loot>
+	<script>
+        <event name="BossAutoRemove"/>
+    </script>
+</monster>

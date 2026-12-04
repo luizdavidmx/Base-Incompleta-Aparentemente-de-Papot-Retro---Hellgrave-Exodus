@@ -1,0 +1,46 @@
+MiniWindow
+  id: sessionTrackerExpWindow
+  !text: tr('Exp Statistics:')
+  height: 100
+  icon: /images/topbuttons/analyzers
+  &save: true
+  &autoOpen: false
+
+  MiniWindowContents
+    layout: verticalBox
+    padding-left: 5
+    padding-right: 5
+    &onMousePress: modules.game_sessiontracker.onSessionTrackerMousePress
+
+    SessionTrackerChildButton
+      id: ExpPerHourStatsChildButton
+      height: 15
+      margin-top: 5
+      SessionTrackerChild2TitleLabel
+        !text: tr('Exp/h:')
+      SessionTrackerChildValueLabel
+        !text: '0'
+
+    SessionTrackerChildButton
+      id: ExpGainStatsChildButton
+      height: 15
+      SessionTrackerChild2TitleLabel
+        !text: tr('Exp Gained:')
+      SessionTrackerChildValueLabel
+        !text: '0'
+
+    SessionTrackerChildButton
+      id: ExpToLevelStatsChildButton
+      height: 15
+      SessionTrackerChild2TitleLabel
+        !text: tr('Exp to Level:')
+      SessionTrackerChildValueLabel
+        !text: '0'
+
+    SessionTrackerChildButton
+      id: TimeToLevelStatsChildButton
+      height: 15
+      SessionTrackerChild2TitleLabel
+        !text: tr('Time to Level:')
+      SessionTrackerChildValueLabel
+        !text: tr('00:00')

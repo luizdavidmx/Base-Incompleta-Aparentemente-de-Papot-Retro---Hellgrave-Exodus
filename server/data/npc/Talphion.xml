@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<npc name="Talphion" script="Talphion.lua" walkinterval="2000" floorchange="0">
+	<health now="100" max="100" />
+	<look type="160" head="27" body="86" legs="126" feet="127" />
+	<parameters>
+		<parameter key="module_shop" value="1" />
+		<parameter key="shop_buyable" value="
+			arrow,2544,2;
+			bolt,2543,3;
+			bow,2456,400;
+			crossbow,2455,500;" />
+	</parameters>
+</npc>

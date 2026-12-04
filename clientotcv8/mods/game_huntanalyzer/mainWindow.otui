@@ -1,0 +1,55 @@
+AnalyzerButton < UIButton
+  id: analyzerButton
+  height: 21
+  margin-bottom: 2
+  &onClick: onexphButtonClick
+
+MiniWindow
+  id: analyzersMainWindow
+  !text: tr('Analyzers')
+  color: #8F8F8F
+  icon: /images/topbuttons/analyzers
+  height: 240
+  &save: true
+
+  MiniWindowContents
+    padding-left: 5
+    padding-right: 5
+    layout: verticalBox
+  
+    Button
+      margin-top: 5
+      text: Exp Analyzer
+      @onClick: modules.game_exph.toggle()
+
+    Button
+      margin-top: 5
+      text: Loot Analyzer
+      @onClick: modules.game_sessiontracker.toggleLootStatistics()
+
+    Button
+      margin-top: 5
+      text: Loot Tracker
+      &onClick: showDropWindow
+
+    Button
+      margin-top: 5
+      text: Kill Tracker
+      &onClick: showKillWindow
+
+    Button
+      margin-top: 5
+      text: Impact Tracker
+      @onClick: modules.game_huntanalyzer.showImpactWindow()
+
+    Button
+      margin-top: 5
+      text: Input Tracker
+      @onClick: modules.game_huntanalyzer.showInputWindow()
+
+    Button
+      margin-top: 5
+      text: Misc Tracker
+      @onClick: modules.game_huntanalyzer.showMiscWindow() 
+
+

@@ -1,0 +1,10 @@
+Module
+  name: game_bestiary
+  description: Bestiary
+  author: My Project
+
+  autoload: true
+  sandboxed: true
+  scripts: [ bestiary ]
+  @onLoad: init()
+  @onUnload: terminate()

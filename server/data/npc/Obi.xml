@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<npc name="Obi" script="Obi.lua" walkinterval="2000" floorchange="0">
+	<health now="100" max="100" />
+	<look type="131" head="19" body="63" legs="96" feet="38" addons="0" />
+	<parameters>
+		<parameter key="module_shop" value="1" />
+		<parameter key="shop_buyable" value="
+		axe,2386,20;
+		backpack,1988,10;
+		bag,1987,4;
+		chain helmet,2458,52;
+		Coat,2651,8;
+		dagger,2379,5;
+		doublet,2485,16;
+		hand axe,2380,8;
+		jacket,2650,10;
+		leather armor,2467,25;
+		leather helmet,2461,12;
+		Leather Legs,2649,10;
+		rapier,2384,15;
+		rope,2120,10;
+		sabre,2385,25;
+		scythe,2550,12;
+		short sword,2406,30;
+		sickle,2405,8;
+		spear,2389,10;
+		shovel,2554,10;
+		studded helmet,2482,63;
+		studded shield,2526,50;
+		torch,2050,2;
+		wooden shield,2512,15;" />
+		<parameter key="shop_sellable" value="
+		axe,2386,7;
+		brass armor,2465,150;
+		brass shield,2511,25;
+		fishing rod,2580,30;
+		chain armor,2464,40;
+		chain helmet,2458,12;
+		copper shield,2530,15;
+		dagger,2379,2;
+		doublet,2485,5;
+		hand axe,2380,4;
+		hatchet,2388,25;
+		leather armor,2467,5;
+		leather helmet,2461,3;
+		leather boots,2643,2;
+		mace,2398,30;
+		plate shield,2510,40;
+		rapier,2384,5;
+		rope,2120,8;
+		sabre,2385,12;
+		shovel,2554,2;
+		short sword,2406,10;
+		studded helmet,2482,20;
+		studded shield,2526,16;
+		spear,2389,3;
+		sword,2376,25;
+		wooden shield,2512,3;" />
+	</parameters>
+</npc>

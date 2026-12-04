@@ -1,0 +1,111 @@
+SessionItem < UIItem
+  virtual: true
+  Label
+    id: count
+    focusable: false
+    text-auto-resize: true
+    anchors.bottom: parent.bottom
+    anchors.right: parent.right
+    font: verdana-11px-rounded
+    color: #BFBFBF
+    
+SessionItemsPanel < Panel 
+  margin-top: 2
+  padding-left: 0
+  padding-right: 0
+  layout:
+    type: grid
+    cell-size: 32 32
+    flow: true
+    cell-spacing: 5
+
+MiniWindow
+  id: sessionTrackerLootWindow
+  !text: tr('Loot Statistics:')
+  height: 200
+  icon: /images/topbuttons/analyzers
+  &save: true
+  &autoOpen: false
+
+  MiniWindowContents
+    layout: verticalBox
+    padding-left: 5
+    padding-right: 5
+    &onMousePress: modules.game_sessiontracker.onSessionTrackerMousePress
+
+    SessionTrackerChildButton
+      margin-top: 5
+      id: LootStatsTypeTitleChildButton
+      height: 15
+      SessionTrackerChild2TitleLabel
+        !text: tr('Type:')
+      SessionTrackerChildValueLabel
+        color: #f9f9f9
+        !text: tr('Default')
+
+    SessionTrackerChildButton
+      id: SupplyUsedStatsChildButton
+      height: 15
+      SessionTrackerChild2TitleLabel
+        !text: tr('Supply:')
+      SessionTrackerChildLootGold
+      SessionTrackerChildLootValueLabel
+        !text: '0'
+        anchors.left: parent.left
+
+    SessionTrackerChildButton
+      id: LootDropStatsChildButton
+      height: 15
+      SessionTrackerChild2TitleLabel
+        !text: tr('Loot:')
+      SessionTrackerChildLootGold
+      SessionTrackerChildLootValueLabel
+        !text: '0'
+        anchors.left: parent.left
+    SessionTrackerChildButton
+      id: LootDropStatsPerHChildButton
+      height: 15
+      SessionTrackerChild2TitleLabel
+        !text: tr('Loot/h:')
+      SessionTrackerChildLootGold
+      SessionTrackerChildLootValueLabel
+        !text: '0'
+        anchors.left: parent.left
+
+    SessionTrackerChildButton
+      id: ProfitStatsChildButton
+      height: 15
+      SessionTrackerChild2TitleLabel
+        !text: tr('Profit:')
+      SessionTrackerChildLootGold
+      SessionTrackerChildLootValueLabel
+        !text: '0'
+        anchors.left: parent.left
+    SessionTrackerChildButton
+      id: ProfitStatsPerHChildButton
+      height: 15
+      SessionTrackerChild2TitleLabel
+        !text: tr('Profit/h:')
+      SessionTrackerChildLootGold
+      SessionTrackerChildLootValueLabel
+        !text: '0'
+        anchors.left: parent.left
+    Button
+      margin-top: 5
+      !text: tr('Set items prices')
+      @onClick: modules.game_sessiontracker.toggleItemPrices()
+      
+    HorizontalSeparator
+      margin-top: 5
+      margin-bottom: 3
+      
+    GameLabel
+      margin-top: 3
+      margin-bottom: 3
+      color: #f9f9f9
+      font: verdana-11px-monochrome
+      text-auto-resize: true
+      !text: tr('Looted items:')
+    SessionItemsPanel
+      id: lootItemsPanel
+

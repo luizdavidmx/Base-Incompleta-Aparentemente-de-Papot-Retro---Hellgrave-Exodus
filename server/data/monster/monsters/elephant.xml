@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<monster name="Elephant" nameDescription="an elephant" race="blood" experience="160" speed="210" manacost="500">
+	<health now="320" max="320"/>
+	<look type="211" corpse="6052"/>
+	<targetchange interval="2000" chance="50"/>
+	<flags>
+		<flag summonable="1"/>
+		<flag attackable="1"/>
+		<flag hostile="1"/>
+		<flag illusionable="1"/>
+		<flag convinceable="1"/>
+		<flag pushable="0"/>
+		<flag canpushitems="1"/>
+		<flag canpushcreatures="1"/>
+		<flag targetdistance="1"/>
+		<flag staticattack="90"/>
+		<flag runonhealth="0"/>
+		<flag canwalkonenergy="0"/>
+		<flag canwalkonfire="0"/>
+		<flag canwalkonpoison="0"/>
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" skill="45" attack="41"/>
+	</attacks>
+	<defenses armor="20" defense="16"/>
+	<immunities>
+		<immunity physical="0"/>
+		<immunity energy="0"/>
+		<immunity fire="0"/>
+		<immunity poison="0"/>
+		<immunity lifedrain="0"/>
+		<immunity paralyze="0"/>
+		<immunity outfit="0"/>
+		<immunity drunk="0"/>
+		<immunity invisible="0"/>
+	</immunities>
+	<voices interval="5000" chance="10">
+		<voice sentence="Hooooot-Toooooot!"/>
+		<voice sentence="Tooooot!"/>
+		<voice sentence="Trooooot!"/>
+	</voices>
+	<loot>
+		<item id="2666" countmax="4" chance="90000"/>
+		<!-- meat -->
+		<item id="2671" countmax="3" chance="60000"/>
+		<!-- ham -->
+		<item id="3973" chance="100"/>
+		<!-- tusk shield :: Def 27 -->
+	</loot>
+</monster>

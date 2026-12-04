@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<npc name="Rowenna" script="Rowenna.lua" walkinterval="2000" floorchange="0">
+	<health now="100" max="100" />
+	<look type="139" head="115" body="38" legs="76" feet="38" addons="0" />
+	<parameters>
+		<parameter key="module_shop" value="1" />
+		<parameter key="shop_buyable" value="
+			carlin sword,2395,473;
+			club,2382,5;
+			dagger,2379,5;
+			mace,2398,90;
+			rapier,2384,15;
+			spear,2389,10;
+			sabre,2385,35;
+			throwing knife,2410,25;
+			sword,2376,85;" />
+		<parameter key="shop_sellable" value="
+			axe,2386,7;
+battle axe,2378,75;
+battle hammer,2417,50;
+carlin sword,2395,118;
+double axe,2387,260;
+halberd,2381,310;
+mace,2398,23;
+morning star,2394,100;
+rapier,2384,3;
+sabre,2385,5;
+short sword,2406,8;
+spear,2389,1;
+sword,2376,15;
+two handed sword,2377,190;
+war hammer,2391,470;" />
+	</parameters>
+</npc>

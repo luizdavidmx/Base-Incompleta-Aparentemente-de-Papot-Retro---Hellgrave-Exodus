@@ -1,0 +1,360 @@
+MiniWindow
+  id: impactAnalyserMiniWindow
+  !text: tr('Impact Tracker')
+  color: #8F8F8F
+  height: 280
+  icon: /images/topbuttons/analyzers
+  &save: true
+  &autoOpen: false
+
+  MiniWindowContents
+    id: contentsPanel
+    padding-left: 4
+    padding-right: 4
+    margin-top: 22
+    vertical-scrollbar: miniwindowScrollBar
+
+    Label
+      !text: tr('Damage')
+      anchors.top: parent.top
+      anchors.left: parent.left
+      height: 16
+      color: #FFFFFF
+      font: verdana-11px-antialised
+    Label
+      id: dmgLabel
+      !text: tr('Total:')
+      anchors.top: prev.bottom
+      anchors.left: parent.left
+      margin-top: 5
+      height: 16
+      color: #AFAFAF
+      font: verdana-11px-antialised
+    Label
+      id: dmg
+      !text: tr('0')
+      anchors.top: prev.top
+      anchors.right: parent.right
+      height: 16
+      color: #AFAFAF
+      font: verdana-11px-antialised
+    Label
+      id: maxDpsLabel
+      !text: tr('Max-DPS:')
+      anchors.top: prev.bottom
+      anchors.left: parent.left
+      margin-top: 5
+      height: 16
+      color: #AFAFAF
+      font: verdana-11px-antialised
+    Label
+      id: maxDps
+      !text: tr('0')
+      anchors.top: prev.top
+      anchors.right: parent.right
+      height: 16
+      color: #AFAFAF
+      font: verdana-11px-antialised
+    Label
+      id: highLabel
+      !text: tr('All-Time High:')
+      anchors.top: prev.bottom
+      anchors.left: parent.left
+      margin-top: 5
+      height: 16
+      color: #AFAFAF
+      font: verdana-11px-antialised
+    Label
+      id: allTimeHigh
+      !text: tr('0')
+      anchors.top: prev.top
+      anchors.right: parent.right
+      height: 16
+      color: #AFAFAF
+      font: verdana-11px-antialised
+    HorizontalSeparator
+      id: separatorAllTimeHigh
+      anchors.top: prev.bottom
+      anchors.left: parent.left
+      anchors.right: parent.right
+      margin-top: 5
+    Label
+      id: targetDpsLabel
+      !text: tr('Target-DPS:')
+      anchors.top: prev.bottom
+      anchors.left: parent.left
+      margin-top: 5
+      height: 16
+      color: #AFAFAF
+      font: verdana-11px-antialised
+    Label
+      id: targetDps
+      !text: tr('0')
+      anchors.top: prev.top
+      anchors.right: parent.right
+      height: 16
+      color: #AFAFAF
+      font: verdana-11px-antialised
+    UIWidget
+      id: dpsBG
+      size: 152 11
+      image-auto-resize: true
+      image-source: /images/game/analyzer/targetBG
+      anchors.top: prev.bottom
+      anchors.right: parent.right
+      margin-top: 5
+      UIWidget
+        id: dpsArrow
+        size: 9 8
+        image-auto-resize: true
+        image-source: /images/game/analyzer/arrow
+        anchors.bottom: parent.bottom
+        anchors.left: parent.left
+        margin-bottom: -2
+        margin-left: 71
+    Label
+      id: dpsLabel
+      !text: tr('DPS:')
+      anchors.top: prev.bottom
+      anchors.left: parent.left
+      margin-top: 5
+      height: 16
+      color: #AFAFAF
+      font: verdana-11px-antialised
+    Label
+      id: dps
+      !text: tr('0')
+      anchors.top: prev.top
+      anchors.right: parent.right
+      height: 16
+      color: #AFAFAF
+      font: verdana-11px-antialised
+    HorizontalSeparator
+      id: separatorDps
+      anchors.top: prev.bottom
+      anchors.left: parent.left
+      anchors.right: parent.right
+      margin-top: 7
+    UIWidget
+      id: dpsGraphBG
+      height: 90
+      image-auto-resize: true
+      image-source: /images/game/analyzer/dpsGraphBG
+      anchors.top: prev.bottom
+      anchors.left: parent.left
+      anchors.right: parent.right
+      margin-left: 8
+      margin-right: 8
+      margin-top: 6
+    UIGraph
+      id: graphDpsPanel
+      capacity: 400
+      background-color: #383636
+      color: red
+      show-labels: false
+      anchors.fill: prev
+      margin: 2
+    UIWidget
+      id: graphHorizontal
+      height: 10
+      image-auto-resize: true
+      image-source: /images/game/analyzer/graphHorizontal
+      anchors.top: prev.bottom
+      anchors.left: parent.left
+      anchors.right: parent.right
+      margin-left: 4
+      margin-right: 4
+      margin-top: 4
+    HorizontalSeparator
+      id: separatorGraphHorizontalDps
+      anchors.top: prev.bottom
+      anchors.left: parent.left
+      anchors.right: parent.right
+      margin-top: 7
+    Label
+      id: damageTypeLabel
+      !text: tr('Damage Types')
+      anchors.top: prev.bottom
+      anchors.left: parent.left
+      margin-top: 5
+      height: 16
+      color: #FFFFFF
+      font: verdana-11px-antialised
+    Panel
+      id: dmgTypes
+      height: 22
+      anchors.top: prev.bottom
+      anchors.left: parent.left
+      anchors.right: parent.right
+      margin-top: 4
+      layout:
+        type: verticalBox
+    HorizontalSeparator
+      id: separatorDmgType
+      anchors.top: prev.bottom
+      anchors.left: parent.left
+      anchors.right: parent.right
+      margin-top: 7
+    Label
+      id: healingLabel
+      !text: tr('Healing')
+      anchors.top: prev.bottom
+      anchors.left: parent.left
+      margin-top: 5
+      height: 16
+      color: #FFFFFF
+      font: verdana-11px-antialised
+    Label
+      id: hpsLabel
+      !text: tr('Total:')
+      anchors.top: prev.bottom
+      anchors.left: parent.left
+      margin-top: 5
+      height: 16
+      color: #AFAFAF
+      font: verdana-11px-antialised
+    Label
+      id: hpsTotal
+      !text: tr('0')
+      anchors.top: prev.top
+      anchors.right: parent.right
+      height: 16
+      color: #AFAFAF
+      font: verdana-11px-antialised
+    Label
+      id: maxHpsLabel
+      !text: tr('Max-HPS:')
+      anchors.top: prev.bottom
+      anchors.left: parent.left
+      margin-top: 5
+      height: 16
+      color: #AFAFAF
+      font: verdana-11px-antialised
+    Label
+      id: maxHps
+      !text: tr('0')
+      anchors.top: prev.top
+      anchors.right: parent.right
+      height: 16
+      color: #AFAFAF
+      font: verdana-11px-antialised
+    Label
+      id: highHealLabel
+      !text: tr('All-Time High:')
+      anchors.top: prev.bottom
+      anchors.left: parent.left
+      margin-top: 5
+      height: 16
+      color: #AFAFAF
+      font: verdana-11px-antialised
+    Label
+      id: allTimeHighHealing
+      !text: tr('0')
+      anchors.top: prev.top
+      anchors.right: parent.right
+      height: 16
+      color: #AFAFAF
+      font: verdana-11px-antialised
+    HorizontalSeparator
+      id: separatorAllTimeHighHealing
+      anchors.top: prev.bottom
+      anchors.left: parent.left
+      anchors.right: parent.right
+      margin-top: 5
+    Label
+      id: targetHpsLabel
+      !text: tr('Target-HPS:')
+      anchors.top: prev.bottom
+      anchors.left: parent.left
+      margin-top: 5
+      height: 16
+      color: #AFAFAF
+      font: verdana-11px-antialised
+    Label
+      id: targetHps
+      !text: tr('0')
+      anchors.top: prev.top
+      anchors.right: parent.right
+      height: 16
+      color: #AFAFAF
+      font: verdana-11px-antialised
+    UIWidget
+      id: hpsBG
+      size: 152 11
+      image-auto-resize: true
+      image-source: /images/game/analyzer/targetBG
+      anchors.top: prev.bottom
+      anchors.right: parent.right
+      margin-top: 5
+      UIWidget
+        id: hpsArrow
+        size: 9 8
+        image-auto-resize: true
+        image-source: /images/game/analyzer/arrow
+        anchors.bottom: parent.bottom
+        anchors.left: parent.left
+        margin-bottom: -2
+        margin-left: 71
+    Label
+      id: hpsLabelGauge
+      !text: tr('HPS:')
+      anchors.top: prev.bottom
+      anchors.left: parent.left
+      margin-top: 5
+      height: 16
+      color: #AFAFAF
+      font: verdana-11px-antialised
+    Label
+      id: hps
+      !text: tr('0')
+      anchors.top: prev.top
+      anchors.right: parent.right
+      height: 16
+      color: #AFAFAF
+      font: verdana-11px-antialised
+    HorizontalSeparator
+      id: separatorHps
+      anchors.top: prev.bottom
+      anchors.left: parent.left
+      anchors.right: parent.right
+      margin-top: 7
+    UIWidget
+      id: hpsGraphBG
+      height: 90
+      image-auto-resize: true
+      image-source: /images/game/analyzer/hpsGraphBG
+      anchors.top: prev.bottom
+      anchors.left: parent.left
+      anchors.right: parent.right
+      margin-left: 8
+      margin-right: 8
+      margin-top: 6
+    UIGraph
+      id: graphHealPanel
+      capacity: 400
+      background-color: #383636
+      color: red
+      show-labels: false
+      anchors.fill: prev
+      margin: 2
+    UIWidget
+      id: graphHPSHorizontal
+      height: 10
+      image-auto-resize: true
+      image-source: /images/game/analyzer/graphHorizontal
+      anchors.top: prev.bottom
+      anchors.left: parent.left
+      anchors.right: parent.right
+      margin-left: 4
+      margin-right: 4
+      margin-top: 4
+
+  ResizeBorder
+    id: bottomResizeBorder
+    anchors.bottom: parent.bottom
+    anchors.left: parent.left
+    anchors.right: parent.right
+    height: 3
+    minimum: 117
+    margin-left: 3
+    margin-right: 3

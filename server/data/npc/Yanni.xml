@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<npc name="Yanni" script="Yanni.lua" walkinterval="2000" floorchange="0">
+	<health now="100" max="100"/>
+	<look type="131" head="22" body="22" legs="22" feet="57" addons="0"/>
+	<voices>
+		<voice text="Armors, helmets, shields and legs. All sizes!" interval2="100" margin="1" yell="no"/>
+	</voices>
+	<parameters>
+		<parameter key="message_greet" value="Salutations, |PLAYERNAME|. Welcome to the Ironhouse, {warehouse} of Abran Ironeye."/>
+		<parameter key="message_farewell" value="Thanks for doing business with us, traveller |PLAYERNAME|!"/>
+		<parameter key="module_keywords" value="1"/>
+		<parameter key="keywords" value="warehouse;job;"/>
+		<parameter key="keyword_reply1" value="If you'd like to see my offers in armor, ask me for a {trade}."/>
+		<parameter key="keyword_reply2" value="I work for Abran Ironeye in the armor department."/>
+		<parameter key="module_shop" value="1"/>
+		<parameter key="shop_buyable" value="			
+			Chain Armor,2464,600;
+			Chain Helmet,2458,52;
+			Chain Legs,2648,240;
+			Wooden Shield,2512,15"/>
+		<parameter key="shop_sellable" value="
+			Battle Shield,2513,95;
+			Brass Armor,2465,150;
+			Chain Armor,2464,70;
+			Chain Helmet,2458,17;
+			Chain Legs,2648,25;	
+			Leather Armor,2467,12;						
+			Leather Helmet,2461,3;							
+			Plate Armor,2463,400;
+			Steel Helmet,2457,190;								
+			Steel Shield,2509,80;				
+			Wooden Shield,2512,5;"/>
+	</parameters>
+</npc>

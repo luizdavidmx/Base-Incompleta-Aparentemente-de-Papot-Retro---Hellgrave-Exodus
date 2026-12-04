@@ -1,0 +1,78 @@
+<monster name="Infernal Valkyrie" nameDescription="an infernal valkyrie" race="blood" experience="170" speed="230" skull="red">
+	<health now="380" max="380" />
+	<look type="139" head="113" body="38" legs="76" feet="96" corpse="20523" />
+	<targetchange interval="2000" chance="0" />
+
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="1" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="0" />
+		<flag targetdistance="1" />
+		<flag staticattack="90" />
+		<flag runonhealth="10" />
+		<flag canwalkonenergy="0" />
+		<flag canwalkonfire="0" />
+		<flag canwalkonpoison="0" />
+	</flags>
+
+	<attacks>
+		<attack name="melee" interval="2000" skill="22" attack="27" />
+		<attack name="physical" interval="2000" chance="15" range="7" min="-1" max="-84">
+			<attribute key="shootEffect" value="spear" />
+		</attack>
+	</attacks>
+
+	<defenses armor="12" defense="14" />
+
+	<immunities>
+		<immunity physical="0" />
+		<immunity energy="0" />
+		<immunity fire="0" />
+		<immunity poison="0" />
+		<immunity lifedrain="0" />
+		<immunity paralyze="0" />
+		<immunity outfit="0" />
+		<immunity drunk="0" />
+		<immunity invisible="0" />
+	</immunities>
+
+	<voices interval="5000" chance="10">
+		<voice sentence="Another head for me!" />
+		<voice sentence="Head off!" />
+		<voice sentence="Your head will be mine!" />
+		<voice sentence="Stand still!" />
+		<voice sentence="One more head for me!" />
+	</voices>
+
+	<loot>
+		<item id="1987" chance="100000">
+			<inside>
+				<item id="2229" countmax="4" chance="100000" />
+				<item id="2200" chance="1540" />
+				<item id="2387" chance="560" />
+				<item id="2379" chance="35000" />
+				<item id="2145" countmax="10" chance="140" />
+				<item id="2389" countmax="6" chance="100000" />
+			</inside>
+		</item>
+
+		<item id="2674" countmax="4" chance="10500" />
+		<item id="2666" countmax="6" chance="78000" />
+		<item id="2458" chance="5600" />
+		<item id="2464" chance="14000" />
+		<item id="2463" chance="560" />
+		<item id="2148" countmax="21" chance="48000" />
+			<item id="28380" countmax="1" chance="500" /> <!-- BAU RARO -->
+    <item id="28382" countmax="1" chance="300" /> <!-- CHAVE RARO -->
+    <item id="26430" countmax="2" chance="5000" /> <!-- CRAFT GEM -->
+    <item id="2152" countmax="20" chance="100000" /> <!-- ATÉ 1K DE GOLD -->
+	</loot>
+	<script>
+        <event name="BossAutoRemove"/>
+    </script>
+</monster>

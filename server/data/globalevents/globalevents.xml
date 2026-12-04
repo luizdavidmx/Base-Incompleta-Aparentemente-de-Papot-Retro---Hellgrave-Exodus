@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<globalevents>
+	<globalevent type="startup" name="ServerStartup" script="startup.lua" />
+	<!-- <globalevent type="record" name="PlayerRecord" script="record.lua" /> -->
+	<globalevent name="Server Save" time="07:45:00" script="serversave.lua" />
+	<!--<globalevent name="save" interval="3600000" script="save.lua"/>-->
+	<!-- <globalevent name="TumbaRotation" time="07:02" script="tumbarotation.lua"/> -->
+	<!-- <globalevent name="globaltip" interval="900000" script="globaltip.lua"/> -->
+
+	<globalevent name="ExpHistory" interval="60000" script="exphistory.lua"/>
+
+	<!-- MINIMAP PLAYERS PARTY -->
+	<globalevent name="PartyMinimap" interval="1000" script="party_minimap.lua"/>
+	
+
+	<!-- Demon Oak Quest -->
+	<!--<globalevent name="DemonOakVoices" interval="15000" script="demon oak quest/voices.lua" /> -->
+	<!-- Rent Horses -->
+	<!--<globalevent name="RentedMounts" interval="15000" script="others/checkMount.lua" />  -->
+
+
+	<!-- RASHID -->
+	<globalevent type="startup" name="RashidSpawn" script="spawn/RashidSpawn.lua" />
+
+	<!-- RESET FRAGS -->
+	<globalevent name="resetfragscount" type="startup" script="resetfrag.lua"/>
+
+	<!-- RED SKULL CHECKR -->
+	<globalevent name="redskull_checker" interval="60000" script="redskull_manager.lua"/>
+
+
+
+	<!-- Sistema de HUNTED -->
+	<globalevent name="HuntedStartup" type="startup" script="hunted_startup.lua"/>
+
+	<globalevent name="HuntedRefresh" interval="300000" script="hunted_refresh.lua"/>
+
+
+	<!-- CUSTOM EVENTOS-->
+
+	<globalevent name="SafeZoneEvent" time="18:00" script="custom_eventos/safezone.lua"/>		<!--SAFEZONE-->
+
+	<!-- <globalevent name="WaveSurvive" time="12:00" script="custom_eventos/wave_survival.lua" /> 	    ZOMBIE SURVIVAL-->
+
+	<!-- <globalevent name="FFAEvent" time="15:00" script="custom_eventos/ffa_event.lua" /> 	FREE FOR ALL-->
+
+	<!-- <globalevent name="Bombzone" time="18:00" script="custom_eventos/bombzone.lua"/>		BOMBZONE-->
+
+	<globalevent name="WarCastle" time="18:28" script="custom_eventos/war_castle.lua"/> 	 <!-- CASTLE WAR EVENT-->
+
+
+
+
+	<!-- EVENTS SHOW -->
+	<globalevent name="EventsShow" interval="20000" script="custom_eventos/eventsShow.lua"/> 	
+
+	
+	
+</globalevents>

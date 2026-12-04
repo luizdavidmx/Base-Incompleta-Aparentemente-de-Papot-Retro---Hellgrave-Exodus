@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<monster name="Zarcorix of Yalahar" nameDescription="Zarcorix of Yalahar" race="blood" experience="10000" speed="320">
+	<health now="40000" max="40000" />
+	<look type="309" head="19" body="96" legs="21" feet="81" corpse="9738" />
+	<targetchange interval="5000" chance="8" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="1" />
+		<flag targetdistance="1" />
+		<flag staticattack="85" />
+		<flag runonhealth="0" />
+		<flag isboss="1" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" min="0" max="-1200" />
+		<attack name="manadrain" interval="2000" chance="12" range="7" min="0" max="-2200">
+			<attribute key="shootEffect" value="energy" />
+			<attribute key="areaEffect" value="poff" />
+		</attack>
+		<attack name="manadrain" interval="2000" chance="15" range="7" radius="7" target="1" min="0" max="-900">
+			<attribute key="shootEffect" value="fire" />
+			<attribute key="areaEffect" value="bigclouds" />
+		</attack>
+		<attack name="death" interval="2000" chance="22" range="7" min="0" max="-700">
+			<attribute key="shootEffect" value="suddendeath" />
+			<attribute key="areaEffect" value="mortarea" />
+		</attack>
+		<attack name="lifedrain" interval="1000" chance="10" length="8" spread="0" min="-150" max="-600">
+			<attribute key="areaEffect" value="sleep" />
+		</attack>
+	</attacks>
+	<defenses armor="45" defense="70">
+		<defense name="healing" interval="1000" chance="8" min="300" max="700">
+			<attribute key="areaEffect" value="greenshimmer" />
+		</defense>
+	</defenses>
+	<voices interval="5000" chance="12">
+		<voice sentence="You cannot stop what has already begun!" />
+		<voice sentence="I am beyond the Yalahari now!" />
+		<voice sentence="Feel the power of the rift!" />
+	</voices>
+</monster>

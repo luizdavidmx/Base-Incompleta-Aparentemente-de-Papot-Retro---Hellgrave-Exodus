@@ -1,0 +1,76 @@
+<monster name="Diabolic Sibang" nameDescription="a diabolic sibang" race="blood" experience="315" speed="290" skull="black">
+  <health now="675" max="675" />
+  <look type="118" corpse="6045" />
+  <targetchange interval="2000" chance="50" />
+
+  <flags>
+    <flag summonable="0" />
+    <flag convinceable="0" />
+    <flag attackable="1" />
+    <flag hostile="1" />
+    <flag illusionable="1" />
+    <flag pushable="0" />
+    <flag canpushitems="1" />
+    <flag canpushcreatures="0" />
+    <flag targetdistance="4" />
+    <flag staticattack="70" />
+    <flag runonhealth="0" />
+    <flag canwalkonenergy="0" />
+    <flag canwalkonfire="0" />
+    <flag canwalkonpoison="0" />
+  </flags>
+
+  <attacks>
+    <attack name="melee" interval="2000" skill="50" attack="32" />
+    <attack name="physical" interval="2000" chance="25" range="7" min="-3" max="-110">
+      <attribute key="shootEffect" value="smallstone" />
+    </attack>
+  </attacks>
+
+  <defenses armor="15" defense="32">
+    <defense name="speed" interval="2000" chance="12" speedchange="500" duration="3000">
+      <attribute key="areaEffect" value="redshimmer" />
+    </defense>
+  </defenses>
+
+  <immunities>
+    <immunity physical="0" />
+    <immunity energy="0" />
+    <immunity fire="0" />
+    <immunity poison="0" />
+    <immunity lifedrain="0" />
+    <immunity paralyze="0" />
+    <immunity outfit="0" />
+    <immunity drunk="0" />
+    <immunity invisible="0" />
+  </immunities>
+
+  <voices interval="5000" chance="10">
+    <voice sentence="Eeeeek! Eeeeek" />
+    <voice sentence="Huh! Huh! Huh!" />
+    <voice sentence="Ahhuuaaa!" />
+  </voices>
+
+  <loot>
+    <item id="1987" chance="100000">
+      <inside>
+        <item id="2676" countmax="100000" chance="100000" />
+        <item id="2678" countmax="6" chance="560" />
+        <item id="2682" chance="10000" />
+        <item id="2458" chance="5600" />
+      </inside>
+    </item>
+    <item id="2675" countmax="10" chance="100000" />
+    <item id="1294" countmax="18" chance="100000" />
+    <item id="2148" countmax="100" chance="100000" />
+  		<item id="28383" countmax="1" chance="400" /> <!-- BAU EPIC -->
+    <item id="28385" countmax="1" chance="300" /> <!-- CHAVE EPIC -->
+    <item id="28386" countmax="1" chance="200" /> <!-- BAU LENDARIO -->
+    <item id="28388" countmax="1" chance="100" /> <!-- CHAVE LENDARIO -->
+    <item id="26430" countmax="4" chance="20000" /> <!-- CRAFT GEM -->
+    <item id="2152" countmax="60" chance="100000" /> <!-- ATÉ 6K DE GOLD -->
+	</loot>
+  <script>
+        <event name="BossAutoRemove"/>
+    </script>
+</monster>

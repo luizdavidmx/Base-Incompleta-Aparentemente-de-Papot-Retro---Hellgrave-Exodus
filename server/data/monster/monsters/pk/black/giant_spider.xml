@@ -1,0 +1,79 @@
+<monster name="Diabolic Giant Spider" nameDescription="a diabolic giant spider" race="venom" experience="2700" speed="310" skull="black">
+	<health now="3900" max="3900" />
+	<look type="38" corpse="5977" />
+	<targetchange interval="2000" chance="10" />
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="0" />
+		<flag convinceable="0" />
+		<flag pushable="0" />
+		<flag canpushitems="1" />
+		<flag canpushcreatures="1" />
+		<flag targetdistance="1" />
+		<flag staticattack="70" />
+		<flag runonhealth="0" />
+		<flag canwalkonfire="0" />
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" skill="43" attack="70" poison="330" />
+		<attack name="poisonfield" interval="2000" chance="17" range="7" radius="1" target="1">
+			<attribute key="shootEffect" value="poison" />
+		</attack>
+	</attacks>
+	<defenses armor="30" defense="40">
+		<defense name="speed" interval="2000" chance="6" speedchange="225" duration="20000">
+			<attribute key="areaEffect" value="redshimmer" />
+		</defense>
+	</defenses>
+	<immunities>
+		<immunity physical="0" />
+		<immunity energy="0" />
+		<immunity fire="1" />
+		<immunity poison="1" />
+		<immunity lifedrain="1" />
+		<immunity paralyze="0" />
+		<immunity outfit="1" />
+		<immunity drunk="1" />
+		<immunity invisible="1" />
+	</immunities>
+	<summons maxSummons="2">
+		<summon name="poison spider" interval="2000" chance="10" max="2" />
+	</summons>
+	<loot>
+		<item id="1987" chance="100000">
+			<inside>
+				<item id="2171" chance="210" />
+				
+				<item id="2169" chance="1470" />
+				
+				<item id="2457" chance="10500" />
+				
+			</inside>
+		</item>
+		<item id="2477" chance="630" />
+		
+		<item id="2476" chance="630" />
+		
+		<item id="2463" chance="21000" />
+		
+		<item id="2478" chance="16800" />
+		
+		<item id="2148" countmax="29" chance="100000" />
+		
+		<item id="2148" countmax="90" chance="100000" />
+		
+		<item id="2148" countmax="90" chance="74250" />
+		
+			<item id="28383" countmax="1" chance="400" /> <!-- BAU EPIC -->
+    <item id="28385" countmax="1" chance="300" /> <!-- CHAVE EPIC -->
+    <item id="28386" countmax="1" chance="200" /> <!-- BAU LENDARIO -->
+    <item id="28388" countmax="1" chance="100" /> <!-- CHAVE LENDARIO -->
+    <item id="26430" countmax="4" chance="20000" /> <!-- CRAFT GEM -->
+    <item id="2152" countmax="60" chance="100000" /> <!-- ATÉ 6K DE GOLD -->
+	</loot>
+	<script>
+        <event name="BossAutoRemove"/>
+    </script>
+</monster>

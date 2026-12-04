@@ -1,0 +1,522 @@
+DungeonRewardItem < Item
+  virtual: true
+  size: 32 32
+
+DungeonCardRow < Panel
+  height: 500
+  width: 930
+  layout:
+    type: horizontalBox
+    spacing: 15
+
+DungeonCard < UIWidget
+  size: 300 500
+  focusable: false
+  image-source: /images/ui/panel_side
+  image-border: 10
+
+  UIWidget
+    id: mapFrame
+    anchors.top: parent.top
+    anchors.horizontalCenter: parent.horizontalCenter
+    margin-top: 3
+    size: 300 300
+    image-source: /images/ui/item-blessed
+    image-border: 6
+
+    UIWidget
+      id: mapImage
+      anchors.fill: parent
+      margin: 6
+      image-source: /images/dungeons/dungeonmap1
+
+    UIWidget
+      id: lockIcon
+      size: 240 240
+      anchors.horizontalCenter: parent.horizontalCenter
+      anchors.verticalCenter: parent.verticalCenter
+      image-source: /images/dungeons/lock.png
+      visible: false
+
+    Button
+      id: infoButton
+      text: ?
+      font: verdana-11px-rounded
+      size: 22 22
+      anchors.top: parent.top
+      anchors.right: parent.right
+      margin-top: 4
+      margin-right: 4
+
+  Label
+    id: nameLabel
+    anchors.top: mapFrame.bottom
+    anchors.left: parent.left
+    anchors.right: parent.right
+    margin-top: 4
+    margin-left: 4
+    margin-right: 4
+    height: 22
+    text-align: center
+    text-wrap: true
+    font: terminus-14px-bold
+    color: #ffffff
+    text: Dungeon
+
+  Label
+    id: soonTag
+    anchors.top: mapFrame.bottom
+    anchors.left: parent.left
+    anchors.right: parent.right
+    margin-top: 18
+    text-align: center
+    text: EM BREVE
+    color: #ff6b6b
+    font: verdana-11px-rounded
+    visible: false
+
+  Panel
+    id: difficultyRow
+    anchors.top: nameLabel.bottom
+    anchors.horizontalCenter: parent.horizontalCenter
+    margin-top: 4
+    height: 16
+    layout:
+      type: horizontalBox
+      spacing: 6
+      fit-children: true
+
+    Panel
+      id: starsPanel
+      height: 14
+      layout:
+        type: horizontalBox
+        spacing: 1
+        fit-children: true
+
+    Label
+      id: difficultyLabel
+      height: 16
+      text-auto-resize: true
+      font: verdana-11px-rounded
+      color: #ffd700
+      text: Difficulty: Easy
+
+  Panel
+    id: levelRow
+    anchors.top: difficultyRow.bottom
+    anchors.horizontalCenter: parent.horizontalCenter
+    margin-top: 5
+    height: 14
+    layout:
+      type: horizontalBox
+      spacing: 4
+      fit-children: true
+
+    UIWidget
+      id: levelIcon
+      size: 14 14
+      image-source: /images/dungeons/level.png
+
+    Label
+      id: levelLabel
+      height: 14
+      text-auto-resize: true
+      font: verdana-11px-rounded
+      color: #cccccc
+      text: Level: 30
+
+  Panel
+    id: playersRow
+    anchors.top: levelRow.bottom
+    anchors.horizontalCenter: parent.horizontalCenter
+    margin-top: 4
+    height: 14
+    layout:
+      type: horizontalBox
+      spacing: 4
+      fit-children: true
+
+    UIWidget
+      id: playersIcon
+      size: 14 14
+      image-source: /images/dungeons/players.png
+
+    Label
+      id: playersLabel
+      height: 14
+      font: verdana-11px-rounded
+      color: #cccccc
+      text: 1 - 5 Players
+
+  Panel
+    id: cooldownRow
+    anchors.top: playersRow.bottom
+    anchors.horizontalCenter: parent.horizontalCenter
+    margin-top: 4
+    height: 14
+    layout:
+      type: horizontalBox
+      spacing: 4
+      fit-children: true
+
+    UIWidget
+      id: cooldownIcon
+      size: 14 14
+      image-source: /images/dungeons/cooldown.png
+
+    Label
+      id: cooldownLabel
+      height: 14
+      font: verdana-11px-rounded
+      color: #cccccc
+      text: Cooldown: Pronto
+
+  Panel
+    id: dailyLimitRow
+    anchors.top: cooldownRow.bottom
+    anchors.horizontalCenter: parent.horizontalCenter
+    margin-top: 4
+    height: 14
+    layout:
+      type: horizontalBox
+      spacing: 4
+      fit-children: true
+
+    UIWidget
+      id: dailyLimitIcon
+      size: 14 14
+      image-source: /images/dungeons/max.png
+
+    Label
+      id: dailyLimitLabel
+      height: 14
+      font: verdana-11px-rounded
+      color: #cccccc
+      text: Limite diario: 0 de 5
+
+  Button
+    id: rewardsButton
+    text: Rewards
+    anchors.top: dailyLimitRow.bottom
+    anchors.horizontalCenter: parent.horizontalCenter
+    margin-top: 5
+    size: 140 22
+    visible: false
+
+  Button
+    id: joinButton
+    text: Juntar-se
+    color: #00ff00
+    anchors.top: rewardsButton.bottom
+    anchors.horizontalCenter: parent.horizontalCenter
+    margin-top: 4
+    size: 140 24
+    visible: false
+
+DungeonRewardsWindow < UIWindow
+  virtual: true
+  id: dungeonRewardsWindow
+  size: 420 280
+  text: Dungeon Rewards
+  draggable: true
+  moveable: true
+  image-source: /images/ui/window
+  image-border: 6
+  image-border-top: 27
+  text-offset: 0 3
+  font: verdana-11px-rounded
+  color: #ffffff
+  @onEscape: modules.game_dungeons.Dungeons.closeRewards()
+
+  UIButton
+    id: rewardsCloseButton
+    anchors.top: parent.top
+    anchors.right: parent.right
+    size: 14 14
+    margin: 3
+    image-source: /images/ui/miniwindow_buttons
+    image-clip: 28 0 14 14
+    @onClick: modules.game_dungeons.Dungeons.closeRewards()
+
+  Label
+    id: rewardsTitle
+    anchors.top: parent.top
+    anchors.left: parent.left
+    anchors.right: parent.right
+    margin-top: 32
+    height: 18
+    text-align: center
+    font: verdana-11px-rounded
+    color: #ffd700
+    text: Dungeon Rewards
+
+  Panel
+    id: rewardsRow1
+    anchors.top: rewardsTitle.bottom
+    anchors.left: parent.left
+    anchors.right: parent.right
+    margin-top: 10
+    margin-left: 12
+    margin-right: 12
+    height: 32
+    layout:
+      type: horizontalBox
+      spacing: 4
+
+  Panel
+    id: rewardsRow2
+    anchors.top: rewardsRow1.bottom
+    anchors.left: parent.left
+    anchors.right: parent.right
+    margin-top: 8
+    margin-left: 12
+    margin-right: 12
+    height: 32
+    layout:
+      type: horizontalBox
+      spacing: 4
+
+  Panel
+    id: rewardsRow3
+    anchors.top: rewardsRow2.bottom
+    anchors.left: parent.left
+    anchors.right: parent.right
+    margin-top: 8
+    margin-left: 12
+    margin-right: 12
+    height: 32
+    layout:
+      type: horizontalBox
+      spacing: 4
+
+  Label
+    id: rewardsFooter
+    anchors.top: rewardsRow3.bottom
+    anchors.left: parent.left
+    anchors.right: parent.right
+    margin-top: 14
+    margin-left: 14
+    margin-right: 14
+    height: 40
+    text-align: center
+    text-wrap: true
+    font: verdana-11px-rounded
+    color: #cccccc
+    text: A recompensa e aleatoria. Voce recebe 1 item entre todos os listados acima.
+
+DungeonInfoWindow < UIWindow
+  virtual: true
+  id: dungeonInfoWindow
+  size: 460 640
+  text: Dungeon Info
+  draggable: true
+  moveable: true
+  image-source: /images/ui/window
+  image-border: 6
+  image-border-top: 27
+  text-offset: 0 3
+  font: verdana-11px-rounded
+  color: #ffffff
+  @onEscape: modules.game_dungeons.Dungeons.closeInfo()
+
+  UIButton
+    id: infoCloseButton
+    anchors.top: parent.top
+    anchors.right: parent.right
+    size: 14 14
+    margin: 3
+    image-source: /images/ui/miniwindow_buttons
+    image-clip: 28 0 14 14
+    @onClick: modules.game_dungeons.Dungeons.closeInfo()
+
+  Label
+    id: infoTitle
+    anchors.top: parent.top
+    anchors.left: parent.left
+    anchors.right: parent.right
+    margin-top: 32
+    height: 18
+    text-align: center
+    font: verdana-11px-rounded
+    color: #ffd700
+    text: Dungeon Info
+
+  Label
+    id: infoMonstersLabel
+    anchors.top: infoTitle.bottom
+    anchors.left: parent.left
+    anchors.right: parent.right
+    margin-top: 12
+    margin-left: 14
+    margin-right: 14
+    height: 16
+    font: verdana-11px-rounded
+    color: #ffd700
+    text: Monstros
+
+  Label
+    id: infoMonsters
+    anchors.top: infoMonstersLabel.bottom
+    anchors.left: parent.left
+    anchors.right: parent.right
+    margin-left: 14
+    margin-right: 14
+    height: 36
+    text-wrap: true
+    font: verdana-11px-rounded
+    color: #cccccc
+    text: -
+
+  Label
+    id: infoMobCountLabel
+    anchors.top: infoMonsters.bottom
+    anchors.left: parent.left
+    anchors.right: parent.right
+    margin-top: 6
+    margin-left: 14
+    margin-right: 14
+    height: 16
+    font: verdana-11px-rounded
+    color: #ffd700
+    text: Quantidade aproximada de mobs
+
+  Label
+    id: infoMobCount
+    anchors.top: infoMobCountLabel.bottom
+    anchors.left: parent.left
+    anchors.right: parent.right
+    margin-left: 14
+    margin-right: 14
+    height: 16
+    font: verdana-11px-rounded
+    color: #cccccc
+    text: -
+
+  Label
+    id: infoPuzzleLabel
+    anchors.top: infoMobCount.bottom
+    anchors.left: parent.left
+    anchors.right: parent.right
+    margin-top: 6
+    margin-left: 14
+    margin-right: 14
+    height: 16
+    font: verdana-11px-rounded
+    color: #ffd700
+    text: Puzzle
+
+  Label
+    id: infoPuzzle
+    anchors.top: infoPuzzleLabel.bottom
+    anchors.left: parent.left
+    anchors.right: parent.right
+    margin-left: 14
+    margin-right: 14
+    height: 44
+    text-wrap: true
+    font: verdana-11px-rounded
+    color: #cccccc
+    text: -
+
+  Label
+    id: infoBossLabel
+    anchors.top: infoPuzzle.bottom
+    anchors.left: parent.left
+    anchors.right: parent.right
+    margin-top: 6
+    margin-left: 14
+    margin-right: 14
+    height: 16
+    font: verdana-11px-rounded
+    color: #ffd700
+    text: Mecanica do boss
+
+  Label
+    id: infoBoss
+    anchors.top: infoBossLabel.bottom
+    anchors.left: parent.left
+    anchors.right: parent.right
+    margin-left: 14
+    margin-right: 14
+    height: 60
+    text-wrap: true
+    font: verdana-11px-rounded
+    color: #cccccc
+    text: -
+
+  Label
+    id: infoHowLabel
+    anchors.top: infoBoss.bottom
+    anchors.left: parent.left
+    anchors.right: parent.right
+    margin-top: 8
+    margin-left: 14
+    margin-right: 14
+    height: 16
+    font: verdana-11px-rounded
+    color: #ffd700
+    text: Como funciona
+
+  Label
+    id: infoHow
+    anchors.top: infoHowLabel.bottom
+    anchors.left: parent.left
+    anchors.right: parent.right
+    margin-left: 14
+    margin-right: 14
+    height: 220
+    text-wrap: true
+    font: verdana-11px-rounded
+    color: #cccccc
+    text: -
+
+UIWindow
+  id: dungeonsWindow
+  size: 1000 770
+  text: Dungeons
+  draggable: true
+  moveable: true
+  image-source: /images/ui/window
+  image-border: 6
+  image-border-top: 27
+  text-offset: 0 3
+  font: verdana-11px-rounded
+  color: #ffffff
+  @onEscape: modules.game_dungeons.Dungeons.toggle(false)
+
+  UIButton
+    id: closeButton
+    anchors.top: parent.top
+    anchors.right: parent.right
+    size: 14 14
+    margin: 3
+    image-source: /images/ui/miniwindow_buttons
+    image-clip: 28 0 14 14
+    @onClick: modules.game_dungeons.Dungeons.toggle(false)
+
+  ScrollablePanel
+    id: cardsPanel
+    anchors.top: parent.top
+    anchors.left: parent.left
+    anchors.right: parent.right
+    anchors.bottom: parent.bottom
+    margin-top: 40
+    margin-left: 15
+    margin-right: 30
+    margin-bottom: 15
+    vertical-scrollbar: cardsScrollBar
+    layout:
+      type: verticalBox
+      spacing: 15
+
+  VerticalScrollBar
+    id: cardsScrollBar
+    anchors.top: cardsPanel.top
+    anchors.bottom: cardsPanel.bottom
+    anchors.right: parent.right
+    margin-top: 40
+    margin-right: 6
+    margin-bottom: 15
+    step: 40
+    pixels-scroll: true

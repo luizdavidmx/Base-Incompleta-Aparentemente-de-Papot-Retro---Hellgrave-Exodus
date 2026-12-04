@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<monster name="Alfa Warlock" nameDescription="an alfa warlock" race="blood" experience="20000" speed="250">
+	<health now="5600" max="5600"/>
+	<look type="662" head="0" body="52" legs="128" feet="95" addons="1" corpse="20527"/>
+	<targetchange interval="2000" chance="50"/>
+	<flags>
+		<flag summonable="0"/>
+		<flag attackable="1"/>
+		<flag hostile="1"/>
+		<flag illusionable="0"/>
+		<flag convinceable="0"/>
+		<flag pushable="0"/>
+		<flag canpushitems="1"/>
+		<flag canpushcreatures="1"/>
+		<flag targetdistance="4"/>
+		<flag staticattack="90"/>
+		<flag runonhealth="900"/>
+	</flags>
+	<attacks>
+		<attack name="melee" skill="50" attack="54"/>
+		<attack name="physical" chance="50" range="7" min="-61" max="-142">
+			<attribute key="shootEffect" value="energy"/>
+		</attack>
+		<attack name="manadrain" chance="17" range="7" min="-47" max="-101"/>
+		<attack name="speed" interval="2000" chance="8" range="7" speedchange="-400" duration="10000">
+			<attribute key="areaEffect" value="redshimmer"/>
+		</attack>
+		<attack name="fire" chance="34" range="7" radius="3" target="1" min="-122" max="-230">
+			<attribute key="shootEffect" value="fire"/>
+			<attribute key="areaEffect" value="firearea"/>
+		</attack>
+		<attack name="firefield" chance="20" range="7" radius="2" target="1">
+			<attribute key="shootEffect" value="fire"/>
+		</attack>
+		<attack name="firefield" chance="15" range="7" radius="1" target="1">
+			<attribute key="shootEffect" value="fire"/>
+		</attack>
+		<attack name="energy" chance="13" length="8" spread="0" min="-196" max="-277">
+			<attribute key="areaEffect" value="energy"/>
+		</attack>
+	</attacks>
+	<defenses armor="22" defense="88">
+		<defense name="healing" chance="25" min="60" max="100">
+			<attribute key="areaEffect" value="blueshimmer"/>
+		</defense>
+		<defense name="invisible" interval="2000" duration="20000" chance="10">
+			<attribute key="areaEffect" value="blueshimmer"/>
+		</defense>
+	</defenses>
+	<immunities>
+		<immunity physical="0"/>
+		<immunity energy="1"/>
+		<immunity fire="1"/>
+		<immunity poison="1"/>
+		<immunity lifedrain="0"/>
+		<immunity paralyze="1"/>
+		<immunity outfit="1"/>
+		<immunity drunk="1"/>
+		<immunity invisible="1"/>
+	</immunities>
+	<summons maxSummons="1">
+		<summon name="stone golem" interval="2000" chance="10" max="1"/>
+	</summons>
+	<voices interval="5000" chance="10">
+		<voice sentence="Learn the secret of our magic! YOUR death!"/>
+		<voice sentence="Even a rat is a better mage than you."/>
+		<voice sentence="We don't like intruders!"/>
+	</voices>
+	<loot>
+		<item id="1987" chance="100000">
+			<!-- bag -->
+			<inside>
+				<item id="2411" chance="50000"/>
+				<!-- poison dagger :: Def 8 :: Atk 18 -->
+				<item id="2436" chance="35000"/>
+				<!-- skull staff :: Def 12 :: Atk 36 -->
+				<item id="2178" chance="12500"/>
+				<!-- mind stone -->
+				<item id="2679" countmax="4" chance="100000"/>
+				<!-- cherry (era 20000, x5 = 100000, cap exato) -->
+				<item id="2689" chance="55000"/>
+				<!-- bread -->
+				<item id="2197" chance="25000"/>
+				<!-- stone skin amulet -->
+				<item id="2114" chance="500"/>
+				<!-- piggy bank -->
+				<item id="2146" chance="7000"/>
+				<!-- small sapphire -->
+			</inside>
+		</item>
+		<item id="2466" chance="15000"/>
+		<!-- golden armor :: Arm 14 -->
+		<item id="2656" chance="100000"/>
+		<!-- blue robe :: Arm 11 -->
+		<item id="2600" chance="65000"/>
+		<!-- inkwell -->
+		<item id="2151" chance="5500"/>
+		<!-- talon -->
+		<item id="2167" chance="15000"/>
+		<!-- energy ring -->
+		<item id="2792" chance="15000"/>
+		<!-- dark mushroom -->
+		<item id="2047" chance="75000"/>
+		<!-- candlestick -->
+		<item id="2123" chance="10000"/>
+		<!-- ring of the sky -->
+		<item id="2124" chance="5000"/>
+		<!-- crystal ring -->
+		<item id="1986" chance="2000"/>
+		<!-- red tome -->
+		<item id="2148" countmax="80" chance="100000"/>
+		<!-- gold coin (era 30000, x5 estourou 150000, cap 100000) -->
+	</loot>
+</monster>

@@ -1,0 +1,71 @@
+<monster name="Infernal Frost Troll" nameDescription="an infernal frost troll" race="blood" experience="46" speed="200" skull="red">
+	<health now="110" max="110" />
+	<look type="53" corpse="5998" />
+	<targetchange interval="4000" chance="0" />
+
+	<flags>
+		<flag summonable="0" />
+		<flag attackable="1" />
+		<flag hostile="1" />
+		<flag illusionable="1" />
+		<flag convinceable="0" />
+		<flag pushable="1" />
+		<flag canpushitems="0" />
+		<flag canpushcreatures="0" />
+		<flag targetdistance="1" />
+		<flag staticattack="90" />
+		<flag runonhealth="10" />
+		<flag canwalkonenergy="0" />
+		<flag canwalkonfire="0" />
+		<flag canwalkonpoison="0" />
+	</flags>
+
+	<attacks>
+		<attack name="melee" interval="2000" skill="16" attack="18" />
+	</attacks>
+
+	<defenses armor="7" defense="9" />
+
+	<immunities>
+		<immunity physical="0" />
+		<immunity energy="0" />
+		<immunity fire="0" />
+		<immunity poison="0" />
+		<immunity lifedrain="0" />
+		<immunity paralyze="0" />
+		<immunity outfit="0" />
+		<immunity drunk="0" />
+		<immunity invisible="0" />
+	</immunities>
+
+	<voices interval="5000" chance="10">
+		<voice sentence="Brrr" />
+		<voice sentence="Broar!" />
+	</voices>
+
+	<loot>
+		<item id="1987" chance="100000">
+
+			<inside>
+				<item id="2384" chance="21000" />
+				<item id="2651" chance="16800" />
+				<item id="2389" chance="28000" />
+				<item id="2512" chance="21000" />
+				<item id="2382" chance="12600" />
+			</inside>
+		</item>
+
+		<item id="2667" chance="25200" />
+
+		<item id="2245" chance="11200" />
+
+		<item id="2148" countmax="22" chance="70000" />
+			<item id="28380" countmax="1" chance="500" /> <!-- BAU RARO -->
+    <item id="28382" countmax="1" chance="300" /> <!-- CHAVE RARO -->
+    <item id="26430" countmax="2" chance="5000" /> <!-- CRAFT GEM -->
+    <item id="2152" countmax="20" chance="100000" /> <!-- ATÉ 1K DE GOLD -->
+	</loot>
+	<script>
+        <event name="BossAutoRemove"/>
+    </script>
+</monster>

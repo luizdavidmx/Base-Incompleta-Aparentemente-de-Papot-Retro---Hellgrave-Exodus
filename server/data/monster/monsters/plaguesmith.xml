@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<monster name="Plaguesmith" nameDescription="a plaguesmith" race="venom" experience="4500" speed="260">
+	<health now="8250" max="8250"/>
+	<look type="247" corpse="6516"/>
+	<targetchange interval="2000" chance="10"/>
+	<flags>
+		<flag summonable="0"/>
+		<flag attackable="1"/>
+		<flag hostile="1"/>
+		<flag illusionable="1"/>
+		<flag convinceable="0"/>
+		<flag pushable="0"/>
+		<flag canpushitems="1"/>
+		<flag canpushcreatures="1"/>
+		<flag targetdistance="1"/>
+		<flag staticattack="70"/>
+		<flag runonhealth="500"/>
+		<flag canwalkonenergy="0"/>
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" skill="120" attack="85"/>
+		<attack name="poison" interval="2000" chance="15" range="7" min="-60" max="-114">
+			<attribute key="shootEffect" value="poison"/>
+			<attribute key="areaEffect" value="greenbubble"/>
+		</attack>
+		<attack name="speed" interval="2000" chance="13" range="7" radius="4" target="1" speedchange="-200" duration="13000">
+			<attribute key="shootEffect" value="poison"/>
+			<attribute key="areaEffect" value="redshimmer"/>
+		</attack>
+	</attacks>
+	<defenses armor="40" defense="65">
+		<defense name="healing" interval="2000" chance="15" min="20" max="128">
+			<attribute key="areaEffect" value="blueshimmer"/>
+		</defense>
+	</defenses>
+	<immunities>
+		<immunity physical="0"/>
+		<immunity energy="0"/>
+		<immunity fire="0"/>
+		<immunity poison="1"/>
+		<immunity lifedrain="1"/>
+		<immunity paralyze="1"/>
+		<immunity outfit="1"/>
+		<immunity drunk="1"/>
+		<immunity invisible="1"/>
+	</immunities>
+	<voices interval="5000" chance="10">
+		<voice sentence="You are looking a bit feverish!"/>
+		<voice sentence="You don't look that good!"/>
+		<voice sentence="Hachoo!"/>
+		<voice sentence="Cough Cough"/>
+	</voices>
+	<loot>
+		<item id="2150" countmax="3" chance="2975"/>
+		<!-- small amethyst -->
+		<item id="2394" chance="31100"/>
+		<!-- morning star -->
+		<item id="2148" countmax="100" chance="42500"/>
+		<!-- gold coin -->
+		<item id="2148" countmax="100" chance="42500"/>
+		<!-- gold coin -->
+		<item id="2148" countmax="65" chance="42500"/>
+		<!-- gold coin -->
+		<item id="2237" chance="59825"/>
+		<!-- dirty cape -->
+		<item id="2509" chance="19975"/>
+		<!-- steel shield -->
+		<item id="2225" chance="20000"/>
+		<!-- piece of iron -->
+		<item id="2209" chance="5850"/>
+		<!-- club ring -->
+		<item id="2152" countmax="2" chance="6000"/>
+		<!-- platinum coin -->
+		<item id="2127" chance="575"/>
+		<!-- emerald bangle -->
+		<item id="2377" chance="19500"/>
+		<!-- two handed sword -->
+		<item id="1987" chance="100000">
+			<!-- bag -->
+			<inside>
+				<item id="2417" chance="18850"/>
+				<!-- battle hammer -->
+				<item id="2235" chance="50625"/>
+				<!-- moldy cheese -->
+				<item id="2477" chance="3000"/>
+				<!-- knight legs -->
+				<item id="2391" chance="1975"/>
+				<!-- war hammer -->
+				<item id="2645" chance="975"/>
+				<!-- steel boots -->
+				<item id="2134" chance="1550"/>
+				<!-- silver brooch -->
+				<item id="2208" chance="4425"/>
+				<!-- axe ring -->
+			</inside>
+		</item>
+	</loot>
+</monster>

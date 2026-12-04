@@ -1,0 +1,64 @@
+<monster name="Blightburn Lizard Templar" nameDescription="a blightburn lizard templar" race="blood" experience="233" speed="190" skull="white">
+  <health now="615" max="615" />
+  <look type="113" corpse="4256" />
+  <targetchange interval="2000" chance="0" />
+
+  <flags>
+    <flag summonable="0" />
+    <flag convinceable="0" />
+    <flag attackable="1" />
+    <flag hostile="1" />
+    <flag illusionable="1" />
+    <flag pushable="0" />
+    <flag canpushitems="1" />
+    <flag canpushcreatures="0" />
+    <flag targetdistance="1" />
+    <flag staticattack="90" />
+    <flag runonhealth="0" />
+    <flag canwalkonenergy="0" />
+    <flag canwalkonfire="0" />
+  </flags>
+
+  <attacks>
+    <attack name="melee" interval="2000" skill="52" attack="37" />
+  </attacks>
+
+  <defenses armor="26" defense="20" />
+
+  <immunities>
+    <immunity physical="0" />
+    <immunity energy="0" />
+    <immunity fire="0" />
+    <immunity poison="1" />
+    <immunity lifedrain="0" />
+    <immunity paralyze="0" />
+    <immunity outfit="0" />
+    <immunity drunk="0" />
+    <immunity invisible="0" />
+  </immunities>
+
+  <voices interval="5000" chance="10">
+    <voice sentence="Hissss!" />
+  </voices>
+
+  <loot>
+    <item id="1987" chance="100000">
+      <inside>
+        <item id="2394" chance="735" />
+        <item id="2463" chance="1050" />
+        <item id="2149" chance="315" />
+      </inside>
+    </item>
+    <item id="2376" chance="5250" />
+    <item id="2457" chance="2100" />
+    <item id="2406" chance="10500" />
+    <item id="2148" countmax="129" chance="90000" />    
+  		<item id="28377" countmax="1" chance="500" /> <!-- BAU COMUM -->
+      <item id="28379" countmax="1" chance="300" /> <!-- CHAVE COMUM -->
+      <item id="26430" countmax="1" chance="3000" /> <!-- CRAFT GEM -->
+      <item id="2152" countmax="2" chance="100000" /> <!-- ATÉ 1K DE GOLD -->
+	</loot>
+  <script>
+        <event name="BossAutoRemove"/>
+    </script>
+</monster>

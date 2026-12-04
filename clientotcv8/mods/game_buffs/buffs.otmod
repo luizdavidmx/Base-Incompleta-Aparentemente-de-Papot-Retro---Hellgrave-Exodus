@@ -1,0 +1,9 @@
+Module
+  name: game_buffs
+  description: Buffs and debuffs
+  author: Oen
+  website: https://myproject.com.br/
+  sandboxed: true
+  scripts: [ buffs ]
+  @onLoad: init()
+  @onUnload: terminate()

@@ -1,0 +1,57 @@
+<monster name="Blightburn Demon Skeleton" nameDescription="a blightburn demon skeleton" race="undead" experience="360" speed="200" skull="white">
+    <health now="600" max="600" />
+    <look type="37" corpse="5963" />
+    <targetchange interval="2000" chance="5" />
+    <flags>
+        <flag summonable="0" />
+        <flag convinceable="0" />
+        <flag attackable="1" />
+        <flag hostile="1" />
+        <flag illusionable="1" />
+        <flag pushable="0" />
+        <flag canpushitems="1" />
+        <flag canpushcreatures="1" />
+        <flag targetdistance="1" />
+        <flag staticattack="90" />
+        <flag runonhealth="0" />
+        <flag canwalkonenergy="0" />
+    </flags>
+    <attacks>
+        <attack name="melee" interval="2000" skill="85" attack="55" />
+        <attack name="lifedrain" interval="2000" chance="10" range="1" min="-45" max="-75" />
+    </attacks>
+    <defenses armor="40" defense="40" />
+    <immunities>
+        <immunity energy="0" />
+        <immunity fire="1" />
+        <immunity poison="1" />
+        <immunity lifedrain="1" />
+        <immunity paralyze="1" />
+        <immunity outfit="0" />
+        <immunity drunk="0" />
+        <immunity invisible="0" />
+    </immunities>
+    <loot>
+        <item id="1987" chance="100000">
+            <inside>
+                <item id="2194" chance="315" />
+                <item id="2178" chance="210" />
+                <item id="2515" chance="105" />
+                <item id="2459" chance="2100" />
+                <item id="2513" chance="1050" />
+                <item id="2417" chance="3150" />
+            </inside>
+        </item>
+        <item id="2050" chance="97500" />
+        <item id="2399" countmax="4" chance="10500" />
+        <item id="2148" countmax="40" chance="33750" />
+        <item id="2148" countmax="32" chance="45000" />        
+    		<item id="28377" countmax="1" chance="500" /> <!-- BAU COMUM -->
+      <item id="28379" countmax="1" chance="300" /> <!-- CHAVE COMUM -->
+      <item id="26430" countmax="1" chance="3000" /> <!-- CRAFT GEM -->
+      <item id="2152" countmax="4" chance="100000" /> <!-- ATÉ 1K DE GOLD -->
+	</loot>
+    <script>
+        <event name="BossAutoRemove"/>
+    </script>
+</monster>

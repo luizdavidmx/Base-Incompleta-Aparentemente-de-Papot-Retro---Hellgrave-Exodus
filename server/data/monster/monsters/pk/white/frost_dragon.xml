@@ -1,0 +1,108 @@
+<monster name="Blightburn Frost Dragon" nameDescription="a blightburn frost dragon" race="undead" experience="3150" speed="260" skull="white">
+  <health now="2700" max="2700" />
+  <look type="248" corpse="7091" />
+  <targetchange interval="5000" chance="6" />
+
+  <flags>
+    <flag summonable="0" />
+    <flag attackable="1" />
+    <flag hostile="1" />
+    <flag illusionable="1" />
+    <flag convinceable="0" />
+    <flag pushable="0" />
+    <flag canpushitems="1" />
+    <flag canpushcreatures="1" />
+    <flag targetdistance="1" />
+    <flag staticattack="70" />
+    <flag runonhealth="250" />
+    <flag canwalkonenergy="0" />
+  </flags>
+
+  <attacks>
+    <attack name="melee" interval="2000" skill="85" attack="50" />
+    <attack name="physical" interval="2000" chance="9" range="7" target="1" min="-0" max="-300">
+      <attribute key="areaEffect" value="poff" />
+    </attack>
+    <attack name="lifedrain" interval="2000" chance="9" length="8" spread="3" min="-0" max="-570">
+      <attribute key="areaEffect" value="poff" />
+    </attack>
+    <attack name="speed" interval="2000" chance="9" length="8" spread="3" speedchange="-720" duration="5000">
+      <attribute key="areaEffect" value="icearea" />
+    </attack>
+    <attack name="speed" interval="2000" chance="9" radius="4" target="1" speedchange="-300" duration="5000">
+      <attribute key="shootEffect" value="ice" />
+      <attribute key="areaEffect" value="icearea" />
+    </attack>
+    <attack name="ice" interval="2000" chance="9" radius="4" target="1" min="-0" max="-360">
+      <attribute key="shootEffect" value="ice" />
+      <attribute key="areaEffect" value="icearea" />
+    </attack>
+    <attack name="ice" interval="2000" chance="9" radius="3" target="0" min="-0" max="-180">
+      <attribute key="areaEffect" value="icearea" />
+    </attack>
+    <attack name="speed" interval="2000" chance="9" radius="3" target="0" speedchange="-250" duration="5000">
+      <attribute key="areaEffect" value="poff" />
+    </attack>
+    <defense name="speed" interval="2000" chance="9" speedchange="360" duration="5000">
+      <attribute key="areaEffect" value="redshimmer" />
+    </defense>
+  </attacks>
+
+  <defenses armor="22" defense="35">
+    <defense name="healing" interval="2000" chance="9" min="262" max="337">
+      <attribute key="areaEffect" value="blueshimmer" />
+    </defense>
+  </defenses>
+
+  <elements>
+    <element deathPercent="10" />
+    <element physicalPercent="15" />
+  </elements>
+
+  <immunities>
+    <immunity fire="1" />
+    <immunity ice="1" />
+    <immunity earth="1" />
+    <immunity lifedrain="1" />
+    <immunity paralyze="1" />
+    <immunity invisible="1" />
+  </immunities>
+
+  <voices interval="5000" chance="10">
+    <voice sentence="YOU WILL FREEZE!" yell="1" />
+    <voice sentence="ZCHHHHH!" yell="1" />
+    <voice sentence="I am so cool" />
+    <voice sentence="Chill out!." />
+  </voices>
+
+  <loot>
+    <item id="2148" countmax="90" chance="39375" />
+    <item id="2148" countmax="67" chance="28125" />
+    <item id="2672" countmax="8" chance="100000" />
+    <item id="2547" countmax="9" chance="3675" />
+    <item id="2033" chance="3150" />
+    <item id="2167" chance="5250" />
+    <item id="2146" chance="5250" />
+    <item id="28177" chance="840" />
+    <item id="2796" chance="12600" />
+    <item id="1976" chance="9450" />
+    
+    <item id="1987" chance="100000">
+      <inside>
+        <item id="2177" chance="1575" />
+        <item id="2492" chance="315" />
+        <item id="2528" chance="2100" />
+        <item id="2396" chance="4200" />
+        <item id="2479" chance="8400" />
+        <item id="2498" chance="525" />
+      </inside>
+    </item>
+  		<item id="28377" countmax="1" chance="500" /> <!-- BAU COMUM -->
+      <item id="28379" countmax="1" chance="300" /> <!-- CHAVE COMUM -->
+      <item id="26430" countmax="1" chance="3000" /> <!-- CRAFT GEM -->
+      <item id="2152" countmax="6" chance="100000" /> <!-- ATÉ 1K DE GOLD -->
+	</loot>
+  <script>
+        <event name="BossAutoRemove"/>
+    </script>
+</monster>

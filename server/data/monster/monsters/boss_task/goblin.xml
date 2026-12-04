@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<monster name="Alfa Goblin" nameDescription="an alfa goblin" race="blood" experience="125" speed="140" manacost="290">
+	<health now="88" max="88"/>
+	<look type="647" corpse="6002"/>
+	<targetchange interval="5000" chance="0"/>
+	<flags>
+		<flag summonable="1"/>
+		<flag attackable="1"/>
+		<flag hostile="1"/>
+		<flag illusionable="1"/>
+		<flag convinceable="1"/>
+		<flag pushable="1"/>
+		<flag canpushitems="0"/>
+		<flag canpushcreatures="0"/>
+		<flag targetdistance="1"/>
+		<flag staticattack="90"/>
+		<flag runonhealth="35"/>
+		<flag canwalkonenergy="0"/>
+		<flag canwalkonfire="0"/>
+		<flag canwalkonpoison="0"/>
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" skill="15" attack="14"/>
+		<attack name="physical" interval="2000" chance="9" range="7" min="-1" max="-34">
+			<attribute key="shootEffect" value="smallstone"/>
+		</attack>
+	</attacks>
+	<defenses armor="4" defense="6"/>
+	<immunities>
+		<immunity physical="0"/>
+		<immunity energy="0"/>
+		<immunity fire="0"/>
+		<immunity poison="0"/>
+		<immunity lifedrain="0"/>
+		<immunity paralyze="0"/>
+		<immunity outfit="0"/>
+		<immunity drunk="0"/>
+		<immunity invisible="0"/>
+	</immunities>
+	<voices interval="5000" chance="10">
+		<voice sentence="Me have him!"/>
+		<voice sentence="Zig Zag! Gobo attack!"/>
+		<voice sentence="Help! Goblinkiller!"/>
+		<voice sentence="Bugga! Bugga!"/>
+		<voice sentence="Me green, me mean!"/>
+	</voices>
+	<loot>
+		<item id="1987" chance="100000">
+			<!-- bag -->
+			<inside>
+				<item id="2449" chance="25000"/>
+				<!-- bone club :: Def 8 :: Atk 12 -->
+				<item id="2406" chance="45000"/>
+				<!-- short sword :: Def 11 :: Atk 11 -->
+				<item id="2461" chance="50000"/>
+				<!-- leather helmet :: Arm 1 -->
+				<item id="2379" chance="90000"/>
+				<!-- dagger :: Def 6 :: Atk 8 -->
+				<item id="2559" chance="50000"/>
+				<!-- small axe -->
+				<item id="2149" countmax="1" chance="80000"/>
+				<!-- small emerald -->
+				<item id="2667" countmax="1" chance="65000"/>
+				<!-- fish -->
+				<item id="1294" countmax="3" chance="100000"/>
+				<!-- small stone :: Atk 5 (era 30000, x5 = 150000, cap 100000) -->
+			</inside>
+		</item>
+		<item id="2467" chance="37500"/>
+		<!-- leather armor :: Arm 4 -->
+		<item id="2230" chance="60000"/>
+		<!-- bone -->
+		<item id="2235" chance="35000"/>
+		<!-- moldy cheese -->
+		<item id="2148" countmax="40" chance="100000"/>
+		<!-- gold coin (era 50000, x5 estourou 250000, cap 100000) -->
+	</loot>
+</monster>

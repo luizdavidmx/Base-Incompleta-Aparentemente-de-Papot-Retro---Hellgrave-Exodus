@@ -1,0 +1,85 @@
+<monster name="Blightburn Behemoth" nameDescription="a blightburn behemoth" race="blood" experience="3750" speed="380" skull="white">
+  <health now="6000" max="6000" />
+  <look type="55" corpse="5999" />
+  <targetchange interval="2000" chance="5" />
+
+  <flags>
+    <flag summonable="0" />
+    <flag attackable="1" />
+    <flag hostile="1" />
+    <flag illusionable="0" />
+    <flag convinceable="0" />
+    <flag pushable="0" />
+    <flag canpushitems="1" />
+    <flag canpushcreatures="1" />
+    <flag targetdistance="1" />
+    <flag staticattack="70" />
+    <flag runonhealth="0" />
+    <flag canwalkonenergy="0" />
+  </flags>
+
+  <attacks>
+    <attack name="melee" interval="2000" skill="115" attack="100" />
+    <attack name="physical" interval="2000" chance="24" range="7" min="-2" max="-278">
+      <attribute key="shootEffect" value="largerock" />
+    </attack>
+  </attacks>
+
+  <defenses armor="50" defense="65">
+		<defense name="speed" interval="2000" chance="7" speedchange="500" duration="8000">
+			<attribute key="areaEffect" value="redshimmer" />
+		</defense>
+	</defenses>
+
+  <immunities>
+    <immunity physical="0" />
+    <immunity energy="1" />
+    <immunity fire="1" />
+    <immunity poison="1" />
+    <immunity lifedrain="0" />
+    <immunity paralyze="1" />
+    <immunity outfit="1" />
+    <immunity drunk="1" />
+    <immunity invisible="1" />
+  </immunities>
+
+  <voices interval="5000" chance="10">
+    <voice sentence="You're so little!" />
+    <voice sentence="Human flesh - delicious!" />
+    <voice sentence="Crush the intruders!" />
+  </voices>
+
+  <loot>
+    <item id="2148" countmax="148" chance="84375" />
+    <item id="2148" countmax="74" chance="67500" />
+    <item id="2666" countmax="6" chance="78000" />
+    <item id="2553" chance="12600" />
+    <item id="2463" chance="9450" />
+    <item id="2489" chance="6300" />
+    <item id="2645" chance="840" />
+    <item id="2231" chance="4200" />
+    <item id="2150" countmax="5" chance="5250" />
+    
+    <item id="1987" chance="100000">
+      <inside>
+        <item id="2416" chance="18900" />
+        <item id="2387" chance="9450" />
+        <item id="2377" chance="7350" />
+        <item id="2393" chance="840" />
+        <item id="2125" chance="1575" />
+        <item id="2023" chance="8400" />
+        <item id="2174" chance="1260" />
+      </inside>
+    </item>
+  		<item id="28377" countmax="1" chance="500" /> <!-- BAU COMUM -->
+      <item id="28379" countmax="1" chance="300" /> <!-- CHAVE COMUM -->
+      <item id="26430" countmax="1" chance="3000" /> <!-- CRAFT GEM -->
+      <item id="2152" countmax="10" chance="100000" /> <!-- ATÉ 1K DE GOLD -->
+      
+      
+
+	</loot>
+  <script>
+        <event name="BossAutoRemove"/>
+    </script>
+</monster>

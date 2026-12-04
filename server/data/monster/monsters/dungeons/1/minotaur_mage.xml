@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<monster name="Dungeon Minotaur Mage" nameDescription="a dungeon minotaur mage" race="blood" experience="100" speed="210">
+	<health now="150" max="150"/>
+	<look type="23" corpse="5981"/>
+	<targetchange interval="2000" chance="50"/>
+	<flags>
+		<flag summonable="0"/>
+		<flag attackable="1"/>
+		<flag hostile="1"/>
+		<flag illusionable="0"/>
+		<flag convinceable="0"/>
+		<flag pushable="0"/>
+		<flag canpushitems="1"/>
+		<flag canpushcreatures="0"/>
+		<flag targetdistance="4"/>
+		<flag staticattack="90"/>
+		<flag runonhealth="0"/>
+		<flag canwalkonenergy="1"/>
+		<flag canwalkonfire="1"/>
+		<flag canwalkonpoison="1"/>
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" skill="18" attack="15"/>
+		<attack name="energy" interval="2000" chance="17" range="7" min="-15" max="-45">
+			<attribute key="shootEffect" value="energy"/>
+			<attribute key="areaEffect" value="energy"/>
+		</attack>
+		<attack name="fire" interval="1500" chance="16" length="8" spread="3" min="-30" max="-80">
+			<attribute key="areaEffect" value="firearea"/>
+		</attack>
+		<attack name="fire" interval="2000" chance="10" range="7" radius="1" target="1" min="-35" max="-95">
+			<attribute key="shootEffect" value="fire"/>
+			<attribute key="areaEffect" value="firearea"/>
+		</attack>
+		<attack name="energyfield" interval="2000" chance="12" range="7" radius="1" target="1">
+			<attribute key="shootEffect" value="energy"/>
+		</attack>
+	</attacks>
+	<defenses armor="18" defense="80"/>
+	<immunities>
+		<immunity physical="0"/>
+		<immunity energy="1"/>
+		<immunity fire="0"/>
+		<immunity poison="0"/>
+		<immunity lifedrain="0"/>
+		<immunity paralyze="0"/>
+		<immunity outfit="1"/>
+		<immunity drunk="1"/>
+		<immunity invisible="1"/>
+	</immunities>
+	<voices interval="5000" chance="10">
+		<voice sentence="Learrn tha secrret uf deathhh!"/>
+		<voice sentence="Kaplar!"/>
+	</voices>
+	<loot>
+		<item id="1987" chance="100000">
+			<!-- bag -->
+			<inside>
+				<item id="2050" countmax="4" chance="60000"/>
+				<!-- 60% torch -->
+				<item id="2404" chance="8000"/>
+				<!-- 8% combat knife -->
+				<item id="2403" chance="20000"/>
+				<!-- 20% knife -->
+			</inside>
+		</item>
+		<item id="2684" chance="20000" countmax="14"/>
+		<!-- 14 20% carrot -->
+		<item id="2148" chance="100000" countmax="20"/>
+		<!-- 20 gold coin (chance já capada em 100%) -->
+		<item id="2817" chance="100000"/>
+		<!-- dead snake (chance já capada em 100%) -->
+		<item id="2461" chance="20000"/>
+		<!-- 20% leather helmet -->
+		<item id="2465" chance="8000"/>
+		<!-- 8% brass armor -->
+		<item id="2649" chance="30000"/>
+		<!-- 30% leather legs -->
+		<item id="2648" chance="4000"/>
+		<!-- 4% chain legs -->
+		<item id="1987" chance="100000"/>
+		<!-- bag -->
+	</loot>
+</monster>

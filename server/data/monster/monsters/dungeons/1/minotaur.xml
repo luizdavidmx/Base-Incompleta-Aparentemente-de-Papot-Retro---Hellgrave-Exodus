@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<monster name="Dungeon Minotaur" nameDescription="a dungeon minotaur" race="blood" experience="30" speed="190">
+	<health now="100" max="100"/>
+	<look type="25" corpse="5969"/>
+	<targetchange interval="2000" chance="0"/>
+	<flags>
+		<flag summonable="0"/>
+		<flag attackable="1"/>
+		<flag hostile="1"/>
+		<flag illusionable="0"/>
+		<flag convinceable="0"/>
+		<flag pushable="1"/>
+		<flag canpushitems="0"/>
+		<flag canpushcreatures="0"/>
+		<flag targetdistance="1"/>
+		<flag staticattack="90"/>
+		<flag runonhealth="0"/>
+		<flag canwalkonenergy="1"/>
+		<flag canwalkonfire="1"/>
+		<flag canwalkonpoison="1"/>
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" skill="25" attack="15"/>
+
+		<attack name="poison" interval="2000" chance="14" length="8" spread="0" min="-30" max="-42">
+			<attribute key="areaEffect" value="greenbubble"/>
+		</attack>
+		
+	</attacks>
+	<defenses armor="11" defense="22"/>
+	<immunities>
+		<immunity physical="0"/>
+		<immunity energy="0"/>
+		<immunity fire="0"/>
+		<immunity poison="0"/>
+		<immunity lifedrain="0"/>
+		<immunity paralyze="0"/>
+		<immunity outfit="0"/>
+		<immunity drunk="0"/>
+		<immunity invisible="0"/>
+	</immunities>
+	<voices interval="5000" chance="10">
+		<voice sentence="Kaplar!"/>
+		<voice sentence="Hurr"/>
+	</voices>
+	<loot>
+		<item id="1987" chance="100000">
+			<!-- bag -->
+			<inside>
+				<item id="2386" chance="6000"/>
+				<!-- 8% axe -->
+				<item id="2376" chance="12000"/>
+				<!-- 20% sword -->
+				<item id="2398" chance="14000"/>
+				<!-- 26% mace -->
+				<item id="2510" chance="22000"/>
+				<!-- 40% plate shield -->
+				<item id="2172" chance="100"/>
+				<!-- 0.2% bronze amulet -->
+				<item id="2458" chance="6000"/>
+				<!-- 10% chain helmet -->
+				<item id="2460" chance="10000"/>
+				<!-- 16% brass helmet -->
+			</inside>
+		</item>
+		<item id="2666" chance="13000"/>
+		<!-- 20% meat -->
+		<item id="2148" chance="100000" countmax="20"/>
+		<!-- 20 gold coin (chance já capada em 100%) -->
+		<item id="2148" chance="50000" countmax="30"/>
+		<!-- 30 gold coin -->
+		<item id="2554" chance="2000"/>
+		<!-- 6% shovel -->
+		<item id="2649" chance="22000"/>
+		<!-- 30% leather legs -->
+		<item id="2464" chance="14000"/>
+		<!-- 20% chain armor -->
+	</loot>
+</monster>

@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<monster name="Dragon Lord" nameDescription="a dragon lord" race="blood" experience="2100" speed="220">
+	<health now="1900" max="1900"/>
+	<look type="39" corpse="5984"/>
+	<targetchange interval="2000" chance="5"/>
+	<flags>
+		<flag summonable="0"/>
+		<flag attackable="1"/>
+		<flag hostile="1"/>
+		<flag illusionable="1"/>
+		<flag convinceable="0"/>
+		<flag pushable="0"/>
+		<flag canpushitems="1"/>
+		<flag canpushcreatures="1"/>
+		<flag targetdistance="1"/>
+		<flag staticattack="80"/>
+		<flag runonhealth="300"/>
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" skill="73" attack="60"/>
+		<attack name="fire" interval="2000" chance="12" range="7" radius="4" target="1" min="-120" max="-230">
+			<attribute key="shootEffect" value="fire"/>
+			<attribute key="areaEffect" value="firearea"/>
+		</attack>
+		<attack name="firefield" interval="2000" chance="11" range="7" radius="4" target="1">
+			<attribute key="shootEffect" value="fire"/>
+		</attack>
+		<attack name="fire" interval="1500" chance="12" length="8" spread="3" min="-150" max="-320">
+			<attribute key="areaEffect" value="firearea"/>
+		</attack>
+	</attacks>
+	<defenses armor="44" defense="60">
+		<defense name="healing" interval="2000" chance="25" min="57" max="93">
+			<attribute key="areaEffect" value="blueshimmer"/>
+		</defense>
+	</defenses>
+	<elements>
+		<element earthPercent="80" />
+		<element energyPercent="20" />
+		<element icePercent="-10" />
+	</elements>
+	<immunities>
+		<immunity physical="0"/>
+		<immunity energy="0"/>
+		<immunity fire="1"/>
+		<immunity poison="1"/>
+		<immunity lifedrain="1"/>
+		<immunity paralyze="1"/>
+		<immunity outfit="1"/>
+		<immunity drunk="1"/>
+		<immunity invisible="1"/>
+	</immunities>
+	<voices interval="5000" chance="10">
+		<voice sentence="ZCHHHHH" yell="1"/>
+		<voice sentence="YOU WILL BURN!" yell="1"/>
+	</voices>
+	<loot>
+		<item id="1987" chance="100000">
+			<!-- bag -->
+			<inside>
+				<item id="2177" chance="600"/>
+				<!-- life crystal -->
+				<item id="2498" chance="400"/>
+				<!-- royal helmet :: Arm 9 -->
+				<item id="2528" chance="800"/>
+				<!-- tower shield :: Def 32 -->
+				<item id="2392" chance="800"/>
+				<!-- fire sword :: Def 20 :: Atk 35 -->
+				<item id="2479" chance="1500"/>
+				<!-- strange helmet :: Arm 6 -->
+				<item id="28177" chance="1000"/>
+				<!-- quiver -->
+			</inside>
+		</item>
+		<item id="2492" chance="300"/>
+		<!-- dragon scale mail :: Arm 15 -->
+		<item id="2672" countmax="5" chance="60000"/>
+		<!-- dragon ham -->
+		<item id="2796" chance="12000"/>
+		<!-- green mushroom -->
+		<item id="2146" countmax="1" chance="5000"/>
+		<!-- small sapphire -->
+		<item id="2547" countmax="1" chance="6000"/>
+		<!-- power bolt :: Atk 50 -->
+		<item id="2167" chance="5000"/>
+		<!-- energy ring -->
+		<item id="1976" chance="9000"/>
+		<!-- gemmed book -->
+		<item id="2033" chance="3000"/>
+		<!-- golden mug -->
+		<item id="2148" countmax="100" chance="80000"/>
+		<!-- gold coin -->
+		<item id="2148" countmax="100" chance="60000"/>
+		<!-- gold coin -->
+		<item id="2148" countmax="50" chance="40000"/>
+		<!-- gold coin -->
+	</loot>
+</monster>

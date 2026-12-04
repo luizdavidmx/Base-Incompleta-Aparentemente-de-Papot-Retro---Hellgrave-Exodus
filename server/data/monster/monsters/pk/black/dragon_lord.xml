@@ -1,0 +1,79 @@
+<monster name="Diabolic Dragon Lord" nameDescription="a diabolic dragon lord" race="blood" experience="6300" speed="280" skull="black">
+    <health now="5700" max="5700" />
+    <look type="39" corpse="5984" />
+    <targetchange interval="2000" chance="5" />
+    <flags>
+        <flag summonable="0" />
+        <flag convinceable="0" />
+        <flag attackable="1" />
+        <flag hostile="1" />
+        <flag illusionable="1" />
+        <flag pushable="0" />
+        <flag canpushitems="1" />
+        <flag canpushcreatures="1" />
+        <flag targetdistance="1" />
+        <flag staticattack="80" />
+        <flag runonhealth="300" />
+    </flags>
+    <attacks>
+        <attack name="melee" interval="2000" skill="100" attack="82" />
+        <attack name="fire" interval="2000" chance="54" range="7" radius="4" target="1" min="-360" max="-540">
+            <attribute key="shootEffect" value="fire" />
+            <attribute key="areaEffect" value="firearea" />
+        </attack>
+        <attack name="firefield" interval="2000" chance="45" range="7" radius="4" target="1">
+            <attribute key="shootEffect" value="fire" />
+        </attack>
+        <attack name="fire" interval="1500" chance="64" length="8" spread="3" min="-500" max="-750">
+            <attribute key="areaEffect" value="firearea" />
+        </attack>
+    </attacks>
+    <defenses armor="32" defense="46">
+        <defense name="healing" interval="2000" chance="100" min="228" max="372">
+            <attribute key="areaEffect" value="blueshimmer" />
+        </defense>
+    </defenses>
+    <immunities>
+        <immunity physical="0" />
+        <immunity energy="0" />
+        <immunity fire="1" />
+        <immunity poison="1" />
+        <immunity lifedrain="1" />
+        <immunity paralyze="1" />
+        <immunity outfit="1" />
+        <immunity drunk="1" />
+        <immunity invisible="1" />
+    </immunities>
+    <loot>
+        <item id="1987" chance="100000">
+            <inside>
+                <item id="2177" chance="1000" />
+                <item id="2498" chance="1000" />
+                <item id="2528" chance="1000" />
+                <item id="2392" chance="1000" />
+                <item id="2479" chance="100000" />
+                <item id="28177" chance="1000" />
+            </inside>
+        </item>
+        <item id="2492" chance="1000" />
+        <item id="2672" countmax="10" chance="100000" />
+        <item id="2796" chance="100000" />
+        <item id="2146" countmax="1" chance="10000" />
+        <item id="2547" countmax="1" chance="10000" />
+        <item id="2167" chance="10000" />
+        <item id="1976" chance="100000" />
+        <item id="2033" chance="10000" />
+        <item id="2148" countmax="99" chance="100000" />
+        <item id="2148" countmax="99" chance="100000" />
+        <item id="2148" countmax="99" chance="100000" />
+    		<item id="28383" countmax="1" chance="400" /> <!-- BAU EPIC -->
+    <item id="28385" countmax="1" chance="300" /> <!-- CHAVE EPIC -->
+    <item id="28386" countmax="1" chance="200" /> <!-- BAU LENDARIO -->
+    <item id="28388" countmax="1" chance="100" /> <!-- CHAVE LENDARIO -->
+    <item id="26430" countmax="4" chance="20000" /> <!-- CRAFT GEM -->
+    <item id="2152" countmax="60" chance="100000" /> <!-- ATÉ 6K DE GOLD -->
+	</loot>
+    <script>
+        <event name="BossAutoRemove"/>
+    </script>
+</monster>

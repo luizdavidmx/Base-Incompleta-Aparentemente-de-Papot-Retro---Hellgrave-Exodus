@@ -1,0 +1,75 @@
+<monster name="Infernal Dragon" nameDescription="an infernal dragon" race="blood" experience="1400" speed="230" skull="red">
+    <health now="2000" max="2000" />
+    <look type="34" corpse="5973" />
+    <targetchange interval="2000" chance="5" />
+    <flags>
+        <flag summonable="0" />
+        <flag convinceable="0" />
+        <flag attackable="1" />
+        <flag hostile="1" />
+        <flag illusionable="1" />
+        <flag pushable="0" />
+        <flag canpushitems="1" />
+        <flag canpushcreatures="1" />
+        <flag targetdistance="1" />
+        <flag staticattack="80" />
+        <flag runonhealth="300" />
+    </flags>
+    <attacks>
+        <attack name="melee" interval="2000" skill="85" attack="68" />
+        <attack name="fire" interval="1200" chance="28" range="7" radius="4" target="1" min="-110" max="-210">
+            <attribute key="shootEffect" value="fire" />
+            <attribute key="areaEffect" value="firearea" />
+        </attack>
+        <attack name="fire" interval="1200" chance="24" length="8" spread="3" min="-200" max="-320">
+            <attribute key="areaEffect" value="firearea" />
+        </attack>
+    </attacks>
+    <defenses armor="25" defense="38">
+        <defense name="healing" interval="1000" chance="16" min="68" max="112">
+            <attribute key="areaEffect" value="blueshimmer" />
+        </defense>
+    </defenses>
+    <immunities>
+        <immunity physical="0" />
+        <immunity energy="0" />
+        <immunity fire="1" />
+        <immunity poison="1" />
+        <immunity lifedrain="0" />
+        <immunity paralyze="1" />
+        <immunity outfit="1" />
+        <immunity drunk="1" />
+        <immunity invisible="1" />
+    </immunities>
+    <loot>
+        <item id="1987" chance="100000">
+            <inside>
+                <item id="2434" chance="700" />
+                <item id="2413" chance="2800" />
+                <item id="2409" chance="700" />
+                <item id="2387" chance="1400" />
+                <item id="2516" chance="420" />
+                <item id="2177" chance="140" />
+                <item id="2397" chance="5600" />
+                <item id="2457" chance="4200" />
+                <item id="2455" chance="10000" />
+                <item id="2398" chance="28000" />
+                <item id="2406" chance="35000" />
+                <item id="2509" chance="21000" />
+            </inside>
+        </item>
+        <item id="2145" chance="560" />
+        <item id="2672" countmax="6" chance="100000" />
+        <item id="2647" chance="2800" />
+        <item id="2546" countmax="20" chance="10000" />
+        <item id="2148" countmax="90" chance="100000" />
+        <item id="2148" countmax="90" chance="75000" /> 
+    		<item id="28380" countmax="1" chance="500" /> <!-- BAU RARO -->
+    <item id="28382" countmax="1" chance="300" /> <!-- CHAVE RARO -->
+    <item id="26430" countmax="2" chance="5000" /> <!-- CRAFT GEM -->
+    <item id="2152" countmax="20" chance="100000" /> <!-- ATÉ 1K DE GOLD -->
+	</loot>
+    <script>
+        <event name="BossAutoRemove"/>
+    </script>
+</monster>

@@ -1,0 +1,10 @@
+Module
+  name: game_cmpanel
+  description: CM Panel - lista de players online com goto rapido, status idle/xp e checklist de verificados
+  author: My Project
+  website: https://myproject.com.br/
+  sandboxed: true
+  autoload: true
+  scripts: [ cmpanel ]
+  @onLoad: init()
+  @onUnload: terminate()

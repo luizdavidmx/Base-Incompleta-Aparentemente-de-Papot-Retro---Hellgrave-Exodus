@@ -1,0 +1,8 @@
+ContainerItem < Item
+
+  UIWidget
+    id: rarityId
+    anchors.fill: parent
+    image-source: /images/ui/rarity_frames
+    phantom: true
+    visible: false

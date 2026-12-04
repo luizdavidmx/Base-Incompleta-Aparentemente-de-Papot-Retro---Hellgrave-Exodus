@@ -1,0 +1,528 @@
+// =====================================================
+// Popup de detalhe do personagem no Char Bazar.
+//
+// CharItemSlotFrame - igual o ItemSlotFrame do pix_market.otui, so
+// que com o icone SEM "phantom" (pra receber hover e mostrar
+// tooltip do item). Definido a parte pra nao arriscar mudar o
+// comportamento do ItemSlotFrame original (usado no clique de
+// selecionar oferta no Item Market).
+//
+// Slots de equipamento usam as artes do inventario em
+// /images/game/slots/ (head, neck, back, left-hand, body,
+// right-hand, finger, legs, ammo, feet).
+// =====================================================
+
+CharItemSlotFrame < Panel
+  size: 44 44
+  image-source: /images/ui/item-blessed
+  image-border: 6
+  phantom: false
+  focusable: false
+
+  UIItem
+    id: icon
+    anchors.centerIn: parent
+    size: 34 34
+    focusable: false
+    phantom: true
+    virtual: true
+
+// Uma linha de icones (backpack/depot) - largura toda do container, altura
+// fixa (bate com CharItemSlotFrame), icones organizados lado a lado via
+// horizontalBox. Isso e o MESMO mecanismo (widget dinamico com altura
+// conhecida, empilhado por verticalBox no pai) que ja funciona pras
+// ofertas de item - evita qualquer ancora manual em Lua.
+CharIconRow < UIWidget
+  height: 44
+  phantom: true
+  layout:
+    type: horizontalBox
+    spacing: 3
+
+MainWindow
+  id: charBazarDetailWindow
+  size: 760 660
+  text: Detalhes do Personagem
+  image-source: /images/ui/window
+  image-border: 6
+  image-border-top: 27
+  text-offset: 0 3
+  draggable: true
+
+  Button
+    id: closeButton
+    anchors.top: parent.top
+    anchors.right: parent.right
+    size: 14 14
+    margin: 3
+    image-source: /images/ui/miniwindow_buttons
+    image-clip: 28 0 14 14
+
+  Panel
+    id: outfitFrame
+    anchors.top: parent.top
+    anchors.horizontalCenter: parent.horizontalCenter
+    margin-top: 32
+    size: 76 76
+    image-source: /images/ui/item-blessed
+    image-border: 6
+    phantom: false
+
+    UICreature
+      id: outfit
+      anchors.centerIn: parent
+      size: 60 60
+      phantom: true
+
+  Label
+    id: nameLabel
+    anchors.top: outfitFrame.bottom
+    anchors.horizontalCenter: parent.horizontalCenter
+    margin-top: 6
+    width: 720
+    height: 18
+    text-align: center
+    font: terminus-14px-bold
+    color: #ffd700
+    text: ""
+
+  Label
+    id: infoLabel
+    anchors.top: nameLabel.bottom
+    anchors.horizontalCenter: parent.horizontalCenter
+    margin-top: 2
+    width: 720
+    height: 16
+    text-align: center
+    font: verdana-11px-rounded
+    color: #cccccc
+    text: ""
+
+  // ── Sub-tabs (centralizadas) ──────────────────────────────
+  Panel
+    id: subTabsRow
+    anchors.top: infoLabel.bottom
+    anchors.horizontalCenter: parent.horizontalCenter
+    margin-top: 10
+    width: 452
+    height: 22
+    phantom: true
+
+    Button
+      id: statsTabButton
+      anchors.top: parent.top
+      anchors.left: parent.left
+      width: 110
+      height: 22
+      font: verdana-11px-rounded
+      text: Status
+      enabled: false
+
+    Button
+      id: itemsTabButton
+      anchors.top: parent.top
+      anchors.left: statsTabButton.right
+      margin-left: 4
+      width: 110
+      height: 22
+      font: verdana-11px-rounded
+      text: Equipment
+
+    Button
+      id: depotTabButton
+      anchors.top: parent.top
+      anchors.left: itemsTabButton.right
+      margin-left: 4
+      width: 110
+      height: 22
+      font: verdana-11px-rounded
+      text: Depot
+
+    Button
+      id: extraTabButton
+      anchors.top: parent.top
+      anchors.left: depotTabButton.right
+      margin-left: 4
+      width: 110
+      height: 22
+      font: verdana-11px-rounded
+      text: Casas/Guild
+
+  // ── Status & Skills ──────────────────────────────
+  ScrollablePanel
+    id: statsPanel
+    anchors.top: subTabsRow.bottom
+    anchors.left: parent.left
+    anchors.right: parent.right
+    anchors.bottom: footer.top
+    margin-top: 8
+    margin-left: 20
+    margin-right: 20
+    margin-bottom: 8
+    padding-right: 18
+    vertical-scrollbar: statsScrollBar
+    layout:
+      type: verticalBox
+      spacing: 3
+
+  VerticalScrollBar
+    id: statsScrollBar
+    anchors.top: statsPanel.top
+    anchors.bottom: statsPanel.bottom
+    anchors.right: statsPanel.right
+    margin-right: 2
+    step: 16
+    pixels-scroll: true
+
+  // ── Equipamento (boneco) + Backpack ──────────────────────────────
+  Panel
+    id: itemsPanel
+    anchors.top: subTabsRow.bottom
+    anchors.left: parent.left
+    anchors.right: parent.right
+    anchors.bottom: footer.top
+    margin-top: 8
+    margin-left: 14
+    margin-right: 14
+    margin-bottom: 8
+    phantom: true
+    visible: false
+
+    Label
+      id: equipmentTitle
+      anchors.top: parent.top
+      anchors.left: parent.left
+      anchors.right: parent.right
+      height: 14
+      text-align: center
+      font: verdana-11px-rounded
+      color: #ffd700
+      text: "EQUIPAMENTO"
+
+    // Boneco 3x4 (neck/head/back, left/body/right, finger/legs/ammo, -/feet/-)
+    // Slots em 34x34 pra bater exatamente com o tamanho do icone/imagem.
+    Panel
+      id: equipmentGrid
+      anchors.top: equipmentTitle.bottom
+      anchors.horizontalCenter: parent.horizontalCenter
+      margin-top: 6
+      width: 118
+      height: 164
+
+      // Row 1
+      CharItemSlotFrame
+        id: equipSlot_2
+        size: 34 34
+        anchors.top: parent.top
+        anchors.left: parent.left
+        image-source: /images/game/slots/neck
+        image-border: 0
+
+      CharItemSlotFrame
+        id: equipSlot_1
+        size: 34 34
+        anchors.top: parent.top
+        anchors.horizontalCenter: parent.horizontalCenter
+        image-source: /images/game/slots/head
+        image-border: 0
+
+      CharItemSlotFrame
+        id: equipSlot_3
+        size: 34 34
+        anchors.top: parent.top
+        anchors.right: parent.right
+        image-source: /images/game/slots/back
+        image-border: 0
+
+      // Row 2
+      CharItemSlotFrame
+        id: equipSlot_6
+        size: 34 34
+        anchors.top: equipSlot_2.bottom
+        anchors.left: parent.left
+        margin-top: 4
+        image-source: /images/game/slots/left-hand
+        image-border: 0
+
+      CharItemSlotFrame
+        id: equipSlot_4
+        size: 34 34
+        anchors.top: equipSlot_1.bottom
+        anchors.horizontalCenter: parent.horizontalCenter
+        margin-top: 4
+        image-source: /images/game/slots/body
+        image-border: 0
+
+      CharItemSlotFrame
+        id: equipSlot_5
+        size: 34 34
+        anchors.top: equipSlot_3.bottom
+        anchors.right: parent.right
+        margin-top: 4
+        image-source: /images/game/slots/right-hand
+        image-border: 0
+
+      // Row 3
+      CharItemSlotFrame
+        id: equipSlot_9
+        size: 34 34
+        anchors.top: equipSlot_6.bottom
+        anchors.left: parent.left
+        margin-top: 4
+        image-source: /images/game/slots/finger
+        image-border: 0
+
+      CharItemSlotFrame
+        id: equipSlot_7
+        size: 34 34
+        anchors.top: equipSlot_4.bottom
+        anchors.horizontalCenter: parent.horizontalCenter
+        margin-top: 4
+        image-source: /images/game/slots/legs
+        image-border: 0
+
+      CharItemSlotFrame
+        id: equipSlot_10
+        size: 34 34
+        anchors.top: equipSlot_5.bottom
+        anchors.right: parent.right
+        margin-top: 4
+        image-source: /images/game/slots/ammo
+        image-border: 0
+
+      // Row 4
+      CharItemSlotFrame
+        id: equipSlot_8
+        size: 34 34
+        anchors.top: equipSlot_7.bottom
+        anchors.horizontalCenter: parent.horizontalCenter
+        margin-top: 4
+        image-source: /images/game/slots/feet
+        image-border: 0
+
+    Label
+      id: backpackTitle
+      anchors.top: equipmentGrid.bottom
+      anchors.left: parent.left
+      anchors.right: parent.right
+      margin-top: 12
+      height: 14
+      text-align: center
+      font: verdana-11px-rounded
+      color: #ffd700
+      text: "BACKPACK"
+
+    ScrollablePanel
+      id: itemsScroll
+      anchors.top: backpackTitle.bottom
+      anchors.left: parent.left
+      anchors.right: parent.right
+      anchors.bottom: parent.bottom
+      margin-top: 6
+      margin-right: 20
+      vertical-scrollbar: itemsScrollBar
+      layout:
+        type: verticalBox
+        spacing: 6
+
+    VerticalScrollBar
+      id: itemsScrollBar
+      anchors.top: itemsScroll.top
+      anchors.bottom: itemsScroll.bottom
+      anchors.right: itemsScroll.right
+      margin-right: 2
+      step: 44
+      pixels-scroll: true
+
+  // ── Depot (aba propria) ──────────────────────────────
+  Panel
+    id: depotPanel
+    anchors.top: subTabsRow.bottom
+    anchors.left: parent.left
+    anchors.right: parent.right
+    anchors.bottom: footer.top
+    margin-top: 8
+    margin-left: 14
+    margin-right: 14
+    margin-bottom: 8
+    phantom: true
+    visible: false
+
+    ScrollablePanel
+      id: depotScroll
+      anchors.fill: parent
+      margin-right: 20
+      vertical-scrollbar: depotScrollBar
+      layout:
+        type: verticalBox
+        spacing: 6
+
+    VerticalScrollBar
+      id: depotScrollBar
+      anchors.top: depotScroll.top
+      anchors.bottom: depotScroll.bottom
+      anchors.right: depotScroll.right
+      margin-right: 2
+      step: 44
+      pixels-scroll: true
+
+  // ── Casas / Guild ──────────────────────────────
+  ScrollablePanel
+    id: extraPanel
+    anchors.top: subTabsRow.bottom
+    anchors.left: parent.left
+    anchors.right: parent.right
+    anchors.bottom: footer.top
+    margin-top: 8
+    margin-left: 20
+    margin-right: 20
+    margin-bottom: 8
+    padding-right: 18
+    vertical-scrollbar: extraScrollBar
+    layout:
+      type: verticalBox
+      spacing: 3
+    visible: false
+
+  VerticalScrollBar
+    id: extraScrollBar
+    anchors.top: extraPanel.top
+    anchors.bottom: extraPanel.bottom
+    anchors.right: extraPanel.right
+    margin-right: 2
+    step: 16
+    pixels-scroll: true
+
+  // ── Footer: precos + botoes de compra ──────────────
+  Panel
+    id: footer
+    anchors.left: parent.left
+    anchors.right: parent.right
+    anchors.bottom: parent.bottom
+    margin: 10
+    height: 64
+    image-source: /images/ui/panel_side
+    image-border: 6
+    phantom: false
+
+    Panel
+      id: buyButtonsWrapper
+      anchors.bottom: parent.bottom
+      anchors.horizontalCenter: parent.horizontalCenter
+      margin-bottom: 8
+      width: 460
+      height: 45
+      phantom: true
+
+      Panel
+        id: pixGroup
+        anchors.left: parent.left
+        anchors.top: parent.top
+        anchors.bottom: parent.bottom
+        width: 220
+        phantom: true
+
+        Label
+          id: pricePixLabel
+          anchors.top: parent.top
+          anchors.horizontalCenter: parent.horizontalCenter
+          width: 220
+          height: 16
+          text-align: center
+          font: terminus-14px-bold
+          color: #55ff88
+          text: ""
+
+        Button
+          id: buyPixButton
+          anchors.bottom: parent.bottom
+          anchors.horizontalCenter: parent.horizontalCenter
+          width: 220
+          height: 26
+          font: almendra-14px
+          color: #55ff88
+          text: Comprar via Pix
+          visible: false
+
+      Panel
+        id: pointsGroup
+        anchors.right: parent.right
+        anchors.top: parent.top
+        anchors.bottom: parent.bottom
+        width: 220
+        phantom: true
+
+        Label
+          id: pricePointsLabel
+          anchors.top: parent.top
+          anchors.horizontalCenter: parent.horizontalCenter
+          width: 220
+          height: 16
+          text-align: center
+          font: terminus-14px-bold
+          color: #55ccff
+          text: ""
+
+        Button
+          id: buyPointsButton
+          anchors.bottom: parent.bottom
+          anchors.horizontalCenter: parent.horizontalCenter
+          width: 220
+          height: 26
+          font: almendra-14px
+          color: #55ccff
+          text: Comprar com Points
+          visible: false
+
+  // ── Confirmation popup - copia do buyConfirmPopup da janela principal,
+  // mas filho DESSA janela, pra nao renderizar atras dela.
+  Panel
+    id: charBuyConfirmPopup
+    anchors.centerIn: parent
+    size: 320 150
+    image-source: /images/ui/window
+    image-border: 6
+    image-border-top: 27
+    visible: false
+    padding: 14
+
+    Label
+      id: charBuyConfirmText
+      anchors.top: parent.top
+      anchors.left: parent.left
+      anchors.right: parent.right
+      margin-top: 20
+      height: 60
+      text-align: center
+      text-wrap: true
+      font: verdana-11px-rounded
+      color: #ffffff
+      text: ""
+
+    Button
+      id: charBuyConfirmYesButton
+      anchors.bottom: parent.bottom
+      anchors.right: parent.horizontalCenter
+      margin-bottom: 16
+      margin-right: 8
+      width: 100
+      height: 26
+      text: Sim
+
+    Button
+      id: charBuyConfirmNoButton
+      anchors.bottom: parent.bottom
+      anchors.left: parent.horizontalCenter
+      margin-bottom: 16
+      margin-left: 8
+      width: 100
+      height: 26
+      text: Nao
+
+// Uma linha de texto pra Status/Skills e Casas/Guild - centralizada.
+DetailTextRow < Label
+  height: 16
+  text-align: center
+  font: verdana-11px-rounded
+  color: #cccccc
+  text-wrap: false

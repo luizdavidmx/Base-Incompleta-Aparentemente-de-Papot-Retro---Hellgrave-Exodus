@@ -1,0 +1,10 @@
+Module
+  name: game_pix_market
+  description: Pix Market
+  author: My Project
+  website: https://myproject.com.br/
+  sandboxed: true
+  autoload: true
+  scripts: [ pix_market ]
+  @onLoad: init()
+  @onUnload: terminate()

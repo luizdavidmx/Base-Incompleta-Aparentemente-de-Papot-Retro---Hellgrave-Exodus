@@ -1,0 +1,11 @@
+Module
+  name: game_hunted
+  description: Bounty Hunted
+  author: My Project
+  website: https://myproject.com.br/
+  sandboxed: true
+  autoload: true
+  autoload-priority: 1000
+  scripts: [ hunted ]
+  @onLoad: init()
+  @onUnload: terminate()

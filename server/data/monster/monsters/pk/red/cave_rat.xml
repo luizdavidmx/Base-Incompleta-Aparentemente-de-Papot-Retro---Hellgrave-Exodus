@@ -1,0 +1,44 @@
+<monster name="Infernal Cave Rat" nameDescription="an infernal cave rat" race="blood" experience="20" speed="215" skull="red">
+    <health now="60" max="60" />
+    <look type="56" corpse="5964" />
+    <targetchange interval="4000" chance="0" />
+    <flags>
+        <flag summonable="0" />
+        <flag convinceable="0" />
+        <flag attackable="1" />
+        <flag hostile="1" />
+        <flag illusionable="1" />
+        <flag pushable="1" />
+        <flag canpushitems="0" />
+        <flag canpushcreatures="0" />
+        <flag targetdistance="1" />
+        <flag staticattack="90" />
+        <flag runonhealth="3" />
+        <flag canwalkonenergy="0" />
+        <flag canwalkonfire="0" />
+        <flag canwalkonpoison="0" />
+    </flags>
+    <attacks>
+        <attack name="melee" interval="2000" skill="28" attack="13" />
+    </attacks>
+    <defenses armor="2" defense="8" />
+    <elements>
+        <element firePercent="-10" />
+    </elements>
+    <voices interval="5000" chance="10">
+        <voice sentence="Meeeeep!" />
+        <voice sentence="Meep!" />
+    </voices>
+    <loot>
+        <item id="2696" chance="78000" />
+        <item id="2687" chance="1400" />
+        <item id="2148" countmax="18" chance="70000" />
+    		<item id="28380" countmax="1" chance="500" /> <!-- BAU RARO -->
+    <item id="28382" countmax="1" chance="300" /> <!-- CHAVE RARO -->
+    <item id="26430" countmax="2" chance="5000" /> <!-- CRAFT GEM -->
+    <item id="2152" countmax="20" chance="100000" /> <!-- ATÉ 1K DE GOLD -->
+	</loot>
+    <script>
+        <event name="BossAutoRemove"/>
+    </script>
+</monster>

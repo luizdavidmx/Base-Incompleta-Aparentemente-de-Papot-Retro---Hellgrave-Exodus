@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<npc name="Hardek" script="Hardek.lua" walkinterval="2000" floorchange="0">
+	<health now="100" max="100" />
+	<look type="129" head="96" body="86" legs="101" feet="115" addons="0" />
+	<parameters>
+		<parameter key="module_shop" value="1" />
+		<parameter key="shop_buyable" value="
+			axe,2386,20;
+			brass helmet,2460,120;
+			carlin sword,2395,473;
+			chain armor,2464,600;
+			chain helmet,2458,52;
+			club,2382,5;
+			coat,2651,8;
+			doublet,2485,16;
+			hand axe,2380,8;
+			jacket,2650,12;
+			leather armor,2467,35;
+			leather boots,2643,10;
+			leather helmet,2461,12;
+			rapier,2384,15;
+			sabre,2385,35;
+			scale armor,2483,260;
+			short sword,2406,26;
+			sickle,2405,7;
+			studded armor,2484,90;
+			studded helmet,2482,63;
+			studded legs,2468,50;
+			studded shield,2526,50;
+			throwing knife,2410,25;
+			viking helmet,2473,265;
+			wooden shield,2512,15;" />
+		<parameter key="shop_sellable" value="
+			battle shield,2513,95;
+			brass armor,2465,112;
+			brass helmet,2460,30;
+			brass legs,2478,49;
+			brass shield,2511,16;
+			chain legs,2648,20;
+			coat,2651,1;
+			dagger,2379,1;
+			fire sword,2392,1000;
+			hand axe,2380,4;
+			iron helmet,2459,145;
+			jacket,2650,1;
+			leather legs,2649,1;
+			longsword,2397,51;
+			mace,2398,23;
+			plate legs,2647,115;
+			plate shield,2510,31;
+			spike sword,2383,225;
+			viking helmet,2473,66;" />
+	</parameters>
+</npc>

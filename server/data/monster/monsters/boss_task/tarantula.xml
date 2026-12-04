@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<monster name="Alfa Tarantula" nameDescription="an alfa tarantula" race="venom" experience="600" speed="230" manacost="485">
+	<health now="394" max="394"/>
+	<look type="657" corpse="6060"/>
+	<targetchange interval="2000" chance="5"/>
+	<flags>
+		<flag summonable="1"/>
+		<flag attackable="1"/>
+		<flag hostile="1"/>
+		<flag illusionable="1"/>
+		<flag convinceable="1"/>
+		<flag pushable="0"/>
+		<flag canpushitems="1"/>
+		<flag canpushcreatures="0"/>
+		<flag targetdistance="1"/>
+		<flag staticattack="90"/>
+		<flag runonhealth="0"/>
+		<flag canwalkonenergy="0"/>
+		<flag canwalkonfire="0"/>
+	</flags>
+	<attacks>
+		<attack name="melee" interval="2000" skill="40" attack="51" poison="30"/>
+		<attack name="poisonfield" interval="2000" chance="20" range="1">
+			<attribute key="shootEffect" value="poison"/>
+			<attribute key="areaEffect" value="poff"/>
+		</attack>
+	</attacks>
+	<defenses armor="14" defense="14">
+		<defense name="speed" interval="2000" chance="13" speedchange="300" duration="2000">
+			<attribute key="areaEffect" value="redshimmer"/>
+		</defense>
+	</defenses>
+	<immunities>
+		<immunity physical="0"/>
+		<immunity energy="0"/>
+		<immunity fire="0"/>
+		<immunity poison="1"/>
+		<immunity lifedrain="0"/>
+		<immunity paralyze="0"/>
+		<immunity outfit="0"/>
+		<immunity drunk="0"/>
+		<immunity invisible="0"/>
+	</immunities>
+	<loot>
+		<item id="1987" chance="100000">
+			<!-- bag -->
+			<inside>
+				<item id="2457" chance="5000"/>
+				<!-- steel helmet :: Arm 6 -->
+				<item id="2510" chance="10000"/>
+				<!-- plate shield :: Def 17 -->
+				<item id="2169" chance="50000"/>
+				<!-- time ring -->
+			</inside>
+		</item>
+		<item id="2478" chance="10000"/>
+		<!-- brass legs :: Arm 5 -->
+		<item id="2477" chance="50000"/>
+		<!-- knight legs :: Arm 8 -->
+		<item id="2148" countmax="40" chance="100000"/>
+		<!-- gold coin (era 70000, x5 estourou 350000, cap 100000) -->
+		<item id="2149" countmax="2" chance="80000"/>
+		<!-- small emerald -->
+	</loot>
+</monster>

@@ -1,0 +1,234 @@
+DamageSourcePanel < UIWidget
+  id: damagePanel
+  height: 18
+  anchors.left: parent.left
+  anchors.right: parent.right
+  cursor: pointer
+  Label
+    id: name
+    anchors.verticalCenter: parent.verticalCenter
+    anchors.left: parent.left
+    text-auto-resize: true
+    color: #AFAFAF
+    font: verdana-11px-antialised
+  Label
+    id: desc
+    anchors.verticalCenter: parent.verticalCenter
+    anchors.right: parent.right
+    text-auto-resize: true
+    color: #AFAFAF
+    font: verdana-11px-antialised
+
+DamagePanel < UIWidget
+  id: damagePanel
+  height: 18
+  margin-top: 2
+  anchors.left: parent.left
+  anchors.right: parent.right
+  UIWidget
+    id: icon
+    size: 16 16
+    image-auto-resize: true
+    anchors.verticalCenter: parent.verticalCenter
+    anchors.left: parent.left
+    margin-left: 1
+  Label
+    id: desc
+    text-align: right
+    anchors.verticalCenter: parent.verticalCenter
+    anchors.right: parent.right
+    anchors.left: icon.right
+    margin-left: 4
+    color: #AFAFAF
+    font: verdana-11px-antialised
+    margin-right: 2
+
+NoDataLabel < Label
+  id: nodata
+  height: 18
+  !text: tr('No Data')
+  color: #AFAFAF
+  font: verdana-11px-antialised
+
+MiniWindow
+  id: inputAnalyserMiniWindow
+  !text: tr('Input Tracker')
+  color: #8F8F8F
+  height: 280
+  icon: /images/topbuttons/analyzers
+  &save: true
+  &autoOpen: false
+
+  MiniWindowContents
+    id: contentsPanel
+    padding-left: 4
+    padding-right: 4
+    margin-top: 22
+    vertical-scrollbar: miniwindowScrollBar
+
+    Label
+      id: dmgTakenLabel
+      !text: tr('Received Damage')
+      height: 16
+      anchors.top: parent.top
+      anchors.left: parent.left
+      margin-top: 4
+      color: #FFFFFF
+      font: verdana-11px-antialised
+    Label
+      id: rcvDmgLabel
+      !text: tr('Total:')
+      height: 16
+      anchors.top: prev.bottom
+      anchors.left: parent.left
+      margin-top: 4
+      color: #AFAFAF
+      font: verdana-11px-antialised
+    Label
+      id: rcvDmg
+      !text: tr('0')
+      height: 16
+      text-align: right
+      anchors.top: prev.top
+      anchors.right: parent.right
+      color: #AFAFAF
+      font: verdana-11px-antialised
+    Label
+      id: maxDpsLabel
+      !text: tr('Max-DPS:')
+      height: 16
+      anchors.top: prev.bottom
+      anchors.left: parent.left
+      margin-top: 4
+      color: #AFAFAF
+      font: verdana-11px-antialised
+    Label
+      id: maxDps
+      !text: tr('0')
+      height: 16
+      text-align: right
+      anchors.top: prev.top
+      anchors.right: parent.right
+      color: #AFAFAF
+      font: verdana-11px-antialised
+    HorizontalSeparator
+      id: separatorMaxDps
+      anchors.top: prev.bottom
+      anchors.left: parent.left
+      anchors.right: parent.right
+      margin-top: 8
+    UIWidget
+      id: dpsGraphBG
+      height: 90
+      image-auto-resize: true
+      image-source: /images/game/analyzer/dpsGraphBG
+      anchors.top: prev.bottom
+      anchors.left: parent.left
+      anchors.right: parent.right
+      margin-left: 8
+      margin-right: 8
+      margin-top: 6
+    UIGraph
+      id: graphPanel
+      capacity: 400
+      background-color: #383636
+      color: red
+      show-labels: false
+      anchors.fill: prev
+      margin: 2
+    UIWidget
+      id: horizontalGraph
+      height: 10
+      image-auto-resize: true
+      image-source: /images/game/analyzer/graphDpsHorizontal
+      anchors.top: prev.bottom
+      anchors.left: parent.left
+      anchors.right: parent.right
+      margin-left: 4
+      margin-right: 4
+      margin-top: 4
+    HorizontalSeparator
+      id: separatorGraph
+      anchors.top: prev.bottom
+      anchors.left: parent.left
+      anchors.right: parent.right
+      margin-top: 7
+    Label
+      id: damageTypeLabel
+      !text: tr('Damage Types')
+      height: 16
+      anchors.top: prev.bottom
+      anchors.left: parent.left
+      margin-top: 5
+      color: #FFFFFF
+      font: verdana-11px-antialised
+    Panel
+      id: dmgTypes
+      height: 22
+      anchors.top: prev.bottom
+      anchors.left: parent.left
+      anchors.right: parent.right
+      margin-top: 4
+      layout:
+        type: verticalBox
+    HorizontalSeparator
+      id: separatorDmgType
+      anchors.top: prev.bottom
+      anchors.left: parent.left
+      anchors.right: parent.right
+      margin-top: 7
+    Label
+      id: damageSource
+      !text: tr('Damage Sources')
+      height: 16
+      anchors.top: prev.bottom
+      anchors.left: parent.left
+      margin-top: 5
+      color: #FFFFFF
+      font: verdana-11px-antialised
+    Panel
+      id: dmgSrc
+      height: 22
+      anchors.top: prev.bottom
+      anchors.left: parent.left
+      anchors.right: parent.right
+      margin-top: 4
+      layout:
+        type: verticalBox
+    HorizontalSeparator
+      id: separatorDmgSrc
+      anchors.top: prev.bottom
+      anchors.left: parent.left
+      anchors.right: parent.right
+      margin-top: 7
+      visible: false
+    Label
+      id: damageSourceName
+      !text: tr('Damage Types')
+      height: 16
+      anchors.top: prev.bottom
+      anchors.left: parent.left
+      margin-top: 5
+      color: #FFFFFF
+      font: verdana-11px-antialised
+      visible: false
+    Panel
+      id: dmgSourceTypes
+      height: 22
+      anchors.top: prev.bottom
+      anchors.left: parent.left
+      anchors.right: parent.right
+      margin-top: 4
+      visible: false
+      layout:
+        type: verticalBox
+
+  ResizeBorder
+    id: bottomResizeBorder
+    anchors.bottom: parent.bottom
+    anchors.left: parent.left
+    anchors.right: parent.right
+    height: 3
+    minimum: 120
+    margin-left: 3
+    margin-right: 3
